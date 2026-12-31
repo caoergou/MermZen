@@ -2,6 +2,7 @@
 title: How to Draw Pie Charts in Mermaid
 description: Learn how to create pie charts in Mermaid. The simplest diagram type - just three lines of code.
 date: 2026-03-04
+updated: 2026-03-25
 slug: pie
 ---
 

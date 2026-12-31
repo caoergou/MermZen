@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画类图
 description: 用 Mermaid 类图描述面向对象模型，掌握类、属性、方法、继承、组合等关系语法，含完整示例。
 date: 2026-03-04
+updated: 2026-03-25
 slug: class
 ---
 

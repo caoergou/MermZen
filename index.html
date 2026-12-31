@@ -9,8 +9,8 @@
   <meta name="author" content="Eric Cao">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://mermzen.itseric.dev/">
-  <link rel="alternate" hreflang="zh-Hans" href="https://mermzen.itseric.dev/?lang=zh">
-  <link rel="alternate" hreflang="en" href="https://mermzen.itseric.dev/?lang=en">
+  <link rel="alternate" hreflang="zh-Hans" href="https://mermzen.itseric.dev/zh/">
+  <link rel="alternate" hreflang="en" href="https://mermzen.itseric.dev/en/">
   <link rel="alternate" hreflang="x-default" href="https://mermzen.itseric.dev/">
 
   <!-- Open Graph -->
@@ -44,13 +44,6 @@
     "operatingSystem": "Any",
     "browserRequirements": "Requires JavaScript. Requires HTML5.",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "5",
-      "ratingCount": "1",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
     "featureList": [
       "Mermaid diagram live preview",
       "PNG and SVG export",
@@ -84,17 +77,17 @@
       <h1>MermZen — 免费在线 Mermaid 图表编辑器</h1>
       <p>MermZen 是一款开箱即用的 Mermaid 在线图表编辑器：打开即写、实时预览，零配置、无广告、无需登录。独家支持<strong>手绘风格</strong>与<strong>中文手写字体</strong>，特别适合制作 PPT 配图、博客插图与技术笔记。</p>
       <h2>支持的图表类型</h2>
-      <p>流程图、时序图、类图、甘特图、饼图、思维导图、ER 图、状态图、架构图、Git 图、块图，共 11 种 Mermaid 图表，实时渲染。</p>
+      <p>流程图、时序图、类图、状态图、ER 图、甘特图、饼图、思维导图、时间线、Git 图、用户旅程图、象限图、架构图、块图、需求图、桑基图、XY 图，共 17 种 Mermaid 图表，实时渲染。</p>
       <h2>主要功能</h2>
       <ul>
         <li>实时预览，边写代码边看图</li>
-        <li>一键导出 PNG / SVG，PNG 支持高清 2 倍分辨率</li>
+        <li>一键导出 PNG / SVG，PNG 自动放大到适合使用的清晰度</li>
         <li>手绘风格搭配中文手写体（小赖字体），导出自动内嵌字体，到处显示一致</li>
         <li>5 种主题、深色 / 浅色模式自由切换</li>
         <li>链接分享：图表内容编码进 URL，无需服务器、无需账号、永不失效</li>
         <li>可嵌入 iframe，方便对接 AI / LLM 生成的图表</li>
       </ul>
-      <p>完整的在线编辑功能需要启用 JavaScript。你也可以先阅读 <a href="blog/zh/index.html">Mermaid 中文教程</a>。</p>
+      <p>完整的在线编辑功能需要启用 JavaScript。你也可以先看 <a href="/zh/">MermZen 介绍</a>、<a href="blog/zh/index.html">Mermaid 中文教程</a>或 <a href="/en/">English introduction</a>。</p>
       <p style="margin-top:2rem;color:#666;font-size:0.9em">Made by <a href="https://itseric.dev" style="color:#4a9eff">Eric Cao</a></p>
     </div>
   </noscript>
@@ -223,6 +216,10 @@
       <kbd data-shortcut="Ctrl+K"></kbd>
     </button>
 
+    <a id="link-about" href="/zh/" target="_blank" rel="noopener" class="toolbar-btn toolbar__author" title="MermZen 介绍与常见问题">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span class="toolbar__author-text">介绍</span>
+    </a>
     <a href="https://itseric.dev" target="_blank" rel="noopener" class="toolbar-btn toolbar__author" title="Made by Eric Cao" aria-label="Visit Eric Cao's site">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
       <span class="toolbar__author-text">Eric Cao</span>

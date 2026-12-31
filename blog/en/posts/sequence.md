@@ -2,6 +2,7 @@
 title: How to Draw Sequence Diagrams in Mermaid
 description: A practical guide to Mermaid sequence diagrams covering participants, message types, loops, conditional logic, and parallel execution with API integration examples.
 date: 2026-03-04
+updated: 2026-03-25
 slug: sequence
 ---
 

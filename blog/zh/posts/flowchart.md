@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画流程图
 description: 深入讲解 Mermaid 流程图的节点形状、连线类型、子图分组、条件判断语法，附用户登录流程的完整实战示例。
 date: 2026-03-04
+updated: 2026-03-25
 slug: flowchart
 ---
 

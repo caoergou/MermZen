@@ -2,6 +2,7 @@
 title: How to Draw Timeline Diagrams in Mermaid
 description: Comprehensive guide to Mermaid timeline diagram syntax including phase division, event description, and timeline visualization with complete product development planning example.
 date: 2026-03-05
+updated: 2026-03-25
 slug: timeline
 ---
 

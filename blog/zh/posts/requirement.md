@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画需求图
 description: 深入讲解 Mermaid 需求图的六种真实需求类型、元素关系（satisfies/traces/derives/refines/contains/copies），附完整的需求可追溯性示例。
 date: 2026-03-05
+updated: 2026-07-01
 slug: requirement
 ---
 

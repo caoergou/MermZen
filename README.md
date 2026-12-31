@@ -101,13 +101,13 @@ MermZen fills that gap: a CodeMirror 6 editor with Mermaid-aware syntax highligh
 **Preview**
 
 - Live rendering as you type (300ms debounce)
-- 11 diagram types: flowchart, sequence, class, Gantt, pie, mindmap, ER, state, architecture, gitGraph, block-beta
+- 17 diagram types: flowchart, sequence, class, state, ER, Gantt, pie, mindmap, timeline, gitGraph, journey, quadrant, architecture, block, requirement, sankey, XY chart
 - Pan, zoom, and checkerboard background for transparent diagrams
 - Right-click context menu for quick export
 
 **Output**
 
-- Export SVG or PNG (PNG rendered at 2× resolution)
+- Export SVG or PNG (PNG is enlarged automatically)
 - Copy PNG directly to clipboard
 - Shareable URL — diagram state encoded in the URL hash, no server needed
 - Embeddable iframe via `embed.html` — just URL-encode the Mermaid text into `?text=` and drop it in an `<iframe>` (see [Embedding](#embedding) below)
@@ -212,7 +212,7 @@ base64). See [`public/llms.txt`](public/llms.txt) for the full format.
 - [SVGO](https://github.com/svg/svgo) — SVG optimization on export
 - [pako](https://github.com/nodeca/pako) — deflate compression for shareable URLs
 
-All production dependencies are bundled locally — no CDN required at runtime.
+JavaScript dependencies are bundled locally. The Chinese handwriting font is loaded from a CDN when needed.
 
 ---
 

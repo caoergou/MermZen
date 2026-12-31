@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画时序图
 description: 学习时序图的参与者声明、消息样式、循环/条件结构，以 HTTP 登录接口为例展示完整的 API 调用链路。
 date: 2026-03-04
+updated: 2026-03-25
 slug: sequence
 ---
 

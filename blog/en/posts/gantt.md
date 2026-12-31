@@ -2,6 +2,7 @@
 title: How to Draw Gantt Charts in Mermaid
 description: Complete tutorial on Gantt charts in Mermaid, covering task dependencies, critical path marking, milestones, and weekend/holiday exclusion.
 date: 2026-03-04
+updated: 2026-03-25
 slug: gantt
 ---
 

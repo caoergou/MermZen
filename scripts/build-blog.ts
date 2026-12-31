@@ -138,6 +138,7 @@ function buildLang(lang: string): PostInfo[] {
       title: meta.title || slug,
       description: meta.description || '',
       date: meta.date || '',
+      updated: meta.updated || meta.date || '',
       slug,
       body: bodyHTML,
     });

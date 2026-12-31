@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画用户旅程图
 description: 深入讲解 Mermaid 用户旅程图的阶段划分、触点定义、情感曲线等语法，附电商购物流程的完整实战示例，包含痛点分析与应用场景。
 date: 2026-03-05
+updated: 2026-03-25
 slug: journey
 ---
 
@@ -185,7 +186,7 @@ journey
 掌握用户旅程图后，您可以：
 - 结合 [Mermaid 时序图](sequence.html) 分析系统交互
 - 使用 [Mermaid 流程图](flowchart.html) 绘制业务流程
-- 查看 [Mermaid 图表速查表](../cheat-sheet.html) 获取完整语法参考
+- 查看 [Mermaid 图表速查表](cheat-sheet.html) 获取完整语法参考
 
 ---
 

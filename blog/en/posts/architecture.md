@@ -2,6 +2,7 @@
 title: How to Draw Architecture Diagrams in Mermaid
 description: Comprehensive guide to Mermaid architecture diagram syntax including groups, services, mandatory edge anchors, and the real layout limitations you'll hit in practice.
 date: 2026-03-05
+updated: 2026-07-01
 slug: architecture
 ---
 

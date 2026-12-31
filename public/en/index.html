@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MermZen: Free Hand-Drawn Mermaid Diagram Editor</title>
+  <meta name="description" content="MermZen is a free, open-source online Mermaid editor with a hand-drawn style, PNG and SVG export, shareable links and iframe embedding.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mermzen.itseric.dev/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://mermzen.itseric.dev/zh/">
+  <link rel="alternate" hreflang="en" href="https://mermzen.itseric.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://mermzen.itseric.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MermZen: Free Hand-Drawn Mermaid Diagram Editor">
+  <meta property="og:description" content="MermZen is a free, open-source online Mermaid editor with a hand-drawn style, PNG and SVG export, shareable links and iframe embedding.">
+  <meta property="og:url" content="https://mermzen.itseric.dev/en/">
+  <meta property="og:site_name" content="MermZen">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://mermzen.itseric.dev/assets/editor-en.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg">
+  <link rel="stylesheet" href="/landing.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/en/"><img src="/logo.svg" alt="" width="28" height="28">MermZen</a>
+    <a href="/zh/" hreflang="zh-Hans">中文</a>
+  </header>
+  <main>
+    <h1>Turn Mermaid code into hand-drawn diagrams</h1>
+    <p class="lead">MermZen is a free, open-source online Mermaid editor. Write code on the left, see the diagram on the right, then export it as PNG or SVG. No account needed.</p>
+    <p class="actions"><a class="primary" href="/?lang=en">Open the editor</a><a href="/blog/en/">Read the tutorials</a></p>
+    <iframe src="/embed.html?text=flowchart%20LR%0A%20%20A%5BWrite%20code%5D%20--%3E%20B%5BSee%20diagram%5D%20--%3E%20C%5BExport%20or%20share%5D" title="Hand-drawn flowchart rendered by MermZen" loading="lazy"></iframe>
+    <h2>What you can do</h2>
+    <dl>
+      <div><dt>Draw in a hand-drawn style</dt><dd>Flowcharts use sketched lines by default, with handwriting fonts for English and Chinese.</dd></div>
+      <div><dt>Export PNG or SVG</dt><dd>Fonts are embedded in the file, so it looks right on other computers.</dd></div>
+      <div><dt>Share a link</dt><dd>The diagram is stored in the link. Anyone who opens it can view and edit it.</dd></div>
+      <div><dt>Embed it anywhere</dt><dd>Use one iframe to add a diagram to a blog, document or AI app.</dd></div>
+    </dl>
+    <h2>Supported diagrams</h2>
+    <p>17 types: flowchart, sequence, class, state, ER, Gantt, pie, mindmap, timeline, Git, user journey, quadrant, architecture, block, requirement, sankey and XY chart.</p>
+    <h2>Common questions</h2>
+    <h3>Is MermZen free?</h3>
+    <p>Yes, with no ads. The code is open source under the MIT license.</p>
+    <h3>Is my diagram uploaded?</h3>
+    <p>Rendering and export run in your browser. Share links from the editor keep the diagram after the #, which is not sent to the server. A ?text= link is sent as part of the address, so do not use it for private content.</p>
+    <h3>How is it different from mermaid.live?</h3>
+    <p>MermZen focuses on hand-drawn diagrams, Chinese text and a simple editor. The official editor offers AI repair and offline use. <a href="/blog/en/mermzen-vs-mermaid-live.html">See the comparison</a>.</p>
+    <h3>Can AI create a diagram link?</h3>
+    <p>Yes. URL-encode the Mermaid code and append it to ?text=. <a href="/blog/en/embed-ai-generated-diagrams.html">See how</a>.</p>
+    <h2>Start here</h2>
+    <ul>
+      <li><a href="/blog/en/hand-drawn-export.html">How to export hand-drawn Mermaid diagrams</a></li>
+      <li><a href="/blog/en/embed-ai-generated-diagrams.html">How to embed AI-generated Mermaid diagrams</a></li>
+      <li><a href="/blog/en/flowchart.html">How to draw flowcharts in Mermaid</a></li>
+      <li><a href="/blog/en/cheat-sheet.html">Mermaid cheat sheet</a></li>
+    </ul>
+  </main>
+  <footer>Made by <a href="https://itseric.dev">Eric Cao</a> · <a href="https://github.com/caoergou/MermZen">GitHub</a></footer>
+</body>
+</html>

@@ -27,6 +27,16 @@ Drop that URL into an `<iframe>` and you have a live, pannable, zoomable diagram
         width="100%" height="500" style="border:none"></iframe>
 ```
 
+Privacy: `?text=` and `?code=` are sent to the web server as part of the URL. Use the `#hash` form for private diagrams.
+
+## Guides
+
+- [About MermZen](https://mermzen.itseric.dev/en/) ([中文](https://mermzen.itseric.dev/zh/))
+- [Export hand-drawn diagrams](https://mermzen.itseric.dev/blog/en/hand-drawn-export.html)
+- [Embed AI-generated diagrams](https://mermzen.itseric.dev/blog/en/embed-ai-generated-diagrams.html)
+- [MermZen vs mermaid.live](https://mermzen.itseric.dev/blog/en/mermzen-vs-mermaid-live.html)
+- [Mermaid cheat sheet](https://mermzen.itseric.dev/blog/en/cheat-sheet.html)
+
 ## Opening / embedding a diagram via URL
 
 There are two endpoints:
@@ -132,12 +142,14 @@ compressed payload, and if that fails it is treated as URL-encoded plain text.
 
 ## Supported diagram types
 
-flowchart, sequenceDiagram, classDiagram, stateDiagram-v2, erDiagram, gantt, pie, mindmap, architecture-beta, gitGraph, block-beta
+flowchart, sequenceDiagram, classDiagram, stateDiagram-v2, erDiagram, gantt, pie, mindmap, timeline, gitGraph, journey, quadrantChart, architecture-beta, block-beta, requirementDiagram, sankey-beta, xychart-beta
+
+Rendered with Mermaid 11.17.2, `securityLevel: strict`.
 
 ## Features
 
 - Live preview with 300ms debounce
-- Export as SVG or PNG (2x resolution)
+- Export as SVG or PNG (PNG is enlarged automatically)
 - 5 themes: default, dark, forest, neutral, base
 - Hand-drawn style toggle
 - Shareable URL via `?text=`, `?code=`, or `#hash`

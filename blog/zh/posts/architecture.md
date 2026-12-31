@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画架构图
 description: 深入讲解 Mermaid 架构图的 group/service 语法、强制锚点规则，以及实测验证过的真实布局局限。
 date: 2026-03-05
+updated: 2026-07-01
 slug: architecture
 ---
 

@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画时间线图
 description: 深入讲解 Mermaid 时间线图的阶段划分、事件描述、时间轴展示等语法，附产品开发规划的完整实战示例。
 date: 2026-03-05
+updated: 2026-03-25
 slug: timeline
 ---
 
