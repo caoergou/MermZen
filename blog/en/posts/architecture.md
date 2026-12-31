@@ -11,7 +11,7 @@ slug: architecture
 
 Architecture diagrams visualize system components, their groupings, and how they connect — ideal for system design, architecture reviews, and technical documentation. Mermaid uses the `architecture-beta` diagram type, built around `group` and `service` declarations plus explicitly anchored edges.
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGM9q1UCK4sLknNjVWqBQCjdBW9" width="100%" height="500" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGM9q1UCK4sLknNjVWqBQCjdBW9" width="100%" height="500" frameborder="0"></iframe>
 
 ## Why Use Architecture Diagrams?
 
@@ -47,7 +47,7 @@ Architecture diagrams visualize system components, their groupings, and how they
 architecture-beta
     group sys(cloud)[My System]
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGM9q1UCK4sLknNjVWqBQCjdBW9" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGM9q1UCK4sLknNjVWqBQCjdBW9" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 A `group` is a labeled container: `group id(icon)[Title]`. The 5 built-in icons are `cloud`, `database`, `disk`, `internet`, and `server` — that's the complete icon set, there's no way to add custom icons (e.g. a specific cloud provider's logo) without a full JS integration most users won't have.
 
@@ -64,7 +64,7 @@ architecture-beta
     service store(database)[Database] in sys
     service ext(server)[Payment System]
 ```
-<a href="https://eric.run.place/MermZen/#eJx1zj8LwjAQBfCvcmRKQBfHjiJuguCYdkjTowbbi1wupUH87lL8A4Ju9-D3HndTk6o2K-VVpRz7cxD0khnXLYqrCQCg55ivkErSfoi5M_ZQ4FSS4NjU9CQJeQoeIQcdSJAJxdg9RxKkroFAS_2bDrEPXi8J2dit85e_NElk1J0T17qExu5e12-Ns3xmj66MSPJ-V90fy91ULw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJx1zj8LwjAQBfCvcmRKQBfHjiJuguCYdkjTowbbi1wupUH87lL8A4Ju9-D3HndTk6o2K-VVpRz7cxD0khnXLYqrCQCg55ivkErSfoi5M_ZQ4FSS4NjU9CQJeQoeIQcdSJAJxdg9RxKkroFAS_2bDrEPXi8J2dit85e_NElk1J0T17qExu5e12-Ns3xmj66MSPJ-V90fy91ULw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 `service id(icon)[Title] in groupId` places a service inside a group. Leave off `in groupId` to render a service **outside** any group — useful for external systems ("Payment System" above renders outside "My System").
 
@@ -83,7 +83,7 @@ architecture-beta
     logic:B -- T:store
     logic:R -- L:ext
 ```
-<a href="https://eric.run.place/MermZen/#eJx1jrEKwjAQhl_lyNSAXRwzFnFSEHVLO6TpUYNtIsmltIjvLm1VVHT77-O7u__KOiaWC6aZYMrrkyHUFD2mJZLKLQBA7V28QBhCohsXKy63AxyGQNgWuZ2VgL4zGiGaxFhCb5G4XHtnCW1VgLHj-qfauNroZJzQc5kpff6rBnIek0qRKlVALleP9NvGnl5nd2po0dJ33WhEBmkKRzG1mOEUn3x6-c73I98I7Ind7jFTaFE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJx1jrEKwjAQhl_lyNSAXRwzFnFSEHVLO6TpUYNtIsmltIjvLm1VVHT77-O7u__KOiaWC6aZYMrrkyHUFD2mJZLKLQBA7V28QBhCohsXKy63AxyGQNgWuZ2VgL4zGiGaxFhCb5G4XHtnCW1VgLHj-qfauNroZJzQc5kpff6rBnIek0qRKlVALleP9NvGnl5nd2po0dJ33WhEBmkKRzG1mOEUn3x6-c73I98I7Ind7jFTaFE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 **Edge anchors are mandatory, not optional**: `serviceA:DIR -- DIR:serviceB` where `DIR` is `T`/`B`/`L`/`R`. Leaving one off is a **hard parse error**, not a fallback to some default side — there's no default. Use `-->` instead of `--` for a directional arrowhead.
 
@@ -106,7 +106,7 @@ architecture-beta
     orders:R -- L:payments
     api:R -- L:cache
 ```
-<a href="https://eric.run.place/MermZen/#eJx9j81qwzAQhF9l0UmG-tKjbkkLpVBIqAs5ODmspKUWSSQhyTEm5N2LqrgmYHrb_WZmf67swsTzE1NMMAyqM4lU6gPVkhLuLQDAd3C9hzhGrk6u11XbdM5DM8ZE58PeFlOkcDGKYCDJjU0ULKWq3ZGElfcHMDYPeLSiNzzXFKp2tX2HN0w04LhsdkFTiH_-TW6hKeJywuN4JpvmzLaA_1Naco0JJUaatrze--WAQtUR1yYeq7ahGI2z8JLZbC-BgaRYQ13Dl0BvCkNvJlYeLLjUk6LlA_3M9ENM782D7sLvQez2A-ICnus" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJx9j81qwzAQhF9l0UmG-tKjbkkLpVBIqAs5ODmspKUWSSQhyTEm5N2LqrgmYHrb_WZmf67swsTzE1NMMAyqM4lU6gPVkhLuLQDAd3C9hzhGrk6u11XbdM5DM8ZE58PeFlOkcDGKYCDJjU0ULKWq3ZGElfcHMDYPeLSiNzzXFKp2tX2HN0w04LhsdkFTiH_-TW6hKeJywuN4JpvmzLaA_1Naco0JJUaatrze--WAQtUR1yYeq7ahGI2z8JLZbC-BgaRYQ13Dl0BvCkNvJlYeLLjUk6LlA_3M9ENM782D7sLvQez2A-ICnus" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 Six services, each edge a straight R-L or T-B connection, no service reached from two different directions — this is deliberate, and it's the whole point of the next section.
 
@@ -153,4 +153,4 @@ For system diagrams with more than ~8 components, or anything needing precise la
 
 ---
 
-To try the above code in MermZen, click [Open Editor](https://eric.run.place/MermZen/) and paste the code there.
+To try the above code in MermZen, click [Open Editor](https://mermzen.itseric.dev/) and paste the code there.

@@ -10,7 +10,7 @@ slug: sequence
 <span class="post-meta">2026-03-04 · MermZen Tutorial
 
 Sequence diagrams show interactions between participants over time. They answer the question: **Who sends what to whom at which moment?** Perfect for API flows, user-system interaction, and microservice communication.
-<iframe src="https://eric.run.place/MermZen/embed.html#K04tLE3NS051yUxML0rM5VIAgpz8_AKFZ-v7X86aomBsoPB8-SSwMAg8XbfoWcf256vX69rZPZvT-7Rr4dOZK6wUnu5vfrF987PFDc-2dsPVwuV1gYrhGq0UCvLz0sGKUvNSAA" width="100%" height="500" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#K04tLE3NS051yUxML0rM5VIAgpz8_AKFZ-v7X86aomBsoPB8-SSwMAg8XbfoWcf256vX69rZPZvT-7Rr4dOZK6wUnu5vfrF987PFDc-2dsPVwuV1gYrhGq0UCvLz0sGKUvNSAA" width="100%" height="500" frameborder="0"></iframe>
 
 ## Why Use Sequence Diagrams?
 
@@ -34,7 +34,7 @@ sequenceDiagram
     API-->>Frontend: 200 OK + Token
     Frontend-->>User: Redirect to dashboard
 ```
-<a href="https://eric.run.place/MermZen/#bY47bwIxEIT_yshlCAJRukCKeEhRQIe4S5dm8a3AAuyLbWgQ_z17saw8Xdhaz7czc1NXpSePyiitIr9f2BmeW9oHOr85yCGTfMBr5JDnjkKyxnbkEpbBu8Su_as8bZ5B8fOpOVz_W55Toh1Fzkq--5jhdFp8NWYna444-b11mSiSUGKusanqBiPq7OgbJIroJUCjXqwWswYPWG6rNS4SEjNYkGGx6wugld8vox99JuMxqhcM0Pgj_64kZL-vseXWBjYJyYtZPOw8hVbdPwA" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#bY47bwIxEIT_yshlCAJRukCKeEhRQIe4S5dm8a3AAuyLbWgQ_z17saw8Xdhaz7czc1NXpSePyiitIr9f2BmeW9oHOr85yCGTfMBr5JDnjkKyxnbkEpbBu8Su_as8bZ5B8fOpOVz_W55Toh1Fzkq--5jhdFp8NWYna444-b11mSiSUGKusanqBiPq7OgbJIroJUCjXqwWswYPWG6rNS4SEjNYkGGx6wugld8vox99JuMxqhcM0Pgj_64kZL-vseXWBjYJyYtZPOw8hVbdPwA" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Declaring Participants
 
@@ -44,7 +44,7 @@ sequenceDiagram
     participant Server
     participant Database
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1EILU4twhQNTi0qwybukliSmJRYnKpUCwC2TiLE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1EILU4twhQNTi0qwybukliSmJRYnKpUCwC2TiLE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 - `sequenceDiagram` declares the diagram type
 - `participant name` controls the order of participants (left → right)
@@ -61,7 +61,7 @@ sequenceDiagram
     A--)B: Dashed async arrow
     A-xB: Solid with cross (failure)
 ```
-<a href="https://eric.run.place/MermZen/#eJxtjL0KwjAQgF_lyNSAWRwzBFr6Bq4uRzxtoObqnWkV8d1FawuC8_fzMKPx242JxhulS6EcqU14EjzvMwBA7UJoPOy4TwfggTKgCE9Q6T3HTjhzUTurjXMh1B5a1I5-ZSEdOCvZZWrXJ75Hs7fAD_1e_uDb2k7p2kEUVoXqiKkvQtY8X-APQ6g" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJxtjL0KwjAQgF_lyNSAWRwzBFr6Bq4uRzxtoObqnWkV8d1FawuC8_fzMKPx242JxhulS6EcqU14EjzvMwBA7UJoPOy4TwfggTKgCE9Q6T3HTjhzUTurjXMh1B5a1I5-ZSEdOCvZZWrXJ75Hs7fAD_1e_uDb2k7p2kEUVoXqiKkvQtY8X-APQ6g" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ### Arrow Type Selection Guide
 
@@ -87,7 +87,7 @@ sequenceDiagram
     
     Client-xServer: Request timeout (failure)
 ```
-<a href="https://eric.run.place/MermZen/#bY-xDoIwEIZfpelEE1kcGVh0cCRK4uJSmwMvwhXbK9EY392aAovccMPdd_flf8tRFtuNNLKQHh4ByMAedet0fyERa9CO0eCgicWuQyD-n5_AjeDSPPVE5mWZVoU41HUl3E_gWWT-RUYlMgF5RNPNgvrBkgeROeDgSK18V_PzM1xP1tyBRQ_e6zZe6RWFmg1V8DdBlrFBoxktTfxiXbM9Z9txSsHYgw0xTaOxCw6U_HwB" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#bY-xDoIwEIZfpelEE1kcGVh0cCRK4uJSmwMvwhXbK9EY392aAovccMPdd_flf8tRFtuNNLKQHh4ByMAedet0fyERa9CO0eCgicWuQyD-n5_AjeDSPPVE5mWZVoU41HUl3E_gWWT-RUYlMgF5RNPNgvrBkgeROeDgSK18V_PzM1xP1tyBRQ_e6zZe6RWFmg1V8DdBlrFBoxktTfxiXbM9Z9txSsHYgw0xTaOxCw6U_HwB" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Best Practices
 
@@ -134,7 +134,7 @@ sequenceDiagram
     API-->>Frontend: Return result
     Frontend-->>User: Display data
 ```
-<a href="https://eric.run.place/MermZen/#ZU_LCsJADPyVsGe9CF72IIhF8CI-8OYlboMutLt1NxVF_HfTrvXVHAKZmWQmd3VRejRQRmkV6VyTM5RZPAYs9w6k0LAPsIsU0lxhYGtshY5hHrxjcnmfma4WfXCG5kR9OEPGA8YXk_rSM4G_UHIedBINGzK-LMWTcg0lXmH8fSt-32g2h5NJF1LDVjqE5snISdJxIpPEuokNBosisTIJ0abWsK4p3IR8v9Diw26zneBk-bP6470hroMT91gX_-YibLJqyGysCrxBLu-qxxM" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#ZU_LCsJADPyVsGe9CF72IIhF8CI-8OYlboMutLt1NxVF_HfTrvXVHAKZmWQmd3VRejRQRmkV6VyTM5RZPAYs9w6k0LAPsIsU0lxhYGtshY5hHrxjcnmfma4WfXCG5kR9OEPGA8YXk_rSM4G_UHIedBINGzK-LMWTcg0lXmH8fSt-32g2h5NJF1LDVjqE5snISdJxIpPEuokNBosisTIJ0abWsK4p3IR8v9Diw26zneBk-bP6470hroMT91gX_-YibLJqyGysCrxBLu-qxxM" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Comparison with Other Diagrams
 
@@ -165,7 +165,7 @@ sequenceDiagram
         Server-->>Client: 401 Unauthorized
     end
 ```
-<a href="https://eric.run.place/MermZen/#eJyFTrsKAjEQ_JUltQfxtEqR5hQUCwuxu2a9LGcgbs4kF1Dx30Xio9OphnkxN5GFqieiE0pEOo_EHS0s9gFPLQMAOO8HWGYKF5jJWLQnGmeJU6X1jkKmoGBFGNKBMMFguf8Gi19VWpeKgsG_fWLTcqHoEjSBDHGy6CJkdNb8WqmlhO3mteMiwZr_duZyCnvGMR19sFcynxfi_gCNZlG6" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyFTrsKAjEQ_JUltQfxtEqR5hQUCwuxu2a9LGcgbs4kF1Dx30Xio9OphnkxN5GFqieiE0pEOo_EHS0s9gFPLQMAOO8HWGYKF5jJWLQnGmeJU6X1jkKmoGBFGNKBMMFguf8Gi19VWpeKgsG_fWLTcqHoEjSBDHGy6CJkdNb8WqmlhO3mteMiwZr_duZyCnvGMR19sFcynxfi_gCNZlG6" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Full Example: HTTP Login Flow
 
@@ -198,8 +198,8 @@ sequenceDiagram
         Browser-->>User: Show error message
     end
 ```
-<a href="https://eric.run.place/MermZen/#eJx9kVFP20AQhP_KyE9QxSKNoJVOqquWGkhLSBob5SVSddjbcMK5C3uXRCjyf0c-Ow4Fl8e73dlvZ2cXbAIx6AVZIAJLj2vSGf1QcsFyOdcAIDNnGLeWuH6vJDuVqZXUDt_ZbDsL3ybDhHjTVZpSruzb79FT8vt6rutCRQujqBkvkKzvlsqhMAvVdDSlMIpalMBknKQ4kSt14juxW1tiLZfUw0pauzWcl3tEKwujyK8kcBmnNeLPX6kK0arLWuG7wn-JF1IVyMxaOxz1j7tme18CSXwdn6f4gIvpeIRqssXsKp7G2FO-fK3FXvAKU90DTJnhfM-QhcOkMYWNLFRe_7_mv5hySZpYOsLPWYrUPJDG0VUyOPt03C1tzpLEKSxZq4wWO1fJSnzupL2MbNDvY_wLtaDnXZYHzSG-Q8bOMEFpFCaTRfWSC3qrCKPo1vdX2zFlDs4gl_b-zkhutqLCEmZs9KLN_V2Hw5vz6XvJ_9_laf8jdsRsWGAeDLUP4gANOiy3BpJ7s4XXYknWtm5J50H5DAJ8KvE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJx9kVFP20AQhP_KyE9QxSKNoJVOqquWGkhLSBob5SVSddjbcMK5C3uXRCjyf0c-Ow4Fl8e73dlvZ2cXbAIx6AVZIAJLj2vSGf1QcsFyOdcAIDNnGLeWuH6vJDuVqZXUDt_ZbDsL3ybDhHjTVZpSruzb79FT8vt6rutCRQujqBkvkKzvlsqhMAvVdDSlMIpalMBknKQ4kSt14juxW1tiLZfUw0pauzWcl3tEKwujyK8kcBmnNeLPX6kK0arLWuG7wn-JF1IVyMxaOxz1j7tme18CSXwdn6f4gIvpeIRqssXsKp7G2FO-fK3FXvAKU90DTJnhfM-QhcOkMYWNLFRe_7_mv5hySZpYOsLPWYrUPJDG0VUyOPt03C1tzpLEKSxZq4wWO1fJSnzupL2MbNDvY_wLtaDnXZYHzSG-Q8bOMEFpFCaTRfWSC3qrCKPo1vdX2zFlDs4gl_b-zkhutqLCEmZs9KLN_V2Hw5vz6XvJ_9_laf8jdsRsWGAeDLUP4gANOiy3BpJ7s4XXYknWtm5J50H5DAJ8KvE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ---
 
-To try the above code in MermZen, click [Open Editor](https://eric.run.place/MermZen/) and paste the code there.
+To try the above code in MermZen, click [Open Editor](https://mermzen.itseric.dev/) and paste the code there.

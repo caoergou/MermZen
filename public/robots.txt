@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eric.run.place/MermZen/sitemap.xml
+Sitemap: https://mermzen.itseric.dev/sitemap.xml

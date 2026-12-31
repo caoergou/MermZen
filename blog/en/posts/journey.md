@@ -17,7 +17,7 @@ User Journey Maps are **core tools in UX design** for visualizing the complete p
 
 Mermaid uses the `journey` keyword for user journey diagrams.
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslLKyi8tykutjMlTUFBQKMksyUlVCC1OLVLwgogruGQmphcl5iqEgKSUagEtyROq" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJyrVipTsjLSUUpWslLKyi8tykutjMlTUFBQKMksyUlVCC1OLVLwgogruGQmphcl5iqEgKSUagEtyROq" width="100%" height="600" frameborder="0"></iframe>
 
 ## The Rating System: Why 1-5?
 
@@ -74,7 +74,7 @@ journey
       Confirm Receipt : 5: User
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJx1Ub1OwzAYfJVTZqZSlmwohQFREbXAxGLZR_NRx44-u6kqxLujtI1ooWy27nx__iz6opxcFbYoi4-40cDdWwCALNkTyyZ2nYQVHg5YidpIQB0lZNTU1NFm6Xl4k4ZLDJhJsrGnHqWAJY3aBndhJYEocVPiJVFH-Nah8mLXKDE5R5bRivGY04nBgja2LYMze5cS01PyaF7FkMRR96RRp9boNjZjxmzEY0HjhlZ_kgxnLNgLt3gVbg-k6TmpVrFEFdvOqKR9kutLSeqN2sYk_tR0yBGV0fzX-V68HxjKlC7sQE-bUZtdy5AxZ26i-893Ri-n6z-pow67vIu243a_7B_jSlIWm_Csxq4v9j4qDP9A6U46FF_fPk-3VA" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJx1Ub1OwzAYfJVTZqZSlmwohQFREbXAxGLZR_NRx44-u6kqxLujtI1ooWy27nx__iz6opxcFbYoi4-40cDdWwCALNkTyyZ2nYQVHg5YidpIQB0lZNTU1NFm6Xl4k4ZLDJhJsrGnHqWAJY3aBndhJYEocVPiJVFH-Nah8mLXKDE5R5bRivGY04nBgja2LYMze5cS01PyaF7FkMRR96RRp9boNjZjxmzEY0HjhlZ_kgxnLNgLt3gVbg-k6TmpVrFEFdvOqKR9kutLSeqN2sYk_tR0yBGV0fzX-V68HxjKlC7sQE-bUZtdy5AxZ26i-893Ri-n6z-pow67vIu243a_7B_jSlIWm_Csxq4v9j4qDP9A6U46FF_fPk-3VA" width="100%" height="600" frameborder="0"></iframe>
 
 ### Pain Point Analysis
 
@@ -102,7 +102,7 @@ journey
       Manually Enter Zip Code : 2: User
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxlzbsKAjEQheFXOaS2Wrt0umonCmIjNiEZZWRMlmR2YRXfXbyjtvN_hzmbzthqYLyx5pDaHKnfRgBQViGMaZcyYdEoH_nklFO0GIWQqRTMWITj_uEL-Vu9H1_iUYAVCXnFMqeOoydYDC3WhfIPqFn7_ziNShkTUsdC4f3dovp2cxdbJ9I_BxtuUKdAH2guV9SOS18" width="100%" height="400" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJxlzbsKAjEQheFXOaS2Wrt0umonCmIjNiEZZWRMlmR2YRXfXbyjtvN_hzmbzthqYLyx5pDaHKnfRgBQViGMaZcyYdEoH_nklFO0GIWQqRTMWITj_uEL-Vu9H1_iUYAVCXnFMqeOoydYDC3WhfIPqFn7_ziNShkTUsdC4f3dovp2cxdbJ9I_BxtuUKdAH2guV9SOS18" width="100%" height="400" frameborder="0"></iframe>
 
 **Problem**: Average score ~2.5, multiple steps requiring manual operation.
 
@@ -117,7 +117,7 @@ journey
       Zip Code Auto-fill : 5: User
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxVzT0LwjAUheG_csisi-iSLRQEJwdxKS6S3JYrMSnJjVDF_y5t_MD5PLznoW5KrxbKKq0usaRA4ykAgLB4gumEEvaD8JXvZ-EYNIxziXKGKRI79r76THaasWXvP6QumOXSkZAVNCwjNDYax0zpK97NQ-l7ynNoF4Yi0Fj_y5YHNNFRjU7_v5p6vgCHnUKT" width="100%" height="400" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJxVzT0LwjAUheG_csisi-iSLRQEJwdxKS6S3JYrMSnJjVDF_y5t_MD5PLznoW5KrxbKKq0usaRA4ykAgLB4gumEEvaD8JXvZ-EYNIxziXKGKRI79r76THaasWXvP6QumOXSkZAVNCwjNDYax0zpK97NQ-l7ynNoF4Yi0Fj_y5YHNNFRjU7_v5p6vgCHnUKT" width="100%" height="400" frameborder="0"></iframe>
 
 **Result**: Score improved to 4.7, steps reduced from 4 to 3, user completion rate significantly increased.
 
@@ -146,7 +146,7 @@ journey
       Confirm Receipt : 5: User
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJx1kc1OwzAQhF9llTNcClxyg7SgIgRRCjcu1maaLCR2WTspBfHuKE2D-hNulmd29vP4O2qjeHIWcRRHb65Ri82rJSIKEirQ7DxxdQ1l0IuH0n1viWlWuyDOmoqSRlvQ3HopyuD7YQ_uVHoEcsrArrDSXfQqDVdf6B0xXcbb_EGfYikWlOGjEUUNGzzFdHVoStXlDQfK4GGUy-OYAWJul05rsz3fmVBCxRZDyKIf3WWNbLlRt_agKYKRyp-iJq5eGe1YW8F6JGAwpCqMTr8Yg0wb5dJsF7H4vaqu85yCo8RoOM2-larqHArfJU8O1QUqcKDUbLoGjzd3ZHYpWtOT5tD_2puikha6odnnCiqwjL8P2AUvGuYe4AjvwRXig7CnZzX8LrYY66-HyMCQ1d4bo59f2zXSlw" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJx1kc1OwzAQhF9llTNcClxyg7SgIgRRCjcu1maaLCR2WTspBfHuKE2D-hNulmd29vP4O2qjeHIWcRRHb65Ri82rJSIKEirQ7DxxdQ1l0IuH0n1viWlWuyDOmoqSRlvQ3HopyuD7YQ_uVHoEcsrArrDSXfQqDVdf6B0xXcbb_EGfYikWlOGjEUUNGzzFdHVoStXlDQfK4GGUy-OYAWJul05rsz3fmVBCxRZDyKIf3WWNbLlRt_agKYKRyp-iJq5eGe1YW8F6JGAwpCqMTr8Yg0wb5dJsF7H4vaqu85yCo8RoOM2-larqHArfJU8O1QUqcKDUbLoGjzd3ZHYpWtOT5tD_2puikha6odnnCiqwjL8P2AUvGuYe4AjvwRXig7CnZzX8LrYY66-HyMCQ1d4bo59f2zXSlw" width="100%" height="600" frameborder="0"></iframe>
 
 ### Key Insights
 
@@ -189,4 +189,4 @@ After mastering user journey diagrams, you can:
 
 ---
 
-To try the above code in MermZen, click [Open Editor](https://eric.run.place/MermZen/) and paste the code there.
+To try the above code in MermZen, click [Open Editor](https://mermzen.itseric.dev/) and paste the code there.

@@ -11,7 +11,7 @@ slug: timeline
 
 时间线图用于可视化项目进度、历史事件、产品开发规划等时间相关的信息，适合项目管理、历史研究、产品规划等场景。Mermaid 使用 `timeline` 关键字声明时间线图。
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslIqycxNzcnMS43JU1BQUCjJLMlJVXg6e9-LhSueLWh_uWiGUi0AbdkS8g" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJyrVipTsjLSUUpWslIqycxNzcnMS43JU1BQUCjJLMlJVXg6e9-LhSueLWh_uWiGUi0AbdkS8g" width="100%" height="600" frameborder="0"></iframe>
 
 ## 声明图表
 
@@ -21,7 +21,7 @@ slug: timeline
 timeline
     title 图表标题
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslIqycxNzcnMS43JU1BQUCjJLMlJVXg6e9-LhSueLWh_uWiGUi0AbdkS8g" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqycxNzcnMS43JU1BQUCjJLMlJVXg6e9-LhSueLWh_uWiGUi0AbdkS8g" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 阶段划分
 
@@ -43,7 +43,7 @@ timeline
       - API 开发
       - 数据库开发
 ```
-<a href="https://eric.run.place/MermZen/#eJxtjs1qAjEUhV_lknUFHV1l59KdD9BdmcWAdTV0I4X4Q-lY1GmluKhNGREUhIxiK20s9mXmJuYtpAQ6obg93zkfp0VuCPUuyBWhJAyu_UbQ9C-bAABhEDZ8yOQCx238Zjh6VJOdmbxr-WMLXtGrFIoloGCSL_0iME6xv7QMoABmytSmg_d3isd5qvpMTVPDIuQPrscDCorvFO8dxeEoknyht3u9f7PM8Tyv1UCgHLt1qyoDBYwGepXa386l5MO8zvCzixuWp5mcZ_IJBdfDteup_Hri4RlPtV6D_9nfIQvI7QnovJw7" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJxtjs1qAjEUhV_lknUFHV1l59KdD9BdmcWAdTV0I4X4Q-lY1GmluKhNGREUhIxiK20s9mXmJuYtpAQ6obg93zkfp0VuCPUuyBWhJAyu_UbQ9C-bAABhEDZ8yOQCx238Zjh6VJOdmbxr-WMLXtGrFIoloGCSL_0iME6xv7QMoABmytSmg_d3isd5qvpMTVPDIuQPrscDCorvFO8dxeEoknyht3u9f7PM8Tyv1UCgHLt1qyoDBYwGepXa386l5MO8zvCzixuWp5mcZ_IJBdfDteup_Hri4RlPtV6D_9nfIQvI7QnovJw7" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 详细事件描述
 
@@ -69,7 +69,7 @@ timeline
       - 系统功能测试
       - 生产环境部署
 ```
-<a href="https://eric.run.place/MermZen/#eJxlkM9OwkAQh19l07NePHLz6M0H8GY4kCAn4sWYNBaxQFmL0sRQLJYLJDRb_EOpID5NZ2f7FkYmKascJ99vfvNlroxLo3R0YJwbJaNeuShXK7XyWY0xxuqVerXM8vATfZHfOTjt4LhHCKMoS838KZFiwUosH5ry9QbspgzcLOVq0gD7gZKMHTIQjrRd7E-lvaSomlv40t8lMBQgBnRKORb4H9q2nYAYwJcJ9z0lwqL512HlFA74vsb1SIlvJcIs5TJIZNDYc9iGiFF0l5DeXHYFrB4JqLgBf3DblMOYVklXe0Wr0CDPLOUgAuRzTaDVxVmMnpM_jymkMZfjLGbHpyfsPyqs9D6MIvD94qZcdFTsZSnPrSlu3rTerge31g77TWm7NGq_3_4E2iNlbfZYf5StJshjGFtUblz_APScLvI" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJxlkM9OwkAQh19l07NePHLz6M0H8GY4kCAn4sWYNBaxQFmL0sRQLJYLJDRb_EOpID5NZ2f7FkYmKascJ99vfvNlroxLo3R0YJwbJaNeuShXK7XyWY0xxuqVerXM8vATfZHfOTjt4LhHCKMoS838KZFiwUosH5ry9QbspgzcLOVq0gD7gZKMHTIQjrRd7E-lvaSomlv40t8lMBQgBnRKORb4H9q2nYAYwJcJ9z0lwqL512HlFA74vsb1SIlvJcIs5TJIZNDYc9iGiFF0l5DeXHYFrB4JqLgBf3DblMOYVklXe0Wr0CDPLOUgAuRzTaDVxVmMnpM_jymkMZfjLGbHpyfsPyqs9D6MIvD94qZcdFTsZSnPrSlu3rTerge31g77TWm7NGq_3_4E2iNlbfZYf5StJshjGFtUblz_APScLvI" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 完整示例：产品开发规划
 
@@ -97,7 +97,7 @@ timeline
       - 最终功能完善
       - 产品正式发布
 ```
-<a href="https://eric.run.place/MermZen/#eJxlkc1OwkAUhV9l0rUmWlmx05072bsxpgsSZNW4MSbVElK0tCA_IRTBSkKNwBSjYtOCT9M7P29hwlRs6nbOPed8986VdCnl5R3pXMpLavFCKRXLymkZIYTUolpSkLwn51AcetC6gZUGdpN5FTAexEhhH-URnc3iQIP5GMKJeEZoFwE2idGg7RdifPGBRt5u2UKnT-2_CepiwP0k-m7E9DUzdXA-UhnGEnCf-RMaVZNy7G7LNxnvEY1GZLgkwwrD3wy7CZicgIXmP7BanU592jH547MITWkNi059dHhyjLIS6SxIHUPYEjVxYAEeUmuRMo9C6mpiE_J5z_xOwnLwe6RaloVPezT0hCVbKE4Xr1v81YxXPTC72bW5UyVGI121AdW8LUAcWGlrISdIwHGyJOIb0JGinqF_ie0ld6qCB-w6nxgpbaDRyEg2wCZ0K9lMMh_Dyga7CYEuXf8APtE8DQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJxlkc1OwkAUhV9l0rUmWlmx05072bsxpgsSZNW4MSbVElK0tCA_IRTBSkKNwBSjYtOCT9M7P29hwlRs6nbOPed8986VdCnl5R3pXMpLavFCKRXLymkZIYTUolpSkLwn51AcetC6gZUGdpN5FTAexEhhH-URnc3iQIP5GMKJeEZoFwE2idGg7RdifPGBRt5u2UKnT-2_CepiwP0k-m7E9DUzdXA-UhnGEnCf-RMaVZNy7G7LNxnvEY1GZLgkwwrD3wy7CZicgIXmP7BanU592jH547MITWkNi059dHhyjLIS6SxIHUPYEjVxYAEeUmuRMo9C6mpiE_J5z_xOwnLwe6RaloVPezT0hCVbKE4Xr1v81YxXPTC72bW5UyVGI121AdW8LUAcWGlrISdIwHGyJOIb0JGinqF_ie0ld6qCB-w6nxgpbaDRyEg2wCZ0K9lMMh_Dyga7CYEuXf8APtE8DQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 为什么要用时间线图？
 
@@ -266,4 +266,4 @@ timeline
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://eric.run.place/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://mermzen.itseric.dev/)，然后将代码粘贴进去。

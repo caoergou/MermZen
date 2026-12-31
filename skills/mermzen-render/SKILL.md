@@ -12,7 +12,7 @@ compatibility: Requires Node.js 18+ and a local Puppeteer install (npm install p
 
 Render Mermaid code into high-quality SVG or PNG via MermZen's online rendering engine.
 No need to clone any repository — the script uses the deployed MermZen instance at
-`https://eric.run.place/MermZen/embed.html` as the rendering backend.
+`https://mermzen.itseric.dev/embed.html` as the rendering backend.
 
 ## Prerequisites
 
@@ -73,7 +73,7 @@ node scripts/render.mjs --file diagram.mmd --output output.png --format png
 | `--scale`    | `2`                   | Device scale factor for PNG (higher = sharper)         |
 | `--width`    | `1400`                | Minimum PNG canvas width (px); grows to fit large diagrams |
 | `--height`   | `900`                 | Minimum PNG canvas height (px); grows to fit large diagrams |
-| `--base-url` | `https://eric.run.place/MermZen` | Override the MermZen instance URL         |
+| `--base-url` | `https://mermzen.itseric.dev` | Override the MermZen instance URL         |
 
 `--width`/`--height`/`--scale` only affect PNG output — SVG always exports at
 its natural vector size. Diagrams always render at their true 1:1 size (never
@@ -150,5 +150,5 @@ which maps each diagram type to its file and links the cross-cutting docs
 |---------|-----|
 | `Cannot find module 'puppeteer'` | Run `npm install puppeteer` (local, not global — see Prerequisites) |
 | Render hangs / times out with no error | Usually a Mermaid syntax error (e.g. a reserved word, unquoted special character) — check [references/general-syntax.md](references/general-syntax.md) and the diagram type's file linked from [references/INDEX.md](references/INDEX.md) |
-| Timeout / blank output | Check network connectivity (the script fetches from eric.run.place) |
+| Timeout / blank output | Check network connectivity (the script fetches from itseric.dev) |
 | CJK text clipped | Re-run — font CDN may have been slow on first load |

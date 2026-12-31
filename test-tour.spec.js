@@ -1,7 +1,7 @@
 // @ts-check
 import { test, expect } from '@playwright/test';
 
-const FILE_URL = 'http://localhost:56324/MermZen/';  // Dev server
+const FILE_URL = 'http://localhost:56324/';  // Dev server
 
 test.beforeEach(async ({ page }) => {
   // Capture console messages

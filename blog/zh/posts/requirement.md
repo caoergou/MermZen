@@ -11,7 +11,7 @@ slug: requirement
 
 需求图（基于 SysML 需求图）用于展示需求本身、需求之间的关系，以及哪些系统元素满足或验证了这些需求，适合监管类或安全相关项目里的需求可追溯性管理。Mermaid 用 `requirementDiagram` 声明需求图。
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslIqSi0szSxKzU3NK3HJTEwvSsyNyYvJQxJVKC1OLYpPLC3JUKiOyctMsVIwjMkrSa0osVKIUXq-effz3fOf7prydP3O51NWPOvY_mL_7BcLe17sWv1k996Xq3perG-MUYrJK8oszrZSyMhMz4jJK0stykyrzE0tychPsVIoSS0uicmrVaoFAMLsRAA" width="100%" height="300" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJyrVipTsjLSUUpWslIqSi0szSxKzU3NK3HJTEwvSsyNyYvJQxJVKC1OLYpPLC3JUKiOyctMsVIwjMkrSa0osVKIUXq-effz3fOf7prydP3O51NWPOvY_mL_7BcLe17sWv1k996Xq3perG-MUYrJK8oszrZSyMhMz4jJK0stykyrzE0tychPsVIoSS0uicmrVaoFAMLsRAA" width="100%" height="300" frameborder="0"></iframe>
 
 ## 为什么用需求图？
 
@@ -37,7 +37,7 @@ risk: high
 verifymethod: test
 }
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslIqSi0szSxKzU3NK3HJTEwvSsyNyYvJQxJVKC1OLYpPLC3JUKiOyctMsVIwjMkrSa0osVKIUXq-effz3fOf7prydP3O51NWPOvY_mL_7BcLe17sWv1k996Xq3perG-MUYrJK8oszrZSyMhMz4jJK0stykyrzE0tychPsVIoSS0uicmrVaoFAMLsRAA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqSi0szSxKzU3NK3HJTEwvSsyNyYvJQxJVKC1OLYpPLC3JUKiOyctMsVIwjMkrSa0osVKIUXq-effz3fOf7prydP3O51NWPOvY_mL_7BcLe17sWv1k996Xq3perG-MUYrJK8oszrZSyMhMz4jJK0stykyrzE0tychPsVIoSS0uicmrVaoFAMLsRAA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `requirement` 块只需要这四个字段：`id`、`text`、`risk`（`high`/`medium`/`low`）、`verifymethod`（`analysis`/`inspection`/`test`/`demonstration`）。不存在 `type`、`status`、`priority` 字段——这些听起来很合理，但在真实语法里并不存在。`title` 在这个图表类型里也**不是**有效的顶层语句——写了会直接**导致渲染失败**（已实测确认），这点和 architecture-beta、block-beta 不同，那两者里无效的 `title`只是被静默忽略。
 
@@ -71,7 +71,7 @@ risk: low
 verifymethod: analysis
 }
 ```
-<a href="https://eric.run.place/MermZen/#eJyNzj9Lw0AYgPGvctzs5J_lNlEHN2k7HpTj8rZ5afImvneNhtLVoSh2KEixIN2yu4il9sskTT-GCGqLdHB-ht8zkJlUhwfSSiUZrvvIEAP5czRdNrEmTUgeuGMsNLZZmBTbv0EMNGGgxJEmD7deCS3r10W9eKneJ-vHcfnxLBoXzZY4vbrUUhOj6ykRQ4D9WFMGjJ08Bh8mgRJILgXrMSFNwy89DXOH1kS7uAPOgNtsbO-HPt5Db1bjzfy-mhXV3VO5nK5nD9VoXk2L8m203YiSm78PhkyUO3TfBwE47NJZQs6zQfLCgw3bzu_oJ3v0crmqJ4Vo5Sk0LWPq_2vK4Sf5NK64" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyNzj9Lw0AYgPGvctzs5J_lNlEHN2k7HpTj8rZ5afImvneNhtLVoSh2KEixIN2yu4il9sskTT-GCGqLdHB-ht8zkJlUhwfSSiUZrvvIEAP5czRdNrEmTUgeuGMsNLZZmBTbv0EMNGGgxJEmD7deCS3r10W9eKneJ-vHcfnxLBoXzZY4vbrUUhOj6ykRQ4D9WFMGjJ08Bh8mgRJILgXrMSFNwy89DXOH1kS7uAPOgNtsbO-HPt5Db1bjzfy-mhXV3VO5nK5nD9VoXk2L8m203YiSm78PhkyUO3TfBwE47NJZQs6zQfLCgw3bzu_oJ3v0crmqJ4Vo5Sk0LWPq_2vK4Sf5NK64" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | 类型 | 用于 |
 |------|------|
@@ -100,7 +100,7 @@ type: simulation
 
 AuthService - satisfies -> user_auth
 ```
-<a href="https://eric.run.place/MermZen/#eJxNzrFqAkEQxvFXGbaORSy3EAK-ge2ALN7oDvFG3Z09FLFIl8LSLoWkC7GwSCF6iC-juctbBDEQ248__L65KYxtPpiesSbQJHGgnETb7AbB5SgodyukSKHrknqYo3Bm4RFFaaoW0FRfZVWuL4fVZbuvVh_fr7v69Fa_L-vD5lwefz6X9fYFDUrg-GzB88CjFBS4P8tJ_SizoBQVZXFFaXgDn5L6DoWCe3QldTYmC5HzNHTKI_mr76sGRKcc-0wRGq3_x2bxC0txZLg" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJxNzrFqAkEQxvFXGbaORSy3EAK-ge2ALN7oDvFG3Z09FLFIl8LSLoWkC7GwSCF6iC-juctbBDEQ248__L65KYxtPpiesSbQJHGgnETb7AbB5SgodyukSKHrknqYo3Bm4RFFaaoW0FRfZVWuL4fVZbuvVh_fr7v69Fa_L-vD5lwefz6X9fYFDUrg-GzB88CjFBS4P8tJ_SizoBQVZXFFaXgDn5L6DoWCe3QldTYmC5HzNHTKI_mr76sGRKcc-0wRGq3_x2bxC0txZLg" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `element id { type: ... }` 定义一个参与需求关系的真实事物（服务、文档、测试用例）。关系的语法统一是 `source - relationshipType -> target`：
 
@@ -135,7 +135,7 @@ verifymethod: test
 
 parent_req - contains -> child_req
 ```
-<a href="https://eric.run.place/MermZen/#eJyVzjEKwkAQheGrDFMbQcstrDzGgCzJaAaTWbMZoxICYmXpAbyChY03UvEWlkY721d872-xQTceYIoOI1driVyy2lT8IvqSlLS3wspHVptFrqAllczBiNR4aw4In8fb67x_XA-EpFHqpYMibEgbjjLflWx5yBwY10ba_cppLkX2BQ979P1y-o_uhSaQBjUvWkMy-fxg9wZAamJp" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyVzjEKwkAQheGrDFMbQcstrDzGgCzJaAaTWbMZoxICYmXpAbyChY03UvEWlkY721d872-xQTceYIoOI1driVyy2lT8IvqSlLS3wspHVptFrqAllczBiNR4aw4In8fb67x_XA-EpFHqpYMibEgbjjLflWx5yBwY10ba_cppLkX2BQ979P1y-o_uhSaQBjUvWkMy-fxg9wZAamJp" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 完整示例：登录需求可追溯性
 
@@ -176,7 +176,7 @@ LoginUI - satisfies -> login_flow
 user_auth - contains -> login_flow
 AuthService - traces -> response_time
 ```
-<a href="https://eric.run.place/MermZen/#eJx9kjFLw0AYhv_KkdkKdswgCC6Ck-J2UI70S3OY-y7eXVpL6eCgOLQo2g5SQZwsOnRwEBuqf6Zp4r-QttaktbgeL-_z8H7XsKqWXdywHMu2FJyEXIEANLucVRQTFCnmXkmoQZVYaDzSoMjLNtmiaODU2IRayWuURA_xsBMP3pNOf3L5ln720sdWOnwZR6Ov51Y6OKMWRcX1sU08XvEoVkFxty7AeLJsEwPaUGxOoW6IjuESmX-Qw_uywrHk-rL2y99cZzC5uh5_9JK7KB5108d-3O5mYAFlHopVNEcdwIz4IxCAcqUSDB3IGyjQgUQNJcMFLCSKOYUZczrCfZ8USfJ0E1-cx7fteNjJFHxZW-WXQUjURrGcAvhz5k5ovENQVe7MiKYegE00F6G_Lr0_3eho759kvq9ANDNcuxw0KWxn96W46FlJZCegmP2GAnEkGsbxT2YZZhRz5j1LQ1rNb9qtETE" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJx9kjFLw0AYhv_KkdkKdswgCC6Ck-J2UI70S3OY-y7eXVpL6eCgOLQo2g5SQZwsOnRwEBuqf6Zp4r-QttaktbgeL-_z8H7XsKqWXdywHMu2FJyEXIEANLucVRQTFCnmXkmoQZVYaDzSoMjLNtmiaODU2IRayWuURA_xsBMP3pNOf3L5ln720sdWOnwZR6Ov51Y6OKMWRcX1sU08XvEoVkFxty7AeLJsEwPaUGxOoW6IjuESmX-Qw_uywrHk-rL2y99cZzC5uh5_9JK7KB5108d-3O5mYAFlHopVNEcdwIz4IxCAcqUSDB3IGyjQgUQNJcMFLCSKOYUZczrCfZ8USfJ0E1-cx7fteNjJFHxZW-WXQUjURrGcAvhz5k5ovENQVe7MiKYegE00F6G_Lr0_3eho759kvq9ANDNcuxw0KWxn96W46FlJZCegmP2GAnEkGsbxT2YZZhRz5j1LQ1rNb9qtETE" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 两个元素（`AuthService`、`LoginUI`）满足两条需求，一条需求包含一条子需求，还有一个元素追溯到一条性能需求——一张完整、小巧的可追溯性关系图。
 
@@ -211,4 +211,4 @@ AuthService - traces -> response_time
 
 ---
 
-要试运行上面的代码，点击[打开编辑器](https://eric.run.place/MermZen/)并粘贴代码。
+要试运行上面的代码，点击[打开编辑器](https://mermzen.itseric.dev/)并粘贴代码。

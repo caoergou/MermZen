@@ -236,7 +236,7 @@ async function generatePNGs(): Promise<void> {
     const page = await context.newPage();
 
     const encoded = encodeForEmbed(code, bg);
-    const url = `${BASE_URL}/MermZen/embed.html#${encoded}`;
+    const url = `${BASE_URL}/embed.html#${encoded}`;
 
     await page.goto(url, { waitUntil: 'networkidle', timeout: 30000 });
 

@@ -46,7 +46,7 @@ async function generateScreenshots(): Promise<void> {
     const page = await context.newPage();
 
     // Navigate to the page with lang parameter directly for reliability
-    await page.goto(`${BASE_URL}/MermZen/?lang=${lang}&tour=skip`, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.goto(`${BASE_URL}/?lang=${lang}&tour=skip`, { waitUntil: 'domcontentloaded', timeout: 60000 });
 
     // Set localStorage as fallback
     await page.evaluate((langValue) => {

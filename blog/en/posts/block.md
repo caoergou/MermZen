@@ -11,7 +11,7 @@ slug: block
 
 Block diagrams give you direct, manual control over a grid layout — useful when you want specific positioning that a flowchart's automatic layout won't give you. Mermaid uses the `block-beta` diagram type, built around a `columns` grid, `space` for gaps, and nested `block:groupId:N ... end` for composite structures.
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUfCsVnECqYpRilWoBGs8R8A" width="100%" height="300" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUfCsVnECqYpRilWoBGs8R8A" width="100%" height="300" frameborder="0"></iframe>
 
 ## Why Use Block Diagrams?
 
@@ -45,7 +45,7 @@ block-beta
     columns 1
     A["My Block"]
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUfCsVnECqYpRilWoBGs8R8A" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUfCsVnECqYpRilWoBGs8R8A" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 `columns N` sets a fixed column count; blocks placed after it wrap into new rows automatically. Note: `title` is **not** a valid statement here — like architecture-beta, it's silently accepted but has zero visual effect. Don't bother.
 
@@ -59,7 +59,7 @@ block-beta
     A --> B
     B --> C
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhnAdo2OUnEBKFBxjlGIVnOBcJxDXGc51jlGKjcmD6lHQ1bVTcIJwnMAcZ6VaANGWIEs" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhnAdo2OUnEBKFBxjlGIVnOBcJxDXGc51jlGKjcmD6lHQ1bVTcIJwnMAcZ6VaANGWIEs" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 **Only connect adjacent blocks.** This example connects A→B and B→C — each edge spans one block. If you instead added `A --> C` (skipping over B), the edge would be drawn as a straight line from A's center to C's center — cutting directly through B's label. There's no anchor concept in block-beta like there is in architecture-beta; an edge is just a line between two block centers, with no awareness of what's in between.
 
@@ -81,7 +81,7 @@ block-beta
     Backend --> DB1
     Backend --> Cache
 ```
-<a href="https://eric.run.place/MermZen/#eJxtjj0LwkAMhv9KyKRgh9btBofzcC6uVuSaBiy9Xsu1FUT873JpHfzIlDxveHgfeEOVbZBQYek6apKSR1t4AADq3NT6AbbzeQidH9lXMPSWGLSlhn01Z4LU8igeVZUXctMwcnjzP844RqenVYF5qFsb7mB0geszGJ1FeuTe1WQF7S1dOUJZIpol0uKrY5LsPhsuhwRGp79QpPh8ATRyUVI" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJxtjj0LwkAMhv9KyKRgh9btBofzcC6uVuSaBiy9Xsu1FUT873JpHfzIlDxveHgfeEOVbZBQYek6apKSR1t4AADq3NT6AbbzeQidH9lXMPSWGLSlhn01Z4LU8igeVZUXctMwcnjzP844RqenVYF5qFsb7mB0geszGJ1FeuTe1WQF7S1dOUJZIpol0uKrY5LsPhsuhwRGp79QpPh8ATRyUVI" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 `block:groupId:N ... end` creates a named container spanning `N` columns, which can declare its own `columns` for its internal grid. The default styling gives composite blocks a light background so they read as a distinct group.
 
@@ -108,7 +108,7 @@ block-beta
 
     hq --> branch
 ```
-<a href="https://eric.run.place/MermZen/#eJyNjzEPgjAUhP_Ky5s0kUHcOpgACXOjg4NlgNqEBmylFByM_920QDDg4Pbucpf33Qt7JOEOORIsas2roBA2ZwoAgOu6u6sWQqYGwwdI2ZBw0IvQZJ10Z4XZXxkm2ohRMsy-a-entLx0meGCiGE2uuHsxgyzuUQTV7hoU7U2t1Kr1peE6d27DcNU1mLUDLdjU6jbNKB95FyQxZ7C5IqXf21yZLGP_14VUQ8og1RCRB0cTQ5r5BVX2UAQHGEgwfcHcf55vA" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyNjzEPgjAUhP_Ky5s0kUHcOpgACXOjg4NlgNqEBmylFByM_920QDDg4Pbucpf33Qt7JOEOORIsas2roBA2ZwoAgOu6u6sWQqYGwwdI2ZBw0IvQZJ10Z4XZXxkm2ohRMsy-a-entLx0meGCiGE2uuHsxgyzuUQTV7hoU7U2t1Kr1peE6d27DcNU1mLUDLdjU6jbNKB95FyQxZ7C5IqXf21yZLGP_14VUQ8og1RCRB0cTQ5r5BVX2UAQHGEgwfcHcf55vA" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 **Key technique: connect group IDs, not internal nodes, for inter-group edges.** `hq --> branch` draws a clean line from one composite block's boundary to the other's, without crossing anything inside either group. If you instead connected a specific node inside `hq` to a specific node inside `branch` (e.g. `Router1 --> Router2`), the edge is drawn straight through the layout and is far more likely to cross an internal block's label — confirmed by testing.
 
@@ -142,4 +142,4 @@ For anything more complex than a small, mostly-flat grid, see [Mermaid Flowchart
 
 ---
 
-To try the above code in MermZen, click [Open Editor](https://eric.run.place/MermZen/) and paste the code there.
+To try the above code in MermZen, click [Open Editor](https://mermzen.itseric.dev/) and paste the code there.
