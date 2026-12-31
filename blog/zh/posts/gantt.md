@@ -89,7 +89,7 @@ gantt
     section 第一阶段
     任务名称 : 2026-03-01, 5d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUCjJLMlJVXjWMfH5rJaXC3c-n73uxbqFTzsmQWRTEktS3fKLchNLFCIjIyN1fX11XVwgUsWpySWZ-XkKz9esebKj4eWMbc_WbYXIPNm9-2nXwqcTep8v36BgpWBkYGSma2Csa2Coo2CaolQLACOyOI0" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUCjJLMlJVXjWMfH5rJaXC3c-n73uxbqFTzsmQWRTEktS3fKLchNLFCIjIyN1fX11XVwgUsWpySWZ-XkKz9esebKj4eWMbc_WbYXIPNm9-2nXwqcTep8v36BgpWBkYGSma2Csa2Coo2CaolQLACOyOI0" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 - `title` — 图表标题（可选）
 - `dateFormat` — 日期格式，**必须与任务日期格式一致**
@@ -117,7 +117,7 @@ gantt
     需求分析 : 2026-03-01, 3d
     UI 设计  : 2026-03-04, 5d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk83dPwtH8iROzlnIZnG5uedrQ9mzdBwUrByMDITNfAWNfAUEfBOAWiJNRT4cW6fS_WLVRAVmCio2CaolQLAP3CLRU" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk83dPwtH8iROzlnIZnG5uedrQ9mzdBwUrByMDITNfAWNfAUEfBOAWiJNRT4cW6fS_WLVRAVmCio2CaolQLAP3CLRU" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 持续时长单位：`d`（天）、`w`（周）、`h`（小时）
 
@@ -131,7 +131,7 @@ gantt
     前端开发  : fe, after be, 5d
     联调测试  : after fe, 3d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk83dPwtH8iROzphL7nq9dDRBQUrBSSUnUUjAyMzHQNjHUNDHUUzFOg6jp7UdSlpeooJKaVpBaBdZhCVb1onPJiQ_Ozrd0v1k8FqYKoAKk1TlGqBQAo2EH9" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk83dPwtH8iROzphL7nq9dDRBQUrBSSUnUUjAyMzHQNjHUNDHUUzFOg6jp7UdSlpeooJKaVpBaBdZhCVb1onPJiQ_Ozrd0v1k8FqYKoAKk1TlGqBQAo2EH9" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `after 任务名` 表示在指定任务完成后才开始，实现依赖链。给任务指定 ID（如 `be`），方便其他任务引用。
 
@@ -147,7 +147,7 @@ gantt
     关键路径    : crit,   2026-03-09, 3d
     关键且进行中: crit, active, 2026-03-09, 3d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5ym82D_76a5lELGn2zc9XdfzrGPCk927n3YtVFCwUkjJz0vVUVBQMDIwMtM1MNY1MNRRME6BKH-xf_aLhT1PdqxFKE9MLsksS9VBKDfRUTCFKn82c93LhllP97U-7ZoH4lspwABctaWOgglU9dPWzS-nrHuxff3TfS0Q1clFmSU6aKqNUVQ_2TEF7iaYegwXgXUp1QIAKxFvpQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5ym82D_76a5lELGn2zc9XdfzrGPCk927n3YtVFCwUkjJz0vVUVBQMDIwMtM1MNY1MNRRME6BKH-xf_aLhT1PdqxFKE9MLsksS9VBKDfRUTCFKn82c93LhllP97U-7ZoH4lspwABctaWOgglU9dPWzS-nrHuxff3TfS0Q1clFmSU6aKqNUVQ_2TEF7iaYegwXgXUp1QIAKxFvpQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | 状态标记 | 视觉效果 |
 |---------|---------|
@@ -171,7 +171,7 @@ gantt
     联调测试    : crit, test, after be, 2d
     上线部署    : crit, after test, 1d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk8bd38csq6F9vXP93X8nzJrif7uiHyL-c0PNvY9LSj7dm8CSC-lUJyUWaJjkJRaqGOgpGBkZmugbGugaGOgnEKRMPTCX3PV69_uqfhaf9EZA1JqToKiWklqUUQraYw5Z29aMrTUBWaQBW-aJzyYkPzs63dL9ZPRTa3JLW4BKYBZIcRVP2THV3Pd-1_2bzi-d5NyOohKiG6DFOUagECC3Zk" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk8bd38csq6F9vXP93X8nzJrif7uiHyL-c0PNvY9LSj7dm8CSC-lUJyUWaJjkJRaqGOgpGBkZmugbGugaGOgnEKRMPTCX3PV69_uqfhaf9EZA1JqToKiWklqUUQraYw5Z29aMrTUBWaQBW-aJzyYkPzs63dL9ZPRTa3JLW4BKYBZIcRVP2THV3Pd-1_2bzi-d5NyOohKiG6DFOUagECC3Zk" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 上例中，**需求分析 → 后端开发 → 联调测试 → 上线部署** 构成关键路径（共 11 天），而前端开发可以与后端开发并行，不影响总工期。
 
@@ -186,7 +186,7 @@ gantt
     开发完成    : milestone, m1, 2026-03-15, 0d
     上线发布    : milestone, m2, 2026-03-20, 0d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk87Z_4dEczROzpngYQd13Ps44JIL6VQm5mTmpxSX5eqo5CrqGOgpGBkZmugbGuoamOgkEKRNOTHV3Pd-2HGIOpyQihycgApEmpFgBDcTs8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIFacml2Tm5yk87Z_4dEczROzpngYQd13Ps44JIL6VQm5mTmpxSX5eqo5CrqGOgpGBkZmugbGuoamOgkEKRNOTHV3Pd-2HGIOpyQihycgApEmpFgBDcTs8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 里程碑用 `0d` 持续时间表示一个时间点，而非时间段。
 
@@ -198,7 +198,7 @@ gantt
     excludes weekends
     excludes 2026-04-04, 2026-04-05
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIpVYk55SmpBYrlKemZqfmpRSjCRsZGJnpGpjoGpjoINimSrUAvVge6A" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUEhJLEl1yy_KTSxRiIyMjNT19dV1cYFIpVYk55SmpBYrlKemZqfmpRSjCRsZGJnpGpjoGpjoINimSrUAvVge6A" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `excludes weekends` 自动排除周六周日，也可以指定具体假期日期。
 
@@ -225,7 +225,7 @@ gantt
     性能检查        : crit,   perf,   after test, 1d
     正式上线        : milestone,      after perf, 0d
 ```
-<a href="https://itseric.dev/MermZen/#eJyFkUFLAlEQx7_KsOc11jU8eIsk8OCxg-Fl2R1jSVfbfVoQgVRaKCoFCUVlJlEQrXQILDS_jG9dv0W4s2bpobkMzLzff_4z70AoCBFZFFQhImwrBmNJAwCA6SyNEEczs4UG8No1tx94peUeD6AQXJHAtdv87ILeagrDjayZURgkEolEIB4PRKPUwn01ndfQgj3EHTQ0K2lQw0KV6VkDJjdF5-1o1Ku79pdrt6lJRbd7wu02-BEBLWugCAAm7k4TyJIcDkihgBQUQdaI3IwBr7f4XZXkFsi87oGgpBiavk7IJwlYnJnR02gxH_8hSUfSFpfh_SJvnFONTuY8t53bIdVJUVGZXkARWC4tLiqu-l6c5un45Z6XS9z-GPebvHxF7CwUky2xYZ9d86xYsB6DSak2Hti_OPXP_uRAXtrCea-63ctRrz7qVcafQ38d7--pNT-PauqeE4aWl0mYxswO6xSfpmSn6LQel8kcmqk5STrBGfna4f0GufjvS0hH0oTDbyvrCj8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyFkUFLAlEQx7_KsOc11jU8eIsk8OCxg-Fl2R1jSVfbfVoQgVRaKCoFCUVlJlEQrXQILDS_jG9dv0W4s2bpobkMzLzff_4z70AoCBFZFFQhImwrBmNJAwCA6SyNEEczs4UG8No1tx94peUeD6AQXJHAtdv87ILeagrDjayZURgkEolEIB4PRKPUwn01ndfQgj3EHTQ0K2lQw0KV6VkDJjdF5-1o1Ku79pdrt6lJRbd7wu02-BEBLWugCAAm7k4TyJIcDkihgBQUQdaI3IwBr7f4XZXkFsi87oGgpBiavk7IJwlYnJnR02gxH_8hSUfSFpfh_SJvnFONTuY8t53bIdVJUVGZXkARWC4tLiqu-l6c5un45Z6XS9z-GPebvHxF7CwUky2xYZ9d86xYsB6DSak2Hti_OPXP_uRAXtrCea-63ctRrz7qVcafQ38d7--pNT-PauqeE4aWl0mYxswO6xSfpmSn6LQel8kcmqk5STrBGfna4f0GufjvS0hH0oTDbyvrCj8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 最佳实践
 
@@ -257,7 +257,7 @@ gantt
     发布准备     : prep, after test, 1d
     v1.0发布     : milestone, release, after prep, 0d
 ```
-<a href="https://itseric.dev/MermZen/#eJxtkF9LwlAYxr_KYddbzPUPvJbu_ACDbsb2FqO5je00gwg0Y4peqEEQJKlpdVNGiCSa-WV2jutbhJ4zwfDmwHnP83ve8zyXQiCkFVHQhbRwqtkYH9sIIYRNbAGK5-_RtEe-C6TepK1CNBuSwWP8NVr0J9FPjSkNDcOR4-U0jFRVVaVsVspk2BNc6Na5AT7KA5yBbfhszE4fdGw6Nopfb0jlls1-WwX6eU2fhotGuLyjNDIcG0TkWpotIkVWDiR5T5JTIlIMhkTTKal2aS0klU3Edy0Ti0g7weBxPmVs-wCLx2a0MybzEqm249KMu-neykbHZgAi0h0PElO-YZ-70rdu_FLcYBMqZ9qO9w87XAfoLTpFMujS9jPHPAhMyCf65crEQdmaIJr0o-k9r_AhpJUGHdXij7uNBBj8dR3Jgl1uR-pNMi6Rckj6ZQ65HriJnKFJe0FqR2YAl-ZMC3y8Kt0DCzR_3RAzkQ3h6g94Uew-" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJxtkF9LwlAYxr_KYddbzPUPvJbu_ACDbsb2FqO5je00gwg0Y4peqEEQJKlpdVNGiCSa-WV2jutbhJ4zwfDmwHnP83ve8zyXQiCkFVHQhbRwqtkYH9sIIYRNbAGK5-_RtEe-C6TepK1CNBuSwWP8NVr0J9FPjSkNDcOR4-U0jFRVVaVsVspk2BNc6Na5AT7KA5yBbfhszE4fdGw6Nopfb0jlls1-WwX6eU2fhotGuLyjNDIcG0TkWpotIkVWDiR5T5JTIlIMhkTTKal2aS0klU3Edy0Ti0g7weBxPmVs-wCLx2a0MybzEqm249KMu-neykbHZgAi0h0PElO-YZ-70rdu_FLcYBMqZ9qO9w87XAfoLTpFMujS9jPHPAhMyCf65crEQdmaIJr0o-k9r_AhpJUGHdXij7uNBBj8dR3Jgl1uR-pNMi6Rckj6ZQ65HriJnKFJe0FqR2YAl-ZMC3y8Kt0DCzR_3RAzkQ3h6g94Uew-" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **依赖设计原则**：
 1. **避免循环依赖** — A 依赖 B，B 又依赖 A，会导致无法排期
@@ -297,7 +297,7 @@ gantt
     section 迭代
     Sprint 1 : 2026-03-02, 10d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJUwCClMSSVLf8otzEEoVIIND19dV1cYFIpVYk55SmpBYrlKemZqfmpRRDhItTk0sy8_MUXuxf-2T3YohYcEFRZl6JgqGClYKRgZGZroGxroGRjoKhQYpSLQA_biaA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJUwCClMSSVLf8otzEEoVIIND19dV1cYFIpVYk55SmpBYrlKemZqfmpRRDhItTk0sy8_MUXuxf-2T3YohYcEFRZl6JgqGClYKRgZGZroGxroGRjoKhQYpSLQA_biaA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 常见误区
 
@@ -329,7 +329,7 @@ gantt
     注册页面-写CSS      : b2, after b1, 2h
     注册页面-写JS       : b3, after b2, 2h
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUCjJLMlJVXg0t0fhye7dT7sWvtjf_nTXsmfdbU872p4v2fVkX_f7PR1PdvQ-61vxonfC-z2dEG0piSWpbvlFuYklCpGRkZG6vr66Li4QKQhZnJpckpmfp_B0T8PT_okQseczdz_dO_Xlwq0v5y7Sfdo20yPE1wckrmClkGioo2BkYGSma2CsawBiZ2DX4hwcrADTYqSjkJhWkloE0YxDgxdUPUiDMVyDEQ4NLzY0v1g_FaHDBK7DWEfBEKrj2eYVT9t6sHojyRCuwQRhBboGJE8kwT2RZIhbA5InkuCeSAJ7QqkWAFOpvWw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUCjJLMlJVXg0t0fhye7dT7sWvtjf_nTXsmfdbU872p4v2fVkX_f7PR1PdvQ-61vxonfC-z2dEG0piSWpbvlFuYklCpGRkZG6vr66Li4QKQhZnJpckpmfp_B0T8PT_okQseczdz_dO_Xlwq0v5y7Sfdo20yPE1wckrmClkGioo2BkYGSma2CsawBiZ2DX4hwcrADTYqSjkJhWkloE0YxDgxdUPUiDMVyDEQ4NLzY0v1g_FaHDBK7DWEfBEKrj2eYVT9t6sHojyRCuwQRhBboGJE8kwT2RZIhbA5InkuCeSAJ7QqkWAFOpvWw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **✅ 推荐**：合理合并，关注可交付成果
 
@@ -344,7 +344,7 @@ gantt
     用户中心开发   : active, uc, after reg, 2d
     整体联调       : after uc, 1d
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUCjJLMlJVXg0p1Xh6YSO5xPanuze_bRr4fNNk57uWvZ8ya4n-7rf7-l41rfiRe-E93s6IXpSEktS3fKLchNLFCIjIyN1fX11XVwgUhCyODW5JDM_T-Hpnoan_RMhYs9n7n66d-rTrvkvmvdCxBUUFKwUUvLzUnUUcvLTM_N0FIwMjMx0DYx1DQx1FAxTIPqebV7xtK0Hh76i1HQdhcS0ktQimBEwbc-nrHjWsf3JjrVP9zcjaUtMLsksS9VRKE2G6QMbYQSzbOqWJ3snv2ic8mJDswIEWEHVgXQYpijVAgBAWYpn" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKT8wrKYnJU1BQUCjJLMlJVXg0p1Xh6YSO5xPanuze_bRr4fNNk57uWvZ8ya4n-7rf7-l41rfiRe-E93s6IXpSEktS3fKLchNLFCIjIyN1fX11XVwgUhCyODW5JDM_T-Hpnoan_RMhYs9n7n66d-rTrvkvmvdCxBUUFKwUUvLzUnUUcvLTM_N0FIwMjMx0DYx1DQx1FAxTIPqebV7xtK0Hh76i1HQdhcS0ktQimBEwbc-nrHjWsf3JjrVP9zcjaUtMLsksS9VRKE2G6QMbYQSzbOqWJ3snv2ic8mJDswIEWEHVgXQYpijVAgBAWYpn" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **任务粒度原则**：
 - 一个任务应该是可交付的、有意义的成果
@@ -411,4 +411,4 @@ gantt
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://itseric.dev/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://mermzen.itseric.dev/)，然后将代码粘贴进去。

@@ -44,7 +44,7 @@ Options:
   --scale <n>          Device scale factor for PNG (default: 2)
   --width <px>         Minimum PNG canvas width; grows to fit large diagrams (default: 1400)
   --height <px>        Minimum PNG canvas height; grows to fit large diagrams (default: 900)
-  --base-url <url>     MermZen instance URL (default: https://itseric.dev/MermZen)
+  --base-url <url>     MermZen instance URL (default: https://mermzen.itseric.dev)
 
 Notes:
   --width/--height/--scale only affect PNG output; SVG always exports at its
@@ -67,7 +67,7 @@ const fontSize = get('--font-size');
 const scale = parseInt(get('--scale') || '2', 10);
 const width = parseInt(get('--width') || '1400', 10);
 const height = parseInt(get('--height') || '900', 10);
-const BASE = get('--base-url') || 'https://itseric.dev/MermZen';
+const BASE = get('--base-url') || 'https://mermzen.itseric.dev';
 
 // Encode for embed.html (v2 JSON + deflate + base64url)
 const payload = JSON.stringify({ v: 2, c: code, ...(bg !== 'transparent' && { bg }) });

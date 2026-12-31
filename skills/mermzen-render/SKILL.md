@@ -12,7 +12,7 @@ compatibility: Requires Node.js 18+ and a local Puppeteer install (npm install p
 
 Render Mermaid code into high-quality SVG or PNG via MermZen's online rendering engine.
 No need to clone any repository — the script uses the deployed MermZen instance at
-`https://itseric.dev/MermZen/embed.html` as the rendering backend.
+`https://mermzen.itseric.dev/embed.html` as the rendering backend.
 
 ## Prerequisites
 
@@ -73,7 +73,7 @@ node scripts/render.mjs --file diagram.mmd --output output.png --format png
 | `--scale`    | `2`                   | Device scale factor for PNG (higher = sharper)         |
 | `--width`    | `1400`                | Minimum PNG canvas width (px); grows to fit large diagrams |
 | `--height`   | `900`                 | Minimum PNG canvas height (px); grows to fit large diagrams |
-| `--base-url` | `https://itseric.dev/MermZen` | Override the MermZen instance URL         |
+| `--base-url` | `https://mermzen.itseric.dev` | Override the MermZen instance URL         |
 
 `--width`/`--height`/`--scale` only affect PNG output — SVG always exports at
 its natural vector size. Diagrams always render at their true 1:1 size (never

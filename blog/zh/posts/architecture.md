@@ -11,7 +11,7 @@ slug: architecture
 
 架构图用于展示系统组件、分组和它们之间的连接关系，适合系统设计、架构评审、技术文档。Mermaid 用 `architecture-beta` 声明架构图，核心是 `group`（分组）和 `service`（服务），加上强制指定方向的连线。
 
-<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpVqkWAHCTG-g" width="100%" height="500" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpVqkWAHCTG-g" width="100%" height="500" frameborder="0"></iframe>
 
 ## 为什么用架构图？
 
@@ -47,7 +47,7 @@ slug: architecture
 architecture-beta
     group sys(cloud)["我的系统"]
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpVqkWAHCTG-g" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpVqkWAHCTG-g" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `group` 是一个带标签的容器：`group id(icon)[标题]`。内置图标只有 5 个：`cloud`、`database`、`disk`、`internet`、`server`——这就是全部，没有办法接入自定义图标（比如某个云厂商的 logo），除非做完整的 JS 集成（多数用户用不到）。
 
@@ -64,7 +64,7 @@ architecture-beta
     service store(database)["数据库"] in sys
     service ext(server)["支付系统"]
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpNiYPorI4tagsMzlVoTRTIzOvJLUoL7UEpPppZ-_z1etjlGIVMvNA5qAqzslPz0zWAPFSi8CqJ_ThUV1ckl-UqpGSWJKYlFicCnbL1A3Petc93TUZl5bUihIk459NWf9k9wy405VqAV2KZ74" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpNiYPorI4tagsMzlVoTRTIzOvJLUoL7UEpPppZ-_z1etjlGIVMvNA5qAqzslPz0zWAPFSi8CqJ_ThUV1ckl-UqpGSWJKYlFicCnbL1A3Petc93TUZl5bUihIk459NWf9k9wy405VqAV2KZ74" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `service id(icon)[标题] in groupId` 把服务放进分组里。不写 `in groupId` 则服务会渲染在**所有分组之外**——适合表示外部系统（上例中"支付系统"就渲染在"我的系统"外面）。
 
@@ -85,7 +85,7 @@ architecture-beta
     logic:B -- T:store
     logic:R -- L:ext
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpNiYPorI4tagsMzlVoTRTIzOvJLUoL7UEpPppZ-_z1etjlGIVMvNA5qAqzslPz0zWAPFSi8CqJ_ThUV1ckl-UqpGSWJKYlFicCnbL1A3Petc93TUZl5bUihIk459NWf9k9wwMp5dmWjkp6OoqhFiB3QMRBDNh4mCbkcWDQOI-VqkVJUq1AAjWe-A" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKLErOyCxJTS4pLUrVTUotSYzJU1BQUEgvyi8tUCiuLNZIzskvTdGMjlF61jHx-ayW55t3P989P0YpNiYPorI4tagsMzlVoTRTIzOvJLUoL7UEpPppZ-_z1etjlGIVMvNA5qAqzslPz0zWAPFSi8CqJ_ThUV1ckl-UqpGSWJKYlFicCnbL1A3Petc93TUZl5bUihIk459NWf9k9wwMp5dmWjkp6OoqhFiB3QMRBDNh4mCbkcWDQOI-VqkVJUq1AAjWe-A" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **连线必须显式指定两端方向，不是可选项**：`serviceA:方向 -- 方向:serviceB`，方向是 `T`/`B`/`L`/`R` 之一。漏写一端会直接**报解析错误**，不存在"默认方向"这种兜底。想要箭头就用 `-->` 而不是 `--`。
 
@@ -108,7 +108,7 @@ architecture-beta
     orders:R -- L:payments
     api:R -- L:cache
 ```
-<a href="https://itseric.dev/MermZen/#eJx9jz1Lw0AYx7_KcVMEszhm001wEBEcTId7ebCHegmXS0sRRxchgzTFIoro5GIrdEvab9NL-jHkPIPpELeH3_P_PS83eICDvV3McICJYn2hgelUgU9Bk1AihNCFitIYJaPEY1dRynfOQ1yvHkzxWC_KunwNcS-ULpmAGggGaAjUE1KDkqBt_AwoMkVe5x8h7iEh7bBtg8TCszUom98_PkR2xd2iKx8pDippKZvZu8km1XNm7t-6pJiMrkHqtlbl83U5_V_j1ONEE0oSaG2afFXZzBTjLosR1gePi-TSSuvl02b-Ui_H5nPaNpwzBBocIN9HpwGJhWMkFg1zzzrs6qbD6RY9sfQoaP78G_Tb-LkJ334D4vq-6Q" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJx9jz1Lw0AYx7_KcVMEszhm001wEBEcTId7ebCHegmXS0sRRxchgzTFIoro5GIrdEvab9NL-jHkPIPpELeH3_P_PS83eICDvV3McICJYn2hgelUgU9Bk1AihNCFitIYJaPEY1dRynfOQ1yvHkzxWC_KunwNcS-ULpmAGggGaAjUE1KDkqBt_AwoMkVe5x8h7iEh7bBtg8TCszUom98_PkR2xd2iKx8pDippKZvZu8km1XNm7t-6pJiMrkHqtlbl83U5_V_j1ONEE0oSaG2afFXZzBTjLosR1gePi-TSSuvl02b-Ui_H5nPaNpwzBBocIN9HpwGJhWMkFg1zzzrs6qbD6RY9sfQoaP78G_Tb-LkJ334D4vq-6Q" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 六个服务，每条边都是纯粹的 R-L 或 T-B 直线，没有任何服务被两个不同方向同时连入——这是有意为之的，也是下一节要讲的重点。
 
@@ -155,4 +155,4 @@ architecture-beta
 
 ---
 
-要试运行上面的代码，点击[打开编辑器](https://itseric.dev/MermZen/)并粘贴代码。
+要试运行上面的代码，点击[打开编辑器](https://mermzen.itseric.dev/)并粘贴代码。

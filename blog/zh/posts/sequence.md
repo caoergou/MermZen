@@ -10,7 +10,7 @@ slug: sequence
 <span class="post-meta">2026-03-04 · MermZen 教程
 
 时序图（Sequence Diagram）描述多个参与者之间**按时间顺序**发生的消息交互。与流程图不同，时序图的核心问题是：**谁在什么时候向谁发送了什么**。适合展示 API 调用链路、用户与系统的交互、微服务通信等场景。
-<iframe src="https://itseric.dev/MermZen/embed.html#jZJtSxtBEMff-ykGX2lRTKVWOFARez5VjeYOfFmWZA1Hz7v09kQkHFRBDaJEUEtSChrwCR8aS9Wg1vbT7N3mW7jZxXA2p-29OnbmN_-Z_wzBn-awlcTvDJR20GwT8A8lXduBYPvYz1XEQwY5rpE0Mshywb_Ks6McLR43RPonR_xvG3StFBVM4JRBgl9b9LzQEBtf0KbGmsSzFG3v7a3LKEBLp3SlyC4Pab5CyyvB3iK9uQ6WbujqXVC8o_c7gqwDHA53osBkXNOhA2WMDtNOGxZk5wh2LDSL23gXhMzbTsqT6mGOlwn1rMCQqoPgP8wgw1TqRTxBhlLbGxqg-z_Y5YF_VvJ3LqAl1hopJkxQQFPH1AEdXsFgIj4ONREC08NqQoVHwZ4-gYv8Ri1pIPt-UfNFbtN0QdpWPVln5cXq56_sz6oIRbTxd7VdP7cJo9M66PZHbEHLsNbZ9bb1OfqJYxp3jGBCDNtSsm4N96A7FY0-3XhnLAbx9yChNjG5V-fCiw5fyXmBLh_wFSWRqfH7RWkcgXBGOqQAq_xk92fVwy_V0pXIxCbBj05tF1m5_F9TjkwMJF44jH9M-ib2GrLYcWxHgeawdrP3cvd-4Xewfytz_fwm_5czWKkH" width="100%" height="500" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#jZJtSxtBEMff-ykGX2lRTKVWOFARez5VjeYOfFmWZA1Hz7v09kQkHFRBDaJEUEtSChrwCR8aS9Wg1vbT7N3mW7jZxXA2p-29OnbmN_-Z_wzBn-awlcTvDJR20GwT8A8lXduBYPvYz1XEQwY5rpE0Mshywb_Ks6McLR43RPonR_xvG3StFBVM4JRBgl9b9LzQEBtf0KbGmsSzFG3v7a3LKEBLp3SlyC4Pab5CyyvB3iK9uQ6WbujqXVC8o_c7gqwDHA53osBkXNOhA2WMDtNOGxZk5wh2LDSL23gXhMzbTsqT6mGOlwn1rMCQqoPgP8wgw1TqRTxBhlLbGxqg-z_Y5YF_VvJ3LqAl1hopJkxQQFPH1AEdXsFgIj4ONREC08NqQoVHwZ4-gYv8Ri1pIPt-UfNFbtN0QdpWPVln5cXq56_sz6oIRbTxd7VdP7cJo9M66PZHbEHLsNbZ9bb1OfqJYxp3jGBCDNtSsm4N96A7FY0-3XhnLAbx9yChNjG5V-fCiw5fyXmBLh_wFSWRqfH7RWkcgXBGOqQAq_xk92fVwy_V0pXIxCbBj05tF1m5_F9TjkwMJF44jH9M-ib2GrLYcWxHgeawdrP3cvd-4Xewfytz_fwm_5czWKkH" width="100%" height="500" frameborder="0"></iframe>
 
 ## 为什么用时序图？
 
@@ -34,7 +34,7 @@ sequenceDiagram
     API-->>前端: 200 OK + Token
     前端-->>用户: 跳转首页
 ```
-<a href="https://itseric.dev/MermZen/#bZBfT4MwFMW_yk0f1WUItvx5WGLclhg1LIJvvFygLEQt2MJejN_d2yEbbuvDadP7u-ee9pvtWOTesIJFzMivXqpCLmvcavzMFNDComs0ZL3P3SDrhev5gAbejNRDvUXd1UXdouqI4u5dSSzKylJr3ahOqvKcvN88WsBuidS7y2aC-w6pJyQZy9CzHUvsMEcjB_5PJ-Fmi8U0RWSLTh7S3W2V01n4pLzifGw9stRKeSLYxEkKc2zr-UezrdUAUmVvfZopgmT1vHpI4QrWr_EL9PQxZvQ-hWfjiGnif9hh1tk7XMeB-AmuIW3epbqQft9xtLVDgrLySCtRZH0YhoI08Dn7-QU" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#bZBfT4MwFMW_yk0f1WUItvx5WGLclhg1LIJvvFygLEQt2MJejN_d2yEbbuvDadP7u-ee9pvtWOTesIJFzMivXqpCLmvcavzMFNDComs0ZL3P3SDrhev5gAbejNRDvUXd1UXdouqI4u5dSSzKylJr3ahOqvKcvN88WsBuidS7y2aC-w6pJyQZy9CzHUvsMEcjB_5PJ-Fmi8U0RWSLTh7S3W2V01n4pLzifGw9stRKeSLYxEkKc2zr-UezrdUAUmVvfZopgmT1vHpI4QrWr_EL9PQxZvQ-hWfjiGnif9hh1tk7XMeB-AmuIW3epbqQft9xtLVDgrLySCtRZH0YhoI08Dn7-QU" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 声明图表与参与者
 
@@ -44,7 +44,7 @@ sequenceDiagram
     participant 服务器
     participant 数据库
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1F4PmXFs47tmOLP5vQ-7Vr4dOYKLFJTNzzrXfd012SlWgB3_iyk" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1F4PmXFs47tmOLP5vQ-7Vr4dOYKLFJTNzzrXfd012SlWgB3_iyk" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 - `sequenceDiagram` 声明图表类型
 - `participant 名称` 显式声明参与者，**控制左右排列顺序**
@@ -59,7 +59,7 @@ sequenceDiagram
     participant S as 服务器
     U->>S: 发送请求
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1EIVUgsVng-ZcWzju2YksEgyWdzep92LXw6cwVEPlTXzi7YSuFp_8SXDY0v1m9_trFJqRYAeNUuOA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1EIVUgsVng-ZcWzju2YksEgyWdzep92LXw6cwVEPlTXzi7YSuFp_8SXDY0v1m9_trFJqRYAeNUuOA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 消息箭头类型
 
@@ -75,7 +75,7 @@ sequenceDiagram
     A-)B: 实线带异步箭头（非阻塞）
     A--)B: 虚线带异步箭头
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFBw1LWzc7JSeLpu3vNd-5_uWPZ0T8OzKfuer1v7dMmW93s6nk7oebZ26Yv1259tbHq_pxOix0lX187O0UrhxcxZeDQ9ndz7dNcUuCZHXYQ9z6YvgCiGSYHlIMZhyFWgOK-_E2TBko0vtizVf7Jj0dM9zUg2aKL6pOnZ2qVwR72cO-_ljN1PF85DUg_WgOQLhAalWgA8x6xp" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFBw1LWzc7JSeLpu3vNd-5_uWPZ0T8OzKfuer1v7dMmW93s6nk7oebZ26Yv1259tbHq_pxOix0lX187O0UrhxcxZeDQ9ndz7dNcUuCZHXYQ9z6YvgCiGSYHlIMZhyFWgOK-_E2TBko0vtizVf7Jj0dM9zUg2aKL6pOnZ2qVwR72cO-_ljN1PF85DUg_WgOQLhAalWgA8x6xp" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | 语法 | 常见使用场景 |
 |------|------------|
@@ -108,7 +108,7 @@ sequenceDiagram
     
     客户端-x服务器: 请求超时 (失败)
 ```
-<a href="https://itseric.dev/MermZen/#hZA_a8MwEMW_itFUQQOyLJ1lD5k6dCw00EXLWX-CCXHT1AqB0u_ek9tAmhis4aHTvfvpSV_sxFr5yBxr2Wf4SGFw4anH7RH3dihoHfA49q4_4DAWNukOpU0gq9qmGkOc80AtPDkllqQA5tfzp3eE1Xp9P9IWz5vNi02mi2QDp2TxQB0lHFUdaH6h3Q6uJtztHRecVi67Q6MyzkSv8pQPpKJyfCEon8v5FrrXd7cLIzW9MaQC4hQ2CrkYls9lpapCIjVClFlLpE4d9H_q9WuWkp_nkl__Lu29ISToCNM1TVXmM6k5-_4B" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#hZA_a8MwEMW_itFUQQOyLJ1lD5k6dCw00EXLWX-CCXHT1AqB0u_ek9tAmhis4aHTvfvpSV_sxFr5yBxr2Wf4SGFw4anH7RH3dihoHfA49q4_4DAWNukOpU0gq9qmGkOc80AtPDkllqQA5tfzp3eE1Xp9P9IWz5vNi02mi2QDp2TxQB0lHFUdaH6h3Q6uJtztHRecVi67Q6MyzkSv8pQPpKJyfCEon8v5FrrXd7cLIzW9MaQC4hQ2CrkYls9lpapCIjVClFlLpE4d9H_q9WuWkp_nkl__Lu29ISToCNM1TVXmM6k5-_4B" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 备注（Note）
 
@@ -122,7 +122,7 @@ sequenceDiagram
     Note over A,B: 横跨多个参与者的备注
     A->>B: 消息
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1FwxBRyggj55ZekKhRlpmeUKOSnKThaKbzYP_PZjPUKjgrPZ7U8XdL-bPMKJIX5ZalFCo46TlYKz1aserF9xdMls57sWPW0v-nJjr4XDa1oWhx17exASrd1PGtcr1QLADkLSl8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCwqyUzOLEjMK1FwxBRyggj55ZekKhRlpmeUKOSnKThaKbzYP_PZjPUKjgrPZ7U8XdL-bPMKJIX5ZalFCo46TlYKz1aserF9xdMls57sWPW0v-nJjr4XDa1oWhx17exASrd1PGtcr1QLADkLSl8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 最佳实践
 
@@ -169,7 +169,7 @@ sequenceDiagram
     API服务-->>前端: 返回结果
     前端-->>用户: 显示数据
 ```
-<a href="https://itseric.dev/MermZen/#bVGxboMwEP0V5DmRwId9hiFSpS5dqn4Ai7GPiqGQUMhS9d97Nm1Dgj3ccO-9e3fPX-IqankQTtTiky4LDY6ee_s-2Y9myPhZN49T1iyopGkWLQHX_tlOc-_6sx1mRpUsPXMsdXv06e2FhZj7QLNFSo5dAYy2yqRQrTDnCpqYQxWsnLW-jjNl45XuVzzsRXUYBJYJBhQjJYWFjDeKa-dQhZa0TAYnI8xCk-dq67b1OJ5O27vDfAW-CDMRubYdV-1K-Se9cVn6EEq9pmRcDr8eUfTAipa3rOJJSOGAluQ-xW3nmPK8kyyqRB9D8GnzxMGm8yX3tOeskDwEfuUSB6-b_2cXN9cQVBXY7WeJ7x8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#bVGxboMwEP0V5DmRwId9hiFSpS5dqn4Ai7GPiqGQUMhS9d97Nm1Dgj3ccO-9e3fPX-IqankQTtTiky4LDY6ee_s-2Y9myPhZN49T1iyopGkWLQHX_tlOc-_6sx1mRpUsPXMsdXv06e2FhZj7QLNFSo5dAYy2yqRQrTDnCpqYQxWsnLW-jjNl45XuVzzsRXUYBJYJBhQjJYWFjDeKa-dQhZa0TAYnI8xCk-dq67b1OJ5O27vDfAW-CDMRubYdV-1K-Se9cVn6EEq9pmRcDr8eUfTAipa3rOJJSOGAluQ-xW3nmPK8kyyqRB9D8GnzxMGm8yX3tOeskDwEfuUSB6-b_2cXN9cQVBXY7WeJ7x8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 与其他图表对比
 
@@ -196,7 +196,7 @@ sequenceDiagram
         服务器-->>客户端: pong
     end
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFDIyc8vUHi2vv_lrCkKxgYKz5dPgoiDwNN1i551bH--er2und2zOb1PuxY-nbnCSuHp_uYX2zc_W9zwbGs3QjFcga6unR1cp5VCQX5eOkRVal6KUi0APURABA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFDIyc8vUHi2vv_lrCkKxgYKz5dPgoiDwNN1i551bH--er2und2zOb1PuxY-nbnCSuHp_uYX2zc_W9zwbGs3QjFcga6unR1cp5VCQX5eOkRVal6KUi0APURABA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### 条件分支（alt / else）
 
@@ -211,7 +211,7 @@ sequenceDiagram
         服务器-->>客户端: 403 Forbidden
     end
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFB4um7Rs47tz1ev17Wzezan92nXwqczV1gpBPgHhyjo5-SnZ-ZB1CXmlCi8XNXzYn3jy4ZZL_a3Q0RBAK5LV9fODm6clYKRgYGCv7eCtkJIfnYq1JTUnOJUhafr254vaHw5ZeaL9esJG2NiYKgQmpdYWpKRX5RZlZqCZNCLLcue9m9_sWj1yymNT9fNIsYsYwW3_KKkzJQUuIvyUpRqAVPWgJ8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFB4um7Rs47tz1ev17Wzezan92nXwqczV1gpBPgHhyjo5-SnZ-ZB1CXmlCi8XNXzYn3jy4ZZL_a3Q0RBAK5LV9fODm6clYKRgYGCv7eCtkJIfnYq1JTUnOJUhafr254vaHw5ZeaL9esJG2NiYKgQmpdYWpKRX5RZlZqCZNCLLcue9m9_sWj1yymNT9fNIsYsYwW3_KKkzJQUuIvyUpRqAVPWgJ8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### 可选操作（opt）
 
@@ -222,7 +222,7 @@ sequenceDiagram
         服务器->>推送服务: 发送通知
     end
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFB4Nqf3adfCpzNX6NrZPV236FnH9uer11spvNg_5ensec-mbnjWuw6iML-gROHpnoanE9Y_2dX2smHW8_lLIRLopjzrW_GyoREiYqXwtH_iy4ZGZPWpeSlKtQA8ikp5" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFB4Nqf3adfCpzNX6NrZPV236FnH9uer11spvNg_5ensec-mbnjWuw6iML-gROHpnoanE9Y_2dX2smHW8_lLIRLopjzrW_GyoREiYqXwtH_iy4ZGZPWpeSlKtQA8ikp5" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### 并行操作（par）
 
@@ -234,7 +234,7 @@ sequenceDiagram
         服务器->>短信服务: 发送短信
     end
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCxSeDqh59n0bc86l79Y2AMRBYFnc3qfdi18OnOFrp3dy6Z1T3Zvg4hYKTztn_iyoREiBlGfmJeCXePz-Wuf7F-IqhEiBlGfmpeiVAsAn4hNkg" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslIqTi0sTc1LTnXJTEwvSsyNyVNQUFAoSCxSeDqh59n0bc86l79Y2AMRBYFnc3qfdi18OnOFrp3dy6Z1T3Zvg4hYKTztn_iyoREiBlGfmJeCXePz-Wuf7F-IqhEiBlGfmpeiVAsAn4hNkg" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 完整示例：HTTP 登录接口调用链
 
@@ -267,7 +267,7 @@ sequenceDiagram
         浏览器-->>用户: 显示错误提示
     end
 ```
-<a href="https://itseric.dev/MermZen/#eJyNkm9r01AUxr_KIa82aVgt_oELRmRGN93sbAJ7U5BLei3B7KbemylSAk5wK6J04CatCFro5tDNTtws25x-mpuk30KWu9Z0bdW395zfec7znFtWHikok1IsBSmcPFwk1CLXbVxkeCFPAQCw5bkMwrWtoNKWLyXMPNuyS5h6EOxXo48VUd8aLF2bmw7evRIvGkOrOVKwefjjtdipDRZnnxh3Z_JUFqS0qmk9LQSi8Vks16O9TVFti9Zy-GFJHHwPnx2IlaOwfiSO1yXaI1RNS66DYC5rmDCBS_aE4xZtCuVFThjFCyQFJcz5Y5cV_O4CSVLVtMTmCG7qJsQT7t3HtoN6Y3yJJnrVgR1E82u0txFsN4L1XRhLj4_Qi8NAYOgz-qQJ5-BGLjsLJzoc5qf0nA5dzStXJR8Dg3Iyx-jLbhzP6XEdD2R-nU8vo9ZS5-nb6NeKrA1Z5ezA90FlFW7Nm2C6DwiFsSkjc_HS-Ei8LzlDN4ETzm2XorJ3wvtwuTCC7b9-Jp2G7G2QVCr27_8Bk0dPfpmdmni-AY5rYcfwXIaLZBijapoMCkHU_hYdb3c233Qa-7KVOJx081qrR63W_1mdvjOZ-9sv-YfdC-nzUCaMuQxBXumTV4b6TngIaj_D5qHsDqqrYfPw1AktKP5v_0LK5Q" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyNkm9r01AUxr_KIa82aVgt_oELRmRGN93sbAJ7U5BLei3B7KbemylSAk5wK6J04CatCFro5tDNTtws25x-mpuk30KWu9Z0bdW395zfec7znFtWHikok1IsBSmcPFwk1CLXbVxkeCFPAQCw5bkMwrWtoNKWLyXMPNuyS5h6EOxXo48VUd8aLF2bmw7evRIvGkOrOVKwefjjtdipDRZnnxh3Z_JUFqS0qmk9LQSi8Vks16O9TVFti9Zy-GFJHHwPnx2IlaOwfiSO1yXaI1RNS66DYC5rmDCBS_aE4xZtCuVFThjFCyQFJcz5Y5cV_O4CSVLVtMTmCG7qJsQT7t3HtoN6Y3yJJnrVgR1E82u0txFsN4L1XRhLj4_Qi8NAYOgz-qQJ5-BGLjsLJzoc5qf0nA5dzStXJR8Dg3Iyx-jLbhzP6XEdD2R-nU8vo9ZS5-nb6NeKrA1Z5ezA90FlFW7Nm2C6DwiFsSkjc_HS-Ei8LzlDN4ETzm2XorJ3wvtwuTCC7b9-Jp2G7G2QVCr27_8Bk0dPfpmdmni-AY5rYcfwXIaLZBijapoMCkHU_hYdb3c233Qa-7KVOJx081qrR63W_1mdvjOZ-9sv-YfdC-nzUCaMuQxBXumTV4b6TngIaj_D5qHsDqqrYfPw1AktKP5v_0LK5Q" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 速查表
 
@@ -292,4 +292,4 @@ sequenceDiagram
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://itseric.dev/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://mermzen.itseric.dev/)，然后将代码粘贴进去。

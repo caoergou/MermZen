@@ -12,7 +12,7 @@
 
 The name blends **Mermaid** (the diagram syntax) and **Zen** (simplicity). Design and lightness are the point.
 
-**Live demo: [MermZen](https://itseric.dev/MermZen/)**
+**Live demo: [MermZen](https://mermzen.itseric.dev/)**
 
 [中文文档](README.zh.md)
 
@@ -23,9 +23,9 @@ The name blends **Mermaid** (the diagram syntax) and **Zen** (simplicity). Desig
 ### Editor Interface
 
 <p align="center">
-  <a href="https://itseric.dev/MermZen/" target="_blank"><img src="assets/editor-en.png" alt="MermZen editor in light mode" width="46%" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy" /></a>
+  <a href="https://mermzen.itseric.dev/" target="_blank"><img src="assets/editor-en.png" alt="MermZen editor in light mode" width="46%" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy" /></a>
   &nbsp;
-  <a href="https://itseric.dev/MermZen/" target="_blank"><img src="assets/editor-en-dark.png" alt="MermZen editor in dark mode" width="46%" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy" /></a>
+  <a href="https://mermzen.itseric.dev/" target="_blank"><img src="assets/editor-en-dark.png" alt="MermZen editor in dark mode" width="46%" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy" /></a>
 </p>
 
 ### Feature Showcase
@@ -34,10 +34,10 @@ MermZen supports a rich set of themes and style combinations to easily meet diff
 
 <div style="display: flex; align-items: center; gap: 24px; margin-bottom: 40px;">
   <div style="flex: 1; text-align: center;">
-    <a href="https://itseric.dev/MermZen/#eJxNjl9LwzAUR7_KJU8bOBD3NnCyrn_sFBE7H0bsQ0yuNqxL5CZuQrvvLktb7fM9v3Nuw45scXPFJFuwTxJfFWzjNwMAsJrwwgvy5RRmsyVE_NUhARqP5EASKjRei9qVHR4Fat2spLTfxgP-aOfd3bm7ri_X9sm2EPOisidAIkv9NO4CY3KHroWkeRbOnSwpOIpaq0GW_MlSnhtJeEDj4UPoGkK716ZBmzWp0LWD5S3MB0H237jnj1buQfRfz6_hoE05xi6daBwOu5xnaJCERyjQOW0NbO0eh2ke2hv-gkoTSg_eghKuereCVM9sAvMw4YlR5ZSdfwEosXhl" target="_blank"><img src="assets/preview-flowchart-en.png" alt="Hand-drawn style + Default theme" style="max-width: 400px; width: 80%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy"></a>
+    <a href="https://mermzen.itseric.dev/#eJxNjl9LwzAUR7_KJU8bOBD3NnCyrn_sFBE7H0bsQ0yuNqxL5CZuQrvvLktb7fM9v3Nuw45scXPFJFuwTxJfFWzjNwMAsJrwwgvy5RRmsyVE_NUhARqP5EASKjRei9qVHR4Fat2spLTfxgP-aOfd3bm7ri_X9sm2EPOisidAIkv9NO4CY3KHroWkeRbOnSwpOIpaq0GW_MlSnhtJeEDj4UPoGkK716ZBmzWp0LWD5S3MB0H237jnj1buQfRfz6_hoE05xi6daBwOu5xnaJCERyjQOW0NbO0eh2ke2hv-gkoTSg_eghKuereCVM9sAvMw4YlR5ZSdfwEosXhl" target="_blank"><img src="assets/preview-flowchart-en.png" alt="Hand-drawn style + Default theme" style="max-width: 400px; width: 80%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy"></a>
   </div>
   <div style="flex: 1;">
-    <h4>🎨 <a href="https://itseric.dev/MermZen/#eJxNjl9LwzAUR7_KJU8bOBD3NnCyrn_sFBE7H0bsQ0yuNqxL5CZuQrvvLktb7fM9v3Nuw45scXPFJFuwTxJfFWzjNwMAsJrwwgvy5RRmsyVE_NUhARqP5EASKjRei9qVHR4Fat2spLTfxgP-aOfd3bm7ri_X9sm2EPOisidAIkv9NO4CY3KHroWkeRbOnSwpOIpaq0GW_MlSnhtJeEDj4UPoGkK716ZBmzWp0LWD5S3MB0H237jnj1buQfRfz6_hoE05xi6daBwOu5xnaJCERyjQOW0NbO0eh2ke2hv-gkoTSg_eghKuereCVM9sAvMw4YlR5ZSdfwEosXhl" target="_blank">Hand-drawn Style + Default Theme</a></h4>
+    <h4>🎨 <a href="https://mermzen.itseric.dev/#eJxNjl9LwzAUR7_KJU8bOBD3NnCyrn_sFBE7H0bsQ0yuNqxL5CZuQrvvLktb7fM9v3Nuw45scXPFJFuwTxJfFWzjNwMAsJrwwgvy5RRmsyVE_NUhARqP5EASKjRei9qVHR4Fat2spLTfxgP-aOfd3bm7ri_X9sm2EPOisidAIkv9NO4CY3KHroWkeRbOnSwpOIpaq0GW_MlSnhtJeEDj4UPoGkK716ZBmzWp0LWD5S3MB0H237jnj1buQfRfz6_hoE05xi6daBwOu5xnaJCERyjQOW0NbO0eh2ke2hv-gkoTSg_eghKuereCVM9sAvMw4YlR5ZSdfwEosXhl" target="_blank">Hand-drawn Style + Default Theme</a></h4>
     <ul>
       <li>Smooth hand-drawn lines with built-in design sense</li>
       <li>Built-in Chinese and English handwriting font support</li>
@@ -49,7 +49,7 @@ MermZen supports a rich set of themes and style combinations to easily meet diff
 
 <div style="display: flex; align-items: center; gap: 24px; margin-bottom: 40px;">
   <div style="flex: 1;">
-    <h4>🌲 <a href="https://itseric.dev/MermZen/#eJx1kstugzAQRX9l5AUiUrrpkkUlwiMvSGhplYXbxQATQCJQ2U4iVPXfK3CqEpJ6Y917RnPHI3-xE7MepyxlFssFfhbw6r7XAADymGjDqUqqFQTYktCoOzZ_kyRgR8nHnznjdnYoa3BRFkmDIhswh4dNUlYEdhRdbKqzUZaX5TROcrnjbiBWqMp00M_jdrSEOSo6Yzvwfb6zffBLQWesqn-TYhKnMr0Jm-tnXeig7YJvRXaXLHmE7aFb0S1b8Ug02TG9x9Y8JCkxpxG7ndVFheNBA26GbfwcQIhSkZgMGoe_KK7wREOy4eYLZaUEB9Piimy5GTZ13rgzCJpcDlHETa9CqcpUEoq0W113Tcbj2mDADAxw4OHhCS6_yO2Fp4XXC18LvxdzMGABBizBgBUYsNbw2u4KAw2CXoTXVbpio811L7ZaaBKxKVPMYvtGkFRsyoqMWXusJH3_AL-200U" target="_blank">Standard Style + Forest Theme</a></h4>
+    <h4>🌲 <a href="https://mermzen.itseric.dev/#eJx1kstugzAQRX9l5AUiUrrpkkUlwiMvSGhplYXbxQATQCJQ2U4iVPXfK3CqEpJ6Y917RnPHI3-xE7MepyxlFssFfhbw6r7XAADymGjDqUqqFQTYktCoOzZ_kyRgR8nHnznjdnYoa3BRFkmDIhswh4dNUlYEdhRdbKqzUZaX5TROcrnjbiBWqMp00M_jdrSEOSo6Yzvwfb6zffBLQWesqn-TYhKnMr0Jm-tnXeig7YJvRXaXLHmE7aFb0S1b8Ug02TG9x9Y8JCkxpxG7ndVFheNBA26GbfwcQIhSkZgMGoe_KK7wREOy4eYLZaUEB9Piimy5GTZ13rgzCJpcDlHETa9CqcpUEoq0W113Tcbj2mDADAxw4OHhCS6_yO2Fp4XXC18LvxdzMGABBizBgBUYsNbw2u4KAw2CXoTXVbpio811L7ZaaBKxKVPMYvtGkFRsyoqMWXusJH3_AL-200U" target="_blank">Standard Style + Forest Theme</a></h4>
     <ul>
       <li>Professional and clean standard line style</li>
       <li>Forest green theme, eye-friendly and beautiful</li>
@@ -58,16 +58,16 @@ MermZen supports a rich set of themes and style combinations to easily meet diff
     </ul>
   </div>
   <div style="flex: 1; text-align: center;">
-    <a href="https://itseric.dev/MermZen/#eJx1kstugzAQRX9l5AUiUrrpkkUlwiMvSGhplYXbxQATQCJQ2U4iVPXfK3CqEpJ6Y917RnPHI3-xE7MepyxlFssFfhbw6r7XAADymGjDqUqqFQTYktCoOzZ_kyRgR8nHnznjdnYoa3BRFkmDIhswh4dNUlYEdhRdbKqzUZaX5TROcrnjbiBWqMp00M_jdrSEOSo6Yzvwfb6zffBLQWesqn-TYhKnMr0Jm-tnXeig7YJvRXaXLHmE7aFb0S1b8Ug02TG9x9Y8JCkxpxG7ndVFheNBA26GbfwcQIhSkZgMGoe_KK7wREOy4eYLZaUEB9Piimy5GTZ13rgzCJpcDlHETa9CqcpUEoq0W113Tcbj2mDADAxw4OHhCS6_yO2Fp4XXC18LvxdzMGABBizBgBUYsNbw2u4KAw2CXoTXVbpio811L7ZaaBKxKVPMYvtGkFRsyoqMWXusJH3_AL-200U" target="_blank"><img src="assets/preview-architecture-en.png" alt="Standard style + Forest theme" style="max-width: 400px; width: 80%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); filter: hue-rotate(80deg) saturate(0.7);" loading="lazy"></a>
+    <a href="https://mermzen.itseric.dev/#eJx1kstugzAQRX9l5AUiUrrpkkUlwiMvSGhplYXbxQATQCJQ2U4iVPXfK3CqEpJ6Y917RnPHI3-xE7MepyxlFssFfhbw6r7XAADymGjDqUqqFQTYktCoOzZ_kyRgR8nHnznjdnYoa3BRFkmDIhswh4dNUlYEdhRdbKqzUZaX5TROcrnjbiBWqMp00M_jdrSEOSo6Yzvwfb6zffBLQWesqn-TYhKnMr0Jm-tnXeig7YJvRXaXLHmE7aFb0S1b8Ug02TG9x9Y8JCkxpxG7ndVFheNBA26GbfwcQIhSkZgMGoe_KK7wREOy4eYLZaUEB9Piimy5GTZ13rgzCJpcDlHETa9CqcpUEoq0W113Tcbj2mDADAxw4OHhCS6_yO2Fp4XXC18LvxdzMGABBizBgBUYsNbw2u4KAw2CXoTXVbpio811L7ZaaBKxKVPMYvtGkFRsyoqMWXusJH3_AL-200U" target="_blank"><img src="assets/preview-architecture-en.png" alt="Standard style + Forest theme" style="max-width: 400px; width: 80%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); filter: hue-rotate(80deg) saturate(0.7);" loading="lazy"></a>
   </div>
 </div>
 
 <div style="display: flex; align-items: center; gap: 24px; margin-bottom: 20px;">
   <div style="flex: 1; text-align: center;">
-    <a href="https://itseric.dev/MermZen/#eJx9kl9LwzAUxb_KIQ-iaHEOQQhYmbPq8M_q2uGLILG9dsGazJvUoeJ3l7abTjZ9Ctz7yzknh3yIVyG7OyITUjh6qchkdKJVwer5zgDAVLHXmZ4q4zF2xKvTY7aztYtePIByzZEQv65DRpRrtzq-ektuLttx7RmE4dxEIjKeGBlTTsZrVTpsoLSFNi0-54Iw7MUDiXiYpNhVU727xPTiQRCGjbXEWZS29-8flS5l5YiNeqaWbJhgIXaqdFkxIbOV8djsbC3LNZElkugy6qeoZXB7Ho0iLBQPj1q8Ab816-eBKbOct2tVesTKuZnlHJllpsy3m5XoSZTCkXPaGuntExkc5L_R5eK6nQ6GF9hGWqM_3KKxIAzHDVir167wFhO7qIJKR7hlawpM5_H-iDW47o_-rnRdtP3OHsZGVX5iWb9T_k-4ZGJnIGY7_0xkcrEjHgohRcE6F59f9DDjOg" target="_blank"><img src="assets/preview-sequence-en.png" alt="Hand-drawn style + Grid background" style="max-width: 400px; width: 80%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy"></a>
+    <a href="https://mermzen.itseric.dev/#eJx9kl9LwzAUxb_KIQ-iaHEOQQhYmbPq8M_q2uGLILG9dsGazJvUoeJ3l7abTjZ9Ctz7yzknh3yIVyG7OyITUjh6qchkdKJVwer5zgDAVLHXmZ4q4zF2xKvTY7aztYtePIByzZEQv65DRpRrtzq-ektuLttx7RmE4dxEIjKeGBlTTsZrVTpsoLSFNi0-54Iw7MUDiXiYpNhVU727xPTiQRCGjbXEWZS29-8flS5l5YiNeqaWbJhgIXaqdFkxIbOV8djsbC3LNZElkugy6qeoZXB7Ho0iLBQPj1q8Ab816-eBKbOct2tVesTKuZnlHJllpsy3m5XoSZTCkXPaGuntExkc5L_R5eK6nQ6GF9hGWqM_3KKxIAzHDVir167wFhO7qIJKR7hlawpM5_H-iDW47o_-rnRdtP3OHsZGVX5iWb9T_k-4ZGJnIGY7_0xkcrEjHgohRcE6F59f9DDjOg" target="_blank"><img src="assets/preview-sequence-en.png" alt="Hand-drawn style + Grid background" style="max-width: 400px; width: 80%; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);" loading="lazy"></a>
   </div>
   <div style="flex: 1;">
-    <h4>🧩 <a href="https://itseric.dev/MermZen/#eJx9kl9LwzAUxb_KIQ-iaHEOQQhYmbPq8M_q2uGLILG9dsGazJvUoeJ3l7abTjZ9Ctz7yzknh3yIVyG7OyITUjh6qchkdKJVwer5zgDAVLHXmZ4q4zF2xKvTY7aztYtePIByzZEQv65DRpRrtzq-ektuLttx7RmE4dxEIjKeGBlTTsZrVTpsoLSFNi0-54Iw7MUDiXiYpNhVU727xPTiQRCGjbXEWZS29-8flS5l5YiNeqaWbJhgIXaqdFkxIbOV8djsbC3LNZElkugy6qeoZXB7Ho0iLBQPj1q8Ab816-eBKbOct2tVesTKuZnlHJllpsy3m5XoSZTCkXPaGuntExkc5L_R5eK6nQ6GF9hGWqM_3KKxIAzHDVir167wFhO7qIJKR7hlawpM5_H-iDW47o_-rnRdtP3OHsZGVX5iWb9T_k-4ZGJnIGY7_0xkcrEjHgohRcE6F59f9DDjOg" target="_blank">Hand-drawn Style + Grid Background</a></h4>
+    <h4>🧩 <a href="https://mermzen.itseric.dev/#eJx9kl9LwzAUxb_KIQ-iaHEOQQhYmbPq8M_q2uGLILG9dsGazJvUoeJ3l7abTjZ9Ctz7yzknh3yIVyG7OyITUjh6qchkdKJVwer5zgDAVLHXmZ4q4zF2xKvTY7aztYtePIByzZEQv65DRpRrtzq-ektuLttx7RmE4dxEIjKeGBlTTsZrVTpsoLSFNi0-54Iw7MUDiXiYpNhVU727xPTiQRCGjbXEWZS29-8flS5l5YiNeqaWbJhgIXaqdFkxIbOV8djsbC3LNZElkugy6qeoZXB7Ho0iLBQPj1q8Ab816-eBKbOct2tVesTKuZnlHJllpsy3m5XoSZTCkXPaGuntExkc5L_R5eK6nQ6GF9hGWqM_3KKxIAzHDVir167wFhO7qIJKR7hlawpM5_H-iDW47o_-rnRdtP3OHsZGVX5iWb9T_k-4ZGJnIGY7_0xkcrEjHgohRcE6F59f9DDjOg" target="_blank">Hand-drawn Style + Grid Background</a></h4>
     <ul>
       <li>Grid background for easy alignment and proportional reference</li>
       <li>Supports four background types: white, black, transparent, grid</li>
@@ -137,7 +137,7 @@ build step, nothing to install:
 
 ```html
 <iframe
-  src="https://itseric.dev/MermZen/embed.html?text=graph%20TD%3B%20A--%3EB"
+  src="https://mermzen.itseric.dev/embed.html?text=graph%20TD%3B%20A--%3EB"
   width="100%" height="400" style="border:none"></iframe>
 ```
 
@@ -152,13 +152,13 @@ embed.html?text=<encoded>&theme=dark&look=classic&bg=grid
 Building the URL in code:
 
 ```js
-const url = "https://itseric.dev/MermZen/embed.html?text=" +
+const url = "https://mermzen.itseric.dev/embed.html?text=" +
   encodeURIComponent("graph TD; A-->B");
 ```
 
 ```python
 import urllib.parse
-url = "https://itseric.dev/MermZen/embed.html?text=" + \
+url = "https://mermzen.itseric.dev/embed.html?text=" + \
     urllib.parse.quote("graph TD; A-->B")
 ```
 

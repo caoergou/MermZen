@@ -11,7 +11,7 @@ slug: mindmap
 
 Mindmaps organize thoughts, visualize information architecture, and help understand relationships between complex concepts. They are ideal for brainstorming, project planning, and knowledge management. Mermaid uses `mindmap` keyword for mindmaps.
 
-<iframe src="https://itseric.dev/MermZen/embed.html#eJyFlMFyGjEMhu99ij0mj7FA0mZaphRoe1a8yqLglbaynZS3rwxNposN1QVm9duWPv_yQNwNMH5oLFQk3tysVJ7RxWYJDD0OyPb3JLq9PcpyvIkemCJBJOH3VI4FPhFj8_Uxi-gFwySbY7Ns11vbhtjR6GuC5ByG0MyVIirBRLCJsMed-A61XPnQWc30RK6sK8dchiHx32yz8jCVzHegdmCx7K3jjZMRK5tyiArEMRSM8hFM3E8WrfFXIj3iDU3L4A-Byla-B9SJtFDcJ3a5EfCXdVsI-2amCPtOXksgP2eb4tsCR2Tj6OjsarY04D_WKBZ-BI7xBLEsNt-lgffNCuLuDEeQpA7rsHJ8SgPwu67ce5a6HmMB_-43ulT4YIswXOtiLR6bNgTquZqfi_fwKHry0FbETwuaeuzKQUvEaN2W7axxlHOE3xJ4iodcWFJgV9rQ5oI70K4yFBxGPDqlNOhSbIpFz6lbutfjCApHFV_s-QNsLq2My_5tu-cUYunINZkjr2D5zwgbAKurfnMYRutxisbsyP1V2-bZwVCxbDuOKi_gC2hzL-GcWGtP1hirN3Oc5Cv5e8ojvEBvr6UeJuk7Oz7VQaxQn0SH6o5fDJGRsF9Qxm76PotLmcMFvOp21Uf7M8urR5uzP31tjzg" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eJyFlMFyGjEMhu99ij0mj7FA0mZaphRoe1a8yqLglbaynZS3rwxNposN1QVm9duWPv_yQNwNMH5oLFQk3tysVJ7RxWYJDD0OyPb3JLq9PcpyvIkemCJBJOH3VI4FPhFj8_Uxi-gFwySbY7Ns11vbhtjR6GuC5ByG0MyVIirBRLCJsMed-A61XPnQWc30RK6sK8dchiHx32yz8jCVzHegdmCx7K3jjZMRK5tyiArEMRSM8hFM3E8WrfFXIj3iDU3L4A-Byla-B9SJtFDcJ3a5EfCXdVsI-2amCPtOXksgP2eb4tsCR2Tj6OjsarY04D_WKBZ-BI7xBLEsNt-lgffNCuLuDEeQpA7rsHJ8SgPwu67ce5a6HmMB_-43ulT4YIswXOtiLR6bNgTquZqfi_fwKHry0FbETwuaeuzKQUvEaN2W7axxlHOE3xJ4iodcWFJgV9rQ5oI70K4yFBxGPDqlNOhSbIpFz6lbutfjCApHFV_s-QNsLq2My_5tu-cUYunINZkjr2D5zwgbAKurfnMYRutxisbsyP1V2-bZwVCxbDuOKi_gC2hzL-GcWGtP1hirN3Oc5Cv5e8ojvEBvr6UeJuk7Oz7VQaxQn0SH6o5fDJGRsF9Qxm76PotLmcMFvOp21Uf7M8urR5uzP31tjzg" width="100%" height="600" frameborder="0"></iframe>
 
 ## Declaring a Chart
 
@@ -21,7 +21,7 @@ Use `mindmap` keyword:
 mindmap
     root((Central Theme))
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslLKzcxLyU0siMlTUFBQKMrPL9HQcE7NKylKzFEIyUjNTdXUVKoFAF-xDuI" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslLKzcxLyU0siMlTUFBQKMrPL9HQcE7NKylKzFEIyUjNTdXUVKoFAF-xDuI" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Basic Structure
 
@@ -47,7 +47,7 @@ mindmap
             Lessons Learned
             Documentation
 ```
-<a href="https://itseric.dev/MermZen/#eJxtkLFuwzAMRH-F0JQAnTpmM5xuKeAmGbswMuGopkhHlIMGRf-9sDs0anwj34F3uC93dZvnJ-fdxsUgbcThXQAAkmperZqkH-QzvKJgR5Ekr9e_fFLDKBKk-7tM2tNlDGk2G1SCfLNgpeWI1sOWvMZBLeSg8o-HSHDwZ2pHLv6_fJIfF_yEEWplxpMmfORN0i6RGRwT-v6hcZP0xBThoHwtYK2Sk3LpfhuRQ74tw32wHiozMpsGKGF9Runobsy7JFZb6jWvX3lPQ0bxVPIdmakY7AiTUFvCrfpxypjncN8_A8OM8w" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJxtkLFuwzAMRH-F0JQAnTpmM5xuKeAmGbswMuGopkhHlIMGRf-9sDs0anwj34F3uC93dZvnJ-fdxsUgbcThXQAAkmperZqkH-QzvKJgR5Ekr9e_fFLDKBKk-7tM2tNlDGk2G1SCfLNgpeWI1sOWvMZBLeSg8o-HSHDwZ2pHLv6_fJIfF_yEEWplxpMmfORN0i6RGRwT-v6hcZP0xBThoHwtYK2Sk3LpfhuRQ74tw32wHiozMpsGKGF9Runobsy7JFZb6jWvX3lPQ0bxVPIdmakY7AiTUFvCrfpxypjncN8_A8OM8w" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Hierarchy Structure
 
@@ -81,7 +81,7 @@ mindmap
             Integration Testing
             Automation Testing
 ```
-<a href="https://itseric.dev/MermZen/#eJx9kU9PwzAMxb9K1NMmEEgcOOwGdONvNyDbjYtpTcnW2FHilgHiu6OOA2SNeMf3e5bs58-syyYnh1mZTTJrqLLgnkgppTyzjEaaX-QNPKocO2zYWSQZj38SvWaeSZCqv_yX9rpaFnex00ujBRJTqiXUIYHFt6W0HtXCibHmA8QwxbkLrYeDjxgcUzBdv3EwNQ0jswa3x5feVDG6gQ506Y2T4chUnx4M3XxRqALIuLbZW-8cys2_pcy5wqN14vDp1nkMCXDLEJv37_K6X8luqzVQzamzIWxiOweBZwiY6P8h8bM5R_YSgxiq49yKjKTJNQnWfldUOnDWCtuIZ1_fRb6qgw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJx9kU9PwzAMxb9K1NMmEEgcOOwGdONvNyDbjYtpTcnW2FHilgHiu6OOA2SNeMf3e5bs58-syyYnh1mZTTJrqLLgnkgppTyzjEaaX-QNPKocO2zYWSQZj38SvWaeSZCqv_yX9rpaFnex00ujBRJTqiXUIYHFt6W0HtXCibHmA8QwxbkLrYeDjxgcUzBdv3EwNQ0jswa3x5feVDG6gQ506Y2T4chUnx4M3XxRqALIuLbZW-8cys2_pcy5wqN14vDp1nkMCXDLEJv37_K6X8luqzVQzamzIWxiOweBZwiY6P8h8bM5R_YSgxiq49yKjKTJNQnWfldUOnDWCtuIZ1_fRb6qgw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Full Example: Project Management Mindmap
 
@@ -143,7 +143,7 @@ mindmap
                 Archives
                 Knowledge
 ```
-<a href="https://itseric.dev/MermZen/#eJyFVMFy00AM_ZWdnNoZThx7c5IWOjRDSAJcuKhrxVGzloy0m5Jh-HdmE0pJvDE6Wk-y9N7T_hztRjdv34z86GbUEtctdN_YOedUJF5dzVWe0Ec3A4YGW-ToZkfU9fURl-MFdc8UCSIJv-ZyTHFNjO7jY0bRDu00nWM5qxYrN1diT10oIpL3aOYmShGV4BSxjLDFjYQatVB7XyNHWpMvDJdjIm2b-E_azQOcYSYb0IjaL3zZfOmlw1JftqhAHK3PVv4NEzenZQv8nkgPVJurGMLeqLDRZ0M9wfYhd4l93gfCAHAFtnVjRdjW8lxg5ut42f84xQ65RvZ0LtSKWvzHLP3Sd8AxHvksjJy1JQ_BzSFuznkxSerxAm053qcW-C-w0H6c6gZjX4nbH-hT3xkrhHZwmYUEdJUZNVwGTCQEeBQ9-molEs6mOjXe0L9miJG4KWy1wE56bH5KECju83RJgX3BnMsIXIPWpXth6_BgnoJvZ8IURXsSzFUaPVyocFQJ_bZfQCnPMuDrqn5KFgtGXZBtBwn6341XZmh2QUi0TtjOSJpsgJthO-fDQitZueo6lR2EPn-TINYjr_Ieu1gW6nDrQ4A7ykc-xUA71P1p_nYHIV2gZI66Fm3LTR_QTNjcA4Iy1mcvuviUGbnEtfpN-Z3_wPIcsG5w9Os3pti75w" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://mermzen.itseric.dev/#eJyFVMFy00AM_ZWdnNoZThx7c5IWOjRDSAJcuKhrxVGzloy0m5Jh-HdmE0pJvDE6Wk-y9N7T_hztRjdv34z86GbUEtctdN_YOedUJF5dzVWe0Ec3A4YGW-ToZkfU9fURl-MFdc8UCSIJv-ZyTHFNjO7jY0bRDu00nWM5qxYrN1diT10oIpL3aOYmShGV4BSxjLDFjYQatVB7XyNHWpMvDJdjIm2b-E_azQOcYSYb0IjaL3zZfOmlw1JftqhAHK3PVv4NEzenZQv8nkgPVJurGMLeqLDRZ0M9wfYhd4l93gfCAHAFtnVjRdjW8lxg5ut42f84xQ65RvZ0LtSKWvzHLP3Sd8AxHvksjJy1JQ_BzSFuznkxSerxAm053qcW-C-w0H6c6gZjX4nbH-hT3xkrhHZwmYUEdJUZNVwGTCQEeBQ9-molEs6mOjXe0L9miJG4KWy1wE56bH5KECju83RJgX3BnMsIXIPWpXth6_BgnoJvZ8IURXsSzFUaPVyocFQJ_bZfQCnPMuDrqn5KFgtGXZBtBwn6341XZmh2QUi0TtjOSJpsgJthO-fDQitZueo6lR2EPn-TINYjr_Ieu1gW6nDrQ4A7ykc-xUA71P1p_nYHIV2gZI66Fm3LTR_QTNjcA4Iy1mcvuviUGbnEtfpN-Z3_wPIcsG5w9Os3pti75w" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Why Use Mindmaps?
 
@@ -226,4 +226,4 @@ After mastering mindmaps, continue exploring other Mermaid diagram types based o
 
 ---
 
-To try the above code in MermZen, click [Open Editor](https://itseric.dev/MermZen/) and paste the code there.
+To try the above code in MermZen, click [Open Editor](https://mermzen.itseric.dev/) and paste the code there.

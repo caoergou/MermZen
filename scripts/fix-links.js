@@ -49,7 +49,7 @@ function fixBlogLinks(dir) {
         }
 
         // 查找所有的 "在 MermZen 中试试" 链接
-        const linkRegex = /<a href="https:\/\/eric\.run\.place\/MermZen\/#([^"]+)" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →<\/a>/g;
+        const linkRegex = /<a href="https:\/\/mermzen\.itseric\.dev\/#([^"]+)" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →<\/a>/g;
 
         const links = [];
         while ((match = linkRegex.exec(content)) !== null) {
@@ -75,7 +75,7 @@ function fixBlogLinks(dir) {
 
                 if (originalEncoded !== newEncoded) {
                     const oldLink = link[0];
-                    const newLink = `<a href="https://itseric.dev/MermZen/#${newEncoded}" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>`;
+                    const newLink = `<a href="https://mermzen.itseric.dev/#${newEncoded}" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>`;
 
                     updatedContent = updatedContent.replace(oldLink, newLink);
                     console.log(`  链接 ${index + 1}: 已更新`);
@@ -84,14 +84,14 @@ function fixBlogLinks(dir) {
         });
 
         // 更新 iframe 链接（如果有）
-        const iframeRegex = /<iframe src="https:\/\/eric\.run\.place\/MermZen\/embed\.html#([^"]+)" width="100%" height="600" frameborder="0"><\/iframe>/;
+        const iframeRegex = /<iframe src="https:\/\/mermzen\.itseric\.dev\/embed\.html#([^"]+)" width="100%" height="600" frameborder="0"><\/iframe>/;
         match = iframeRegex.exec(content);
 
         if (match && codeBlocks.length > 0) {
             const firstCode = codeBlocks[0]; // 使用第一个代码块
             const encodedCode = encodeCode(firstCode);
             const oldIframe = match[0];
-            const newIframe = `<iframe src="https://itseric.dev/MermZen/embed.html#${encodedCode}" width="100%" height="600" frameborder="0"></iframe>`;
+            const newIframe = `<iframe src="https://mermzen.itseric.dev/embed.html#${encodedCode}" width="100%" height="600" frameborder="0"></iframe>`;
 
             updatedContent = updatedContent.replace(oldIframe, newIframe);
             console.log(`  Iframe 链接已更新`);

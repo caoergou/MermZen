@@ -8,7 +8,7 @@ slug: class
 ## 什么是类图？
 
 类图（Class Diagram）是 UML 中最常用的图表之一，用于描述系统中类的结构（属性和方法）以及类之间的关系（继承、关联、组合等）。适合系统设计、数据建模、团队协作讨论等场景。
-<iframe src="https://itseric.dev/MermZen/embed.html#eNqrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVMAArCIQmhxapFCNUQEBLQz80oUMlOQBIJLijLz0hXyEnNTEaK6UNECoBnl-UXI6nPy0zPzNDQVkvLzc1CF80tLgOJl-TDja5VqASPRLvQ" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://mermzen.itseric.dev/embed.html#eNqrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVMAArCIQmhxapFCNUQEBLQz80oUMlOQBIJLijLz0hXyEnNTEaK6UNECoBnl-UXI6nPy0zPzNDQVkvLzc1CF80tLgOJl-TDja5VqASPRLvQ" width="100%" height="600" frameborder="0"></iframe>
 
 
 ## 为什么用类图？
@@ -44,7 +44,7 @@ classDiagram
         +logout() void
     }
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVNQUFAAiyiEFqcWKVRDREBAOzOvRCEzBUkguKQoMy9dIS8xNxUhqgsVLUgsLi7PL0JWn5OfnpmnoamQlJ-fgyqcX1qioalQlg8zvlapFgAj0S70" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVNQUFAAiyiEFqcWKVRDREBAOzOvRCEzBUkguKQoMy9dIS8xNxUhqgsVLUgsLi7PL0JWn5OfnpmnoamQlJ-fgyqcX1qioalQlg8zvlapFgAj0S70" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **访问修饰符：**
 
@@ -69,7 +69,7 @@ classDiagram
     Dog --> Food : 依赖
     User ..> Logger : 使用
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVNQUFBwzMvMTcxRsKnR1VVwyU9XsFJ4vnv5s879mLLOiSVosiD1Wrq6CgGJ5WCZlqcTOiAyILX5uroKIfmVClYKLxpnwWVAenR17RTc8vNTFKwUnuyb-2LrNIhUaHFqkYKenp2CT356emoRSHbv_udTVijVAgBiL0UJ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVNQUFBwzMvMTcxRsKnR1VVwyU9XsFJ4vnv5s879mLLOiSVosiD1Wrq6CgGJ5WCZlqcTOiAyILX5uroKIfmVClYKLxpnwWVAenR17RTc8vNTFKwUnuyb-2LrNIhUaHFqkYKenp2CT356emoRSHbv_udTVijVAgBiL0UJ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | 写法 | 关系类型 | 含义 |
 |------|---------|------|
@@ -103,7 +103,7 @@ classDiagram
     User "1" --> "0..*" Order : 下单
     Order "1" *-- "1..*" OrderItem : 包含
 ```
-<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVNQUFAILU4tUohRMoxRUtDVtVOIUTLQ09OKUVLwL0pJLVKwUniyo_tp71SIWogYRLGWri6IhaTYsyQ1V8FK4WlP69MJq5VqATk9JQQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJyrVipTsjLSUUpWslJKzkksLnbJTEwvSsyNyVNQUFAILU4tUohRMoxRUtDVtVOIUTLQ09OKUVLwL0pJLVKwUniyo_tp71SIWogYRLGWri6IhaTYsyQ1V8FK4WlP69MJq5VqATk9JQQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 完整示例：电商订单模型
 
@@ -140,9 +140,9 @@ classDiagram
     Order "1" *-- "1..*" OrderItem : 包含
     OrderItem "*..*" --> "1" Product : 引用
 ```
-<a href="https://itseric.dev/MermZen/#eJydkc1KAzEQgF9lmFO7ukU97kEQeunJQvWWy5iNSzCbrcmsIKVHTyp4sO8g-AIefBwXX0M2UQhdtGAuCd_8fMxkhTdYHO2jxAKlIe-nmipHtbAAAIHAuVcOVpH0Z09bBl0mYMFO2wos1WpIVU3aJHhpSKpTVyo3GkO4Y3AtbGoNkb-1U2IF0iliVZ7w0OyZuPUJl2TkWcNkRmO4NA3x7-YZq3pgv27JsubbBIc20FrNc6dlOn6leNFe8E7d3DVlK_k_G47y5Za4L_bcyKstXfhHgYcCIc-PQeDBZJIJ_N50AR9v993jJuZGFpOzPO9fSXJYTgHdw1339JoUBC4wi6lR0nf4GbGA7n3z-fyC6y8rpLv5" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/#eJydkc1KAzEQgF9lmFO7ukU97kEQeunJQvWWy5iNSzCbrcmsIKVHTyp4sO8g-AIefBwXX0M2UQhdtGAuCd_8fMxkhTdYHO2jxAKlIe-nmipHtbAAAIHAuVcOVpH0Z09bBl0mYMFO2wos1WpIVU3aJHhpSKpTVyo3GkO4Y3AtbGoNkb-1U2IF0iliVZ7w0OyZuPUJl2TkWcNkRmO4NA3x7-YZq3pgv27JsubbBIc20FrNc6dlOn6leNFe8E7d3DVlK_k_G47y5Za4L_bcyKstXfhHgYcCIc-PQeDBZJIJ_N50AR9v993jJuZGFpOzPO9fSXJYTgHdw1339JoUBC4wi6lR0nf4GbGA7n3z-fyC6y8rpLv5" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
-<a href="https://itseric.dev/MermZen/" target="_blank" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://mermzen.itseric.dev/" target="_blank" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 常用语法速查
 
@@ -193,4 +193,4 @@ classDiagram
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://itseric.dev/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://mermzen.itseric.dev/)，然后将代码粘贴进去。

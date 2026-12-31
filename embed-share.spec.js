@@ -4,7 +4,7 @@
 // 必须保证在改动 embed.ts / export.ts / render.ts 时不被回归打破。
 import { test, expect } from '@playwright/test';
 
-const BASE = 'http://localhost:56324/MermZen/';
+const BASE = 'http://localhost:56324/';
 const SAMPLE = 'graph TD; A[Start] --> B[End]';
 
 test.describe('embed 页面 (?text=)', () => {
