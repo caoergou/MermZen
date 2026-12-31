@@ -16,6 +16,15 @@ function hasNonAscii(s: string): boolean {
   return /[^\x00-\x7F]/.test(s);
 }
 
+/** 还原发生在 Mermaid 过滤之后，原文必须转义，否则标签里的 HTML 会被执行 */
+function escapeMarkup(s: string): string {
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 /** 匹配 quadrantChart 中的各类可能含 CJK 的字段 */
 // data point:  "    SomeLabel: [0.15, 0.2]"
 const RE_POINT = /^(\s+)([^\x00-\x7F][^:]*|[^:]*[^\x00-\x7F][^:]*)(\s*:\s*\[\s*[\d.]+\s*,\s*[\d.]+\s*\])/;
@@ -109,7 +118,7 @@ export function preprocessQuadrant(code: string): QuadrantPreprocessResult {
     for (const [ph, original] of map.entries()) {
       // SVG 里 placeholder 会出现在 <text> 内容、title、tspan 等地方；
       // 用全局替换，兼容 XML 转义情况（placeholder 全是 ASCII，不会被转义）
-      result = result.split(ph).join(original);
+      result = result.split(ph).join(escapeMarkup(original));
     }
     return result;
   }

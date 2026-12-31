@@ -28,7 +28,7 @@
   },
   "homepage": "https://mermzen.itseric.dev/",
   "devDependencies": {
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^25.3.3",
     "marked": "^17.0.3",
     "tsx": "^4.21.0",
@@ -54,7 +54,7 @@
     "@lezer/lr": "^1.4.8",
     "codemirror": "^6.0.2",
     "codemirror-lang-mermaid": "^0.5.0",
-    "mermaid": "^11.13.0",
+    "mermaid": "^11.17.2",
     "nanostores": "^1.1.1",
     "pako": "^2.1.0",
     "svgo": "^4.0.1"

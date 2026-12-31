@@ -126,7 +126,7 @@ async function renderDiagram(code: string, options: RenderOptions = {}): Promise
     theme: (options.theme || 'default') as any,
     look: (options.look || 'handDrawn') as any,
     handDrawnSeed: 42,
-    securityLevel: 'loose',
+    securityLevel: 'strict',
     themeVariables: {
       fontFamily: `${fontFamily}, "Xiaolai SC", cursive`,
       fontSize: `${fontSize}px`,
