@@ -2,6 +2,7 @@
 title: How to Draw Class Diagrams in Mermaid
 description: Learn how to create class diagrams in Mermaid, including inheritance, associations, composition, and multiplicity notation.
 date: 2026-03-04
+updated: 2026-03-25
 slug: class
 ---
 

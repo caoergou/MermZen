@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画甘特图
 description: 掌握甘特图的任务声明、日期格式、依赖关系、关键路径标记，以产品迭代计划为例演示项目管理场景。
 date: 2026-03-04
+updated: 2026-03-25
 slug: gantt
 ---
 

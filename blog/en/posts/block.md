@@ -2,6 +2,7 @@
 title: How to Draw Block Diagrams in Mermaid
 description: Comprehensive guide to Mermaid block diagram syntax — grid layout with columns and space, nested composite blocks, and the real edge-crossing limitations you'll hit in practice.
 date: 2026-03-05
+updated: 2026-07-01
 slug: block
 ---
 

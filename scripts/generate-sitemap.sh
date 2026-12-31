@@ -15,11 +15,24 @@ ROBOTS="robots.txt"
 
 # Collect URLs: index.html -> base, other .html -> base/path
 urls=()
+dates=()
+# 文章取页面声明的更新日期，其余页面取最后一次提交日期
+last_modified() {
+  local d
+  d="$(sed -n 's/.*"dateModified": *"\([0-9-]*\)".*/\1/p' "$1" | head -1)"
+  [ -n "$d" ] || d="$(git log -1 --format=%cs -- "$1" 2>/dev/null || true)"
+  echo "$d"
+}
 while IFS= read -r -d '' f; do
   case "$f" in
     ./blog/_template-*.html) continue ;;
+    # noindex 页面，以及 canonical 指向 blog/en/ 的旧速查表
+    ./embed.html|./blog/cheat-sheet.html) continue ;;
     ./blog/*/posts/*) continue ;;
   esac
+  dates+=("$(last_modified "$f")")
+  # public/ 下的文件部署在站点根目录
+  case "$f" in ./public/*) f="./${f#./public/}" ;; esac
   if [ "$f" = "./index.html" ]; then
     urls+=("$BASE_URL/")
   elif [ "$(basename "$f")" = "index.html" ]; then
@@ -41,8 +54,10 @@ done < <(find . -maxdepth 4 -name "*.html" \
 {
   echo '<?xml version="1.0" encoding="UTF-8"?>'
   echo '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-  for u in "${urls[@]}"; do
-    echo "  <url><loc>${u}</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>"
+  for i in "${!urls[@]}"; do
+    lastmod=""
+    [ -z "${dates[$i]}" ] || lastmod="<lastmod>${dates[$i]}</lastmod>"
+    echo "  <url><loc>${urls[$i]}</loc>${lastmod}</url>"
   done
   echo '</urlset>'
 } > "$SITEMAP"

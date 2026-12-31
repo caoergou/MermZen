@@ -2,6 +2,7 @@
 title: How to Draw Flowcharts in Mermaid
 description: Complete guide to Mermaid flowchart syntax including node shapes, connector types, subgraphs, and conditional logic with practical examples.
 date: 2026-03-04
+updated: 2026-03-25
 slug: flowchart
 ---
 

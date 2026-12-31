@@ -2,6 +2,7 @@
 title: How to Draw Mindmaps in Mermaid
 description: Comprehensive guide to Mermaid mindmap syntax including node hierarchy, branch structures, and theme settings with complete project management example.
 date: 2026-03-05
+updated: 2026-03-25
 slug: mindmap
 ---
 

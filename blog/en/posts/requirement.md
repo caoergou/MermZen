@@ -2,6 +2,7 @@
 title: How to Draw Requirement Diagrams in Mermaid
 description: Comprehensive guide to Mermaid requirement diagram syntax — the six real requirement types, element relationships (satisfies/traces/derives/refines/contains/copies), and a full requirements-traceability example.
 date: 2026-03-05
+updated: 2026-07-01
 slug: requirement
 ---
 

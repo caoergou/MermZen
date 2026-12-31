@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MermZen 介绍：免费的中文手绘 Mermaid 在线编辑器</title>
+  <meta name="description" content="MermZen 是免费、开源的 Mermaid 在线编辑器，支持中文手写字体、手绘风格、PNG 和 SVG 导出，以及用链接分享和嵌入图表。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mermzen.itseric.dev/zh/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://mermzen.itseric.dev/zh/">
+  <link rel="alternate" hreflang="en" href="https://mermzen.itseric.dev/en/">
+  <link rel="alternate" hreflang="x-default" href="https://mermzen.itseric.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MermZen 介绍：免费的中文手绘 Mermaid 在线编辑器">
+  <meta property="og:description" content="MermZen 是免费、开源的 Mermaid 在线编辑器，支持中文手写字体、手绘风格、PNG 和 SVG 导出，以及用链接分享和嵌入图表。">
+  <meta property="og:url" content="https://mermzen.itseric.dev/zh/">
+  <meta property="og:site_name" content="MermZen">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://mermzen.itseric.dev/assets/editor-zh.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg">
+  <link rel="stylesheet" href="/landing.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="/zh/"><img src="/logo.svg" alt="" width="28" height="28">MermZen</a>
+    <a href="/en/" hreflang="en">English</a>
+  </header>
+  <main>
+    <h1>把 Mermaid 代码变成手绘风格的图</h1>
+    <p class="lead">MermZen 是免费、开源的 Mermaid 在线编辑器。左边写代码，右边看图，支持中文手写字体，可以导出 PNG 和 SVG。不用登录。</p>
+    <p class="actions"><a class="primary" href="/?lang=zh">打开编辑器</a><a href="/blog/zh/">看教程</a></p>
+    <iframe src="/embed.html?text=flowchart%20LR%0A%20%20A%5B%E5%86%99%E4%BB%A3%E7%A0%81%5D%20--%3E%20B%5B%E7%9C%8B%E5%88%B0%E5%9B%BE%5D%20--%3E%20C%5B%E5%AF%BC%E5%87%BA%E6%88%96%E5%88%86%E4%BA%AB%5D" title="MermZen 画出的手绘流程图" loading="lazy"></iframe>
+    <h2>你可以用它做什么</h2>
+    <dl>
+      <div><dt>画中文手绘图</dt><dd>流程图默认使用手绘线条，中文自动使用手写字体。</dd></div>
+      <div><dt>导出 PNG 或 SVG</dt><dd>字体会一起放进文件，发给别人也能正常显示。</dd></div>
+      <div><dt>用链接分享</dt><dd>图的内容就在链接里，对方打开就能看、能改。</dd></div>
+      <div><dt>嵌入网页</dt><dd>用一个 iframe 把图放进博客、文档或 AI 应用。</dd></div>
+    </dl>
+    <h2>支持哪些图</h2>
+    <p>流程图、时序图、类图、状态图、ER 图、甘特图、饼图、思维导图、时间线、Git 图、用户旅程图、象限图、架构图、块图、需求图、桑基图和 XY 图，共 17 种。</p>
+    <h2>常见问题</h2>
+    <h3>MermZen 收费吗？</h3>
+    <p>免费，也没有广告。代码以 MIT 许可证开源。</p>
+    <h3>图的内容会上传吗？</h3>
+    <p>渲染和导出都在浏览器里完成。编辑器生成的分享链接把内容放在 # 后面，不会发给服务器。用 ?text= 写的链接会随网址发给服务器，涉密内容不要这样用。</p>
+    <h3>和 mermaid.live 有什么区别？</h3>
+    <p>MermZen 主要面向中文手绘图和简单的编辑流程；官方编辑器有 AI 修复和离线使用。<a href="/blog/zh/mermzen-vs-mermaid-live.html">查看对比</a>。</p>
+    <h3>AI 能直接生成图表链接吗？</h3>
+    <p>可以。把 Mermaid 代码做 URL 编码，接在 ?text= 后面即可。<a href="/blog/zh/embed-ai-generated-diagrams.html">查看做法</a>。</p>
+    <h2>从这里开始</h2>
+    <ul>
+      <li><a href="/blog/zh/hand-drawn-export.html">Mermaid 怎么导出中文手绘风格的图</a></li>
+      <li><a href="/blog/zh/embed-ai-generated-diagrams.html">怎么把 AI 生成的 Mermaid 图嵌入网页</a></li>
+      <li><a href="/blog/zh/flowchart.html">如何用 Mermaid 画流程图</a></li>
+      <li><a href="/blog/zh/cheat-sheet.html">Mermaid 图表速查表</a></li>
+    </ul>
+  </main>
+  <footer>作者 <a href="https://itseric.dev">Eric Cao</a> · <a href="https://github.com/caoergou/MermZen">GitHub</a></footer>
+</body>
+</html>

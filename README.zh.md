@@ -99,12 +99,12 @@ MermZen 回归本质：基于 CodeMirror 6，支持语法高亮、自动补全�
 
 **预览**
 - 实时渲染（300ms 防抖）
-- 支持 11 种图表：流程图、时序图、类图、甘特图、饼图、思维导图、ER 图、状态图、架构图、Git 图、块图
+- 支持 17 种图表：流程图、时序图、类图、状态图、ER 图、甘特图、饼图、思维导图、时间线、Git 图、用户旅程图、象限图、架构图、块图、需求图、桑基图、XY 图
 - 缩放、平移、棋盘格背景
 - 右键菜单快速导出
 
 **输出**
-- 导出 SVG 或 PNG（2× 分辨率）
+- 导出 SVG 或 PNG（PNG 自动放大）
 - 复制 PNG 到剪贴板
 - URL 分享——图表编码在 hash 中，无需服务器
 - iframe 嵌入——把 Mermaid 文本 URL 编码后放进 `?text=` 即可（见下方 [嵌入](#嵌入)）
@@ -205,7 +205,7 @@ window.addEventListener('message', (e) => {
 - [SVGO](https://github.com/svg/svgo) — SVG 优化
 - [pako](https://github.com/nodeca/pako) — URL 压缩
 
-所有依赖本地打包，运行时零 CDN 依赖。
+JavaScript 依赖全部本地打包；中文手写字体在需要时从 CDN 加载。
 
 ---
 

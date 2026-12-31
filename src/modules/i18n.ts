@@ -63,6 +63,9 @@ export const STRINGS = {
     tourSkip: '跳过',
     tourNext: '下一步 →',
     tourDone: '完成 ✓',
+    pageTitle: 'MermZen — 开箱即用的 Mermaid 图表编辑器',
+    aboutLabel: '介绍',
+    aboutTitle: 'MermZen 介绍与常见问题',
     tourLangTitle: '选择语言',
     tourLangBody: '请选择您偏好的界面语言。\nPlease choose your preferred language.',
     tourSteps: [
@@ -228,6 +231,9 @@ export const STRINGS = {
     tourSkip: 'Skip',
     tourNext: 'Next →',
     tourDone: 'Done ✓',
+    pageTitle: 'MermZen — Free Online Mermaid Diagram Editor',
+    aboutLabel: 'About',
+    aboutTitle: 'About MermZen and common questions',
     tourLangTitle: 'Choose Language',
     tourLangBody: 'Please choose your preferred language.',
     tourSteps: [
@@ -352,6 +358,15 @@ export const STRINGS = {
 
 export function applyI18n() {
   const s = STRINGS[state.currentLang];
+  const isZh = state.currentLang === 'zh';
+  document.documentElement.lang = isZh ? 'zh-CN' : 'en';
+  document.title = s.pageTitle;
+  const about = document.getElementById('link-about') as HTMLAnchorElement | null;
+  if (about) {
+    about.href = isZh ? '/zh/' : '/en/';
+    about.title = s.aboutTitle;
+    about.querySelector('.toolbar__author-text').textContent = s.aboutLabel;
+  }
   document.querySelectorAll('[data-i18n="editor"]').forEach(el => { el.textContent = s.editorPanel; });
   document.querySelectorAll('[data-i18n="preview"]').forEach(el => { el.textContent = s.previewPanel; });
   document.querySelectorAll('[data-i18n="previewPanel"]').forEach(el => { el.textContent = s.previewPanel; });

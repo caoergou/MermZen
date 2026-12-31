@@ -2,6 +2,7 @@
 title: How to Draw Git Graphs in Mermaid
 description: Comprehensive guide to Mermaid Git graph syntax including branch creation, commits, merging, and tagging with complete product development workflow example.
 date: 2026-03-05
+updated: 2026-03-25
 slug: gitgraph
 ---
 
@@ -502,7 +503,7 @@ gitGraph
 
 ## Next Step
 
-After mastering Git graphs, you can continue learning other Mermaid diagram types or check our [Mermaid Cheat Sheet](../cheat-sheet.html) for complete syntax reference.
+After mastering Git graphs, you can continue learning other Mermaid diagram types or check our [Mermaid Cheat Sheet](cheat-sheet.html) for complete syntax reference.
 
 ---
 

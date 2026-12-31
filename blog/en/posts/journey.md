@@ -2,6 +2,7 @@
 title: How to Draw User Journey Diagrams in Mermaid
 description: Comprehensive guide to Mermaid user journey diagram syntax including phase division, touchpoints, emotional curves with practical pain point analysis and real-world applications.
 date: 2026-03-05
+updated: 2026-03-25
 slug: journey
 ---
 
@@ -185,7 +186,7 @@ From the emotional curve, we can clearly see:
 After mastering user journey diagrams, you can:
 - Combine with [Sequence Diagrams](sequence.html) to analyze system interactions
 - Use [Flowcharts](flowchart.html) to map business processes
-- Check our [Mermaid Cheat Sheet](../cheat-sheet.html) for complete syntax reference
+- Check our [Mermaid Cheat Sheet](cheat-sheet.html) for complete syntax reference
 
 ---
 

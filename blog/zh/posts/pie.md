@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画饼图
 description: 三行代码生成 Mermaid 饼图，快速可视化数据占比，含语法说明与实用示例。
 date: 2026-03-04
+updated: 2026-03-25
 slug: pie
 ---
 
@@ -86,7 +87,7 @@ pie title 网站月度流量来源
 
 ## 下一步
 
-你已经掌握了 Mermaid 最常用的五种图表！回到 [教程首页](index.html) 回顾所有内容，或直接打开 [MermZen 编辑器](../index.html) 开始绘图。
+你已经掌握了 Mermaid 最常用的五种图表！回到 [教程首页](index.html) 回顾所有内容，或直接打开 [MermZen 编辑器](index.html) 开始绘图。
 
 ---
 

@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画思维导图
 description: 深入讲解 Mermaid 思维导图的节点层级、分支结构、主题设置等语法，附项目管理思路的完整实战示例。
 date: 2026-03-05
+updated: 2026-03-25
 slug: mindmap
 ---
 

@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画 Git 图
 description: 深入讲解 Mermaid Git 图的分支创建、提交、合并、标签等语法，附版本控制流程的完整实战示例。
 date: 2026-03-05
+updated: 2026-03-25
 slug: gitgraph
 ---
 
@@ -305,7 +306,7 @@ gitGraph
 
 ## 下一步
 
-掌握 Git 图后，您可以继续学习其他 Mermaid 图表类型，或查看我们的 [Mermaid 图表速查表](../cheat-sheet.html) 获取完整的语法参考。
+掌握 Git 图后，您可以继续学习其他 Mermaid 图表类型，或查看我们的 [Mermaid 图表速查表](cheat-sheet.html) 获取完整的语法参考。
 
 ---
 

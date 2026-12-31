@@ -2,6 +2,7 @@
 title: 如何用 Mermaid 画块图
 description: 深入讲解 Mermaid 块图的网格布局语法（columns/space）、嵌套复合块，以及实测验证过的边穿越标签的真实局限。
 date: 2026-03-05
+updated: 2026-07-01
 slug: block
 ---
 
