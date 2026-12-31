@@ -60,3 +60,38 @@ test.describe('主应用 (?text=)', () => {
     });
   });
 });
+
+// 图表代码可来自任何人分享的链接，不能借此执行脚本
+test.describe('不可信图表代码', () => {
+  const JS_LINK = 'flowchart LR\nA[click me]-->B\nclick A href "javascript:window.__pwned=1"';
+  const PAGES = [
+    { name: 'embed', path: 'embed.html?look=classic', root: '#diagram' },
+    { name: '主应用', path: '?skipTour=1', root: '#mermaid-preview' },
+  ];
+
+  for (const { name, path, root } of PAGES) {
+    test(`${name}：移除 javascript: 链接`, async ({ page }) => {
+      await page.goto(`${BASE}${path}&text=${encodeURIComponent(JS_LINK)}`);
+      await expect(page.locator(`${root} svg[aria-roledescription]`)).toBeVisible({ timeout: 8000 });
+      const hrefs = await page.locator(`${root} svg a`).evaluateAll((links) =>
+        links.map((a) => a.getAttribute('href') || a.getAttribute('xlink:href') || ''),
+      );
+      expect(hrefs.filter((h) => /^\s*javascript:/i.test(h))).toEqual([]);
+    });
+  }
+
+  test('embed：保留 https 链接', async ({ page }) => {
+    const code = 'flowchart LR\nA[go]-->B\nclick A href "https://example.com/"';
+    await page.goto(`${BASE}embed.html?look=classic&text=${encodeURIComponent(code)}`);
+    await expect(page.locator('#diagram svg a')).toHaveAttribute('xlink:href', 'https://example.com/', { timeout: 8000 });
+  });
+
+  test('embed：象限图标签中的 HTML 按文字显示', async ({ page }) => {
+    const code = 'quadrantChart\n    x-axis 低 --> 高\n    y-axis 低 --> 高\n    <img src=x onerror=window.__pwned=1>中: [0.3, 0.6]';
+    await page.goto(`${BASE}embed.html?text=${encodeURIComponent(code)}`);
+    await expect(page.locator('#diagram svg[aria-roledescription]')).toBeVisible({ timeout: 8000 });
+    await expect(page.locator('#diagram')).toContainText('<img src=x');
+    await expect(page.locator('#diagram img')).toHaveCount(0);
+    expect(await page.evaluate(() => /** @type {any} */ (window).__pwned)).toBeUndefined();
+  });
+});

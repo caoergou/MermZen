@@ -105,7 +105,7 @@ export function initMermaid() {
       startOnLoad: false,
       theme: state.currentTheme as any,
       look: state.handDrawn ? 'handDrawn' : 'classic',
-      securityLevel: 'loose',
+      securityLevel: 'strict',
       handDrawnSeed: resolveHandDrawnSeed(),
       themeVariables: {
         fontFamily: state.handDrawn ? hdFont : NORMAL_FONT,
@@ -172,7 +172,7 @@ export async function renderDiagram() {
       startOnLoad: false,
       theme: state.currentTheme as any,
       look: currentLook,
-      securityLevel: 'loose',
+      securityLevel: 'strict',
       handDrawnSeed: resolveHandDrawnSeed(),
       themeVariables: {
         fontFamily: state.handDrawn ? hdFont : NORMAL_FONT,
