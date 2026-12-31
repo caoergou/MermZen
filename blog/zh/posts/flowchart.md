@@ -11,7 +11,7 @@ slug: flowchart
 
 流程图用于描述一个过程的步骤与决策路径，适合展示用户操作流程、业务审批逻辑、算法流程等场景。Mermaid 使用 `graph` 或 `flowchart` 关键字声明流程图，纯文本书写，无需绘图工具。
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcVGqBQBEswY6" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcVGqBQBEswY6" width="100%" height="600" frameborder="0"></iframe>
 
 ## 为什么用流程图？
 
@@ -47,7 +47,7 @@ graph TD
     I --> J[跳转首页]
     J --> K([结束])
 ```
-<a href="https://eric.run.place/MermZen/#eJxNj0FLwmAYx7_Kw04KSZE3D0Vzatoxb287REhFMCOhyybkIVlEOHLGiMRGbnnQzchYVPZhoufd9i2ivRN3_v_-v__zyNw5l1tf4Q64HHd4tn96BFVhTwIA2EoR_LrA52sxDZnMBvDE10dU9YLvLl5awczGjgergG7bf2yJrMNHZF5mKTVc1GycGPgw2mwyIv9PKKjZCgiEdjR_-MHg3_cbRsYqgY0mW9RwFSjIbJHJ6eTJN52FvLCUF0ngTHHew-FLMLPo2KS9aWwuRuaSnIzg58qC7MJTWs5tk1BvoXMf_5tdA1Tb4e1ATJLRIp-8IeqWia8PqKrBbq3ROK5LUK2f1KS4WY6uqJDAew3m49C-C823OKpE0U6K-J9d2h-Iaa75B8UPvnA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJxNj0FLwmAYx7_Kw04KSZE3D0Vzatoxb287REhFMCOhyybkIVlEOHLGiMRGbnnQzchYVPZhoufd9i2ivRN3_v_-v__zyNw5l1tf4Q64HHd4tn96BFVhTwIA2EoR_LrA52sxDZnMBvDE10dU9YLvLl5awczGjgergG7bf2yJrMNHZF5mKTVc1GycGPgw2mwyIv9PKKjZCgiEdjR_-MHg3_cbRsYqgY0mW9RwFSjIbJHJ6eTJN52FvLCUF0ngTHHew-FLMLPo2KS9aWwuRuaSnIzg58qC7MJTWs5tk1BvoXMf_5tdA1Tb4e1ATJLRIp-8IeqWia8PqKrBbq3ROK5LUK2f1KS4WY6uqJDAew3m49C-C823OKpE0U6K-J9d2h-Iaa75B8UPvnA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### 业务审批示例
 
@@ -66,7 +66,7 @@ graph TD
     G --> I([结束])
     H --> I
 ```
-<a href="https://eric.run.place/MermZen/#eJxtUbtuwzAM_BVBUwM0gCKLopWhRRLn0b2b5cGWpXYKigLuYuffS1oNEAPVcJB4vOOBGuWP3OpnGeRWfny3X5_ivfJXQWf3VPsBklKELnTNSqzXL2LPRQMlYR_BD7boqcHE1vih7BJSXRlChKLIlSbb7Wf5YVy2gdOOTACV8IPW1oji9ZYFBxZMRFqdJlHRXLSJpkCA6AdXlpbuXQqM7Yb6NLpmKQWj7SSOJHUqUmQHjBhDIjTK_iOt5pin8ZFi-aal4CngPd0x9-XHaRH1XPONo1roaDmlUrQK0JEqGFLHCfrULKU56qW-z0Lk7T5u2rXINraPf9LzHOGNv4kMibMIqVll8pJJefsFgtOICA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJxtUbtuwzAM_BVBUwM0gCKLopWhRRLn0b2b5cGWpXYKigLuYuffS1oNEAPVcJB4vOOBGuWP3OpnGeRWfny3X5_ivfJXQWf3VPsBklKELnTNSqzXL2LPRQMlYR_BD7boqcHE1vih7BJSXRlChKLIlSbb7Wf5YVy2gdOOTACV8IPW1oji9ZYFBxZMRFqdJlHRXLSJpkCA6AdXlpbuXQqM7Yb6NLpmKQWj7SSOJHUqUmQHjBhDIjTK_iOt5pin8ZFi-aal4CngPd0x9-XHaRH1XPONo1roaDmlUrQK0JEqGFLHCfrULKU56qW-z0Lk7T5u2rXINraPf9LzHOGNv4kMibMIqVll8pJJefsFgtOICA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### 算法流程示例
 
@@ -88,7 +88,7 @@ graph TD
     D --> K([结束])
     G --> K
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUHDUiH66p-Hp8u5YTQVdXTsFp-inHXOfLu9-2jNNISc1rcTWQEehKDM9o8Q2T9cwFqLHCazSuRokr_CocwlEgX0tRNYZJFvzdMKyGgWX6Bf7pzydPU9B11Dh2ZxVzzr3Pe3YEIus7NmM9TUKrtEv1i18vm66Qm5mioIt2FoFbYihCvoKRlANrmBb3apjlBKLiqJzM1NiFWxtFUoSi9JTS-xjlKC2uyGMdYfZDlKLLAt2mweyQTYY5nggzPGMBrvIFuw8bQVYKHggzPKKhjgWokQXrsQTElAQjhcyxwXM8daIfr578rO582M1IcLuEGGlWgBTQZOB" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUHDUiH66p-Hp8u5YTQVdXTsFp-inHXOfLu9-2jNNISc1rcTWQEehKDM9o8Q2T9cwFqLHCazSuRokr_CocwlEgX0tRNYZJFvzdMKyGgWX6Bf7pzydPU9B11Dh2ZxVzzr3Pe3YEIus7NmM9TUKrtEv1i18vm66Qm5mioIt2FoFbYihCvoKRlANrmBb3apjlBKLiqJzM1NiFWxtFUoSi9JTS-xjlKC2uyGMdYfZDlKLLAt2mweyQTYY5nggzPGMBrvIFuw8bQVYKHggzPKKhjgWokQXrsQTElAQjhcyxwXM8daIfr578rO582M1IcLuEGGlWgBTQZOB" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 声明图表
 
@@ -97,7 +97,7 @@ graph TD
 ```
 graph TD
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFAIcVGqBQBEswY6" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFAIcVGqBQBEswY6" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | 方向参数 | 含义 | 效果 |
 |---------|------|------|
@@ -121,7 +121,7 @@ graph TD
     G[(数据库)]
     H>标注旗帜]
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUHCMfjZt57OFbbEQrpPG0zltL5ZPgghqQgSdq1_0b3y6d1EthOuiAVL0dO8iTai8q0b0syVrn85pi4UKuEVHP1074fmK7qe7-kFmQw13j9Z4NnXDs951T3dN1oSKedg9W9D-bPOKZ9OnP90xJ1apFgBJ3Uqf" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUHCMfjZt57OFbbEQrpPG0zltL5ZPgghqQgSdq1_0b3y6d1EthOuiAVL0dO8iTai8q0b0syVrn85pi4UKuEVHP1074fmK7qe7-kFmQw13j9Z4NnXDs951T3dN1oSKedg9W9D-bPOKZ9OnP90xJ1apFgBJ3Uqf" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | 语法 | 形状 | 典型用途 |
 |------|------|---------|
@@ -163,7 +163,7 @@ graph LR
     A --文字--> F
     A -->|标签| G
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFDwCYrJU1BQUHBU0NW1U3BCcHQVnOEcPV07BRcYz9bWTsEVoe7ZtPana6eDNLshmVTzbEH787X7ahTclWoBp5wgRw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKL0osyFDwCYrJU1BQUHBU0NW1U3BCcHQVnOEcPV07BRcYz9bWTsEVoe7ZtPana6eDNLshmVTzbEH787X7ahTclWoBp5wgRw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | 语法 | 含义 |
 |------|------|
@@ -190,7 +190,7 @@ graph TD
     end
     B --> C
 ```
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUCguTYIIPO3sfb56PUQQBByjn09Z8axj-_OpPS_nLopV0NW1U3CKfrFwxdPeqS9X9bxY3xgLUZyal4Ju1IQ-FKOcox0DPBWe7534tHUzxCCX6GdTNzzrXfd012R0U5zACpyVagHR3EXO" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKL0osyFAIcYnJU1BQUCguTYIIPO3sfb56PUQQBByjn09Z8axj-_OpPS_nLopV0NW1U3CKfrFwxdPeqS9X9bxY3xgLUZyal4Ju1IQ-FKOcox0DPBWe7534tHUzxCCX6GdTNzzrXfd012R0U5zACpyVagHR3EXO" width="100%" height="600" frameborder="0"></iframe>
 
 ## 最佳实践
 
@@ -236,7 +236,7 @@ graph TD
     end
     B --> C
 ```
-<a href="https://eric.run.place/MermZen/#eJxljrsOwjAMRX8lykylJmleDEh9MLAxsDUd0jSBqUKgsCD-HadRB8odLMv32Ndv_MJ7usMO7_H1Ye83dOnMjEDPOOaBiZJTZaKgTEJvfchAUt3_umoMUIWr6ICK4oAa8JW3o4mVD5OJ2iqXKEeGfMTP01-ckCWgnFqyjWv7-nyCYeBgcSJZTun6dJ_YdUmXDBJV0GtKUregR0AFlyVUJjwseM22rzQL2eLPFxbjUGY" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJxljrsOwjAMRX8lykylJmleDEh9MLAxsDUd0jSBqUKgsCD-HadRB8odLMv32Ndv_MJ7usMO7_H1Ye83dOnMjEDPOOaBiZJTZaKgTEJvfchAUt3_umoMUIWr6ICK4oAa8JW3o4mVD5OJ2iqXKEeGfMTP01-ckCWgnFqyjWv7-nyCYeBgcSJZTun6dJ_YdUmXDBJV0GtKUregR0AFlyVUJjwseM22rzQL2eLPFxbjUGY" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### 4. 保持流程方向一致
 
@@ -277,7 +277,7 @@ graph TD
     I --> J[跳转首页]
     J --> K([结束])
 ```
-<a href="https://eric.run.place/MermZen/#eJxNj0FLwmAYx7_Kw04KSZE3D0Vzatoxb287REhFMCOhyybkIVlEOHLGiMRGbnnQzchYVPZhoufd9i2ivRN3_v_-v__zyNw5l1tf4Q64HHd4tn96BFVhTwIA2EoR_LrA52sxDZnMBvDE10dU9YLvLl5awczGjgergG7bf2yJrMNHZF5mKTVc1GycGPgw2mwyIv9PKKjZCgiEdjR_-MHg3_cbRsYqgY0mW9RwFSjIbJHJ6eTJN52FvLCUF0ngTHHew-FLMLPo2KS9aWwuRuaSnIzg58qC7MJTWs5tk1BvoXMf_5tdA1Tb4e1ATJLRIp-8IeqWia8PqKrBbq3ROK5LUK2f1KS4WY6uqJDAew3m49C-C823OKpE0U6K-J9d2h-Iaa75B8UPvnA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJxNj0FLwmAYx7_Kw04KSZE3D0Vzatoxb287REhFMCOhyybkIVlEOHLGiMRGbnnQzchYVPZhoufd9i2ivRN3_v_-v__zyNw5l1tf4Q64HHd4tn96BFVhTwIA2EoR_LrA52sxDZnMBvDE10dU9YLvLl5awczGjgergG7bf2yJrMNHZF5mKTVc1GycGPgw2mwyIv9PKKjZCgiEdjR_-MHg3_cbRsYqgY0mW9RwFSjIbJHJ6eTJN52FvLCUF0ngTHHew-FLMLPo2KS9aWwuRuaSnIzg58qC7MJTWs5tk1BvoXMf_5tdA1Tb4e1ATJLRIp-8IeqWia8PqKrBbq3ROK5LUK2f1KS4WY6uqJDAew3m49C-C823OKpE0U6K-J9d2h-Iaa75B8UPvnA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 速查表
 
@@ -300,4 +300,4 @@ graph TD
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://eric.run.place/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://itseric.dev/MermZen/)，然后将代码粘贴进去。

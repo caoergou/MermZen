@@ -11,7 +11,7 @@ slug: requirement
 
 Requirement diagrams (based on SysML requirement diagrams) visualize requirements, how they relate to each other, and which system elements satisfy or verify them. They're ideal for requirements traceability in regulated or safety-relevant projects. Mermaid uses the `requirementDiagram` type.
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJxNy7EKwkAMgOFXCZlddMzsIzgG5GhjE-xFvOSKpfTdpU6uP9-_4YJ0OeGAhE3e3ZpU8bxamVqp7Ox_FXpIu5eeChu7jQRn9pRPEtxUINZIqRBa5hkOJZ42lJTfF-zN4kmgNin7Is0ea5XU10iQEsm-4_4F6_Q1-g" width="100%" height="300" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJxNy7EKwkAMgOFXCZlddMzsIzgG5GhjE-xFvOSKpfTdpU6uP9-_4YJ0OeGAhE3e3ZpU8bxamVqp7Ox_FXpIu5eeChu7jQRn9pRPEtxUINZIqRBa5hkOJZ42lJTfF-zN4kmgNin7Is0ea5XU10iQEsm-4_4F6_Q1-g" width="100%" height="300" frameborder="0"></iframe>
 
 ## Why Use Requirement Diagrams?
 
@@ -37,7 +37,7 @@ risk: high
 verifymethod: test
 }
 ```
-<a href="https://eric.run.place/MermZen/#eJxNy7EKwkAMgOFXCZlddMzsIzgG5GhjE-xFvOSKpfTdpU6uP9-_4YJ0OeGAhE3e3ZpU8bxamVqp7Ox_FXpIu5eeChu7jQRn9pRPEtxUINZIqRBa5hkOJZ42lJTfF-zN4kmgNin7Is0ea5XU10iQEsm-4_4F6_Q1-g" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJxNy7EKwkAMgOFXCZlddMzsIzgG5GhjE-xFvOSKpfTdpU6uP9-_4YJ0OeGAhE3e3ZpU8bxamVqp7Ox_FXpIu5eeChu7jQRn9pRPEtxUINZIqRBa5hkOJZ42lJTfF-zN4kmgNin7Is0ea5XU10iQEsm-4_4F6_Q1-g" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 A `requirement` block needs exactly these four fields: `id`, `text`, `risk` (`high`/`medium`/`low`), and `verifymethod` (`analysis`/`inspection`/`test`/`demonstration`). There's no `type`, `status`, or `priority` field — those don't exist in the real syntax, despite sounding plausible. `title` is also **not** a valid top-level statement — it breaks the render entirely (confirmed by testing), unlike architecture-beta or block-beta where an invalid `title` is just silently ignored.
 
@@ -69,7 +69,7 @@ risk: low
 verifymethod: analysis
 }
 ```
-<a href="https://eric.run.place/MermZen/#eJyNzrtqAzEQheFXGVSnyqVRF5IU6YK9pWAZpLF38Gokz2g3XozfPQRixwQMqQ-H_zu62fn7Oxedd0r7iZUySXtl3CrmIEFYGukGI61-Z8DK_WWAYxBOHh6CNDo0D91AYIs1ymADjiPQoRYjQFi9rTt4_ngPomw7D5kSTznITMqbJVMbSvLAYpVi4yJBTt-GOizGEcdrgpHOpL1i3J0BjzcBOgkUAaU0ScLL286OsXz-RaDguBjbDyGR8VZeilhTZGnQKA69tav80838ZATdUmkdlWv7X9SdvgBfDZv5" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyNzrtqAzEQheFXGVSnyqVRF5IU6YK9pWAZpLF38Gokz2g3XozfPQRixwQMqQ-H_zu62fn7Oxedd0r7iZUySXtl3CrmIEFYGukGI61-Z8DK_WWAYxBOHh6CNDo0D91AYIs1ymADjiPQoRYjQFi9rTt4_ngPomw7D5kSTznITMqbJVMbSvLAYpVi4yJBTt-GOizGEcdrgpHOpL1i3J0BjzcBOgkUAaU0ScLL286OsXz-RaDguBjbDyGR8VZeilhTZGnQKA69tav80838ZATdUmkdlWv7X9SdvgBfDZv5" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 | Type | Use for |
 |------|---------|
@@ -98,7 +98,7 @@ type: simulation
 
 AuthService - satisfies -> user_auth
 ```
-<a href="https://eric.run.place/MermZen/#eJxNjkEKwjAQRa8yZG0XusxCELyBLgMS2q8ZbEbNTIql9O5SFXT7eZ_3Jjc4v1m51nlX8KhckCG253gpMQcJ8rdSVZRTrJZoCsKdp3UQw9M8HRNIRzVk0hT7nhYKYtxGw_unQQrr1VPiSwoyoPB5zLB06zwZ1ILMiw_9x7Wrlg4oA7dYbDbe4Uk51z4a3-RL_1MNaTTWM0Op2f5i3fwCvipWsg" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJxNjkEKwjAQRa8yZG0XusxCELyBLgMS2q8ZbEbNTIql9O5SFXT7eZ_3Jjc4v1m51nlX8KhckCG253gpMQcJ8rdSVZRTrJZoCsKdp3UQw9M8HRNIRzVk0hT7nhYKYtxGw_unQQrr1VPiSwoyoPB5zLB06zwZ1ILMiw_9x7Wrlg4oA7dYbDbe4Uk51z4a3-RL_1MNaTTWM0Op2f5i3fwCvipWsg" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 `element id { type: ... }` defines a real-world thing (a service, a document, a test case) that participates in requirement relationships. The syntax for any relationship is `source - relationshipType -> target`:
 
@@ -133,7 +133,7 @@ verifymethod: test
 
 parent_req - contains -> child_req
 ```
-<a href="https://eric.run.place/MermZen/#eJyVjsEKwjAQRH9lydkKeszBk5-xICFd7WKzsZu1VUr_XRDR6M3rvOHNzG50frty0XmnNFxZKZHYnsNJQ0JBqVK4BCWxg9IAMwq3HjYoRjfzLwRVG0W5nD30eUIZSfl4T2Rdbj0YFUNZfvWx4779sq_f_if7X189biBmscBSoNl9ttzyAM70Yh4" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyVjsEKwjAQRH9lydkKeszBk5-xICFd7WKzsZu1VUr_XRDR6M3rvOHNzG50frty0XmnNFxZKZHYnsNJQ0JBqVK4BCWxg9IAMwq3HjYoRjfzLwRVG0W5nD30eUIZSfl4T2Rdbj0YFUNZfvWx4779sq_f_if7X189biBmscBSoNl9ttzyAM70Yh4" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Full Example: Login Requirements Traceability
 
@@ -174,7 +174,7 @@ LoginUI - satisfies -> login_flow
 user_auth - contains -> login_flow
 AuthService - traces -> response_time
 ```
-<a href="https://eric.run.place/MermZen/#eJx9kk1rwzAMhv-KyHkdrEcfBoNdBjtt3c1QjKPUYracWUq6UvrfR5OlTbuPq3n1Pg-S91VfmeVN5StTFfzoqGBC1kdym-KSZcuzV-gEy9p1GmBvmWoDd5YVP9XAKiDIThQTSHAxwjGFrOSd4jAnlgvJu4FAm2C5x0LNLqGGXBtQFLV8OPKajr1SZhdfZuSYN8TrJubtCX37N7wtuacawY1z0OSSJnzCmrp0LUAsLQ7cb40Wy3HKsce5R0FpMwuulRJOKstJ5HmgjQ5jsoYtaSCGJQj6zPVpDTFvryVqTJlFi5t5YBzBD52GVyw9-QGruxYNCKUu_pYeRN6e_knO-xYgTkkaQoHF_fnKlqeeq8T5GpbPf2IBPrM64h-ZS5gW58eei21Why-B-PcE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJx9kk1rwzAMhv-KyHkdrEcfBoNdBjtt3c1QjKPUYracWUq6UvrfR5OlTbuPq3n1Pg-S91VfmeVN5StTFfzoqGBC1kdym-KSZcuzV-gEy9p1GmBvmWoDd5YVP9XAKiDIThQTSHAxwjGFrOSd4jAnlgvJu4FAm2C5x0LNLqGGXBtQFLV8OPKajr1SZhdfZuSYN8TrJubtCX37N7wtuacawY1z0OSSJnzCmrp0LUAsLQ7cb40Wy3HKsce5R0FpMwuulRJOKstJ5HmgjQ5jsoYtaSCGJQj6zPVpDTFvryVqTJlFi5t5YBzBD52GVyw9-QGruxYNCKUu_pYeRN6e_knO-xYgTkkaQoHF_fnKlqeeq8T5GpbPf2IBPrM64h-ZS5gW58eei21Why-B-PcE" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 Two elements (`AuthService`, `LoginUI`) satisfy two requirements, one requirement contains a sub-requirement, and one element traces to a performance requirement — a complete, small traceability graph.
 
@@ -209,4 +209,4 @@ For a lighter-weight way to show relationships between concepts without SysML fo
 
 ---
 
-To try the above code in MermZen, click [Open Editor](https://eric.run.place/MermZen/) and paste the code there.
+To try the above code in MermZen, click [Open Editor](https://itseric.dev/MermZen/) and paste the code there.

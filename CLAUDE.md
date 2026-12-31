@@ -10,7 +10,7 @@ For detailed project documentation, see **[AGENTS.md](./AGENTS.md)**.
 
 **MermZen** - A clean, lightweight Mermaid diagram editor with hand-drawn style support.
 
-- **Live Demo**: https://eric.run.place/MermZen/
+- **Live Demo**: https://itseric.dev/MermZen/
 - **Tech Stack**: Vite 7 + TypeScript + Mermaid 11 + CodeMirror 6
 - **Deployment**: GitHub Pages (auto-deploy on push to main)
 

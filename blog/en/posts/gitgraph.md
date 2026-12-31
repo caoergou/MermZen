@@ -11,7 +11,7 @@ slug: gitgraph
 
 Git graphs visualize version control system branch management, commit history, and merge operations. They are ideal for software development team collaboration, project management, and version control teaching. Mermaid uses `gitGraph` keyword for Git graphs.
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFEACyqEgPhKtQBvOw-K" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFEACyqEgPhKtQBvOw-K" width="100%" height="600" frameborder="0"></iframe>
 
 ## Why Use Git Graphs?
 
@@ -30,13 +30,13 @@ Git graphs excel in these situations:
 
 **Team Onboarding**: When new developers join, a Git graph shows your branching strategy at a glance.
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJx9jj9rw0AMR7-K0Ny4acfbEghdCunQbl50Z-WsxPeHs2xaSr97YxwPAROtv8d7-sURzesTOjToRd8K5baOcD0V7Rg-mQIco01UGokeDt8Ucscz4lIIoiCNgRo_SjqzU-hZh1zjTNhC0bVwYtKh8DN14niTSzrJqmM37Qa-ei5woyCT50XnWnaXNCgEkrhasMluaNB2Rb5P1sB78hKh_-mVwwNr4OL50dv3wFIFJT-lxpdqW21rxL9_0OB1TQ" width="100%" height="400" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJx9jj9rw0AMR7-K0Ny4acfbEghdCunQbl50Z-WsxPeHs2xaSr97YxwPAROtv8d7-sURzesTOjToRd8K5baOcD0V7Rg-mQIco01UGokeDt8Ucscz4lIIoiCNgRo_SjqzU-hZh1zjTNhC0bVwYtKh8DN14niTSzrJqmM37Qa-ei5woyCT50XnWnaXNCgEkrhasMluaNB2Rb5P1sB78hKh_-mVwwNr4OL50dv3wFIFJT-lxpdqW21rxL9_0OB1TQ" width="100%" height="400" frameborder="0"></iframe>
 
 **Code Review Preparation**: Before reviewing complex changes, visualize the branch structure to understand the context.
 
 **Release Planning**: Plan and communicate release strategies by showing which features will merge when.
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJx9kMFuwjAMhl_F8hkx4Ng72hXBtReTmtQicapgqk2Id1-2grSiCF_9f99v-YYjNpsFOmzQi31mGvpWoYyJBYY9B6YLwy6QqqiH7RfFIfCUcSlGMZCugRbH9XK1XEGeiK7FKXPMpK6HjkcOaahwB6NsUOjC_8ZewBOTXTN_DPQdWa0i2E0bEDX2mUySPh2uZ3dOV5vXv5g1mZzE_YGXin8bSQLMU2_9kbPn-uHzVa35aSyl-p95NICRf3y7_KtFvP8A2y6XdA" width="100%" height="450" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJx9kMFuwjAMhl_F8hkx4Ng72hXBtReTmtQicapgqk2Id1-2grSiCF_9f99v-YYjNpsFOmzQi31mGvpWoYyJBYY9B6YLwy6QqqiH7RfFIfCUcSlGMZCugRbH9XK1XEGeiK7FKXPMpK6HjkcOaahwB6NsUOjC_8ZewBOTXTN_DPQdWa0i2E0bEDX2mUySPh2uZ3dOV5vXv5g1mZzE_YGXin8bSQLMU2_9kbPn-uHzVa35aSyl-p95NICRf3y7_KtFvP8A2y6XdA" width="100%" height="450" frameborder="0"></iframe>
 
 **Documentation**: Include in technical documentation to illustrate your Git workflow.
 
@@ -53,7 +53,7 @@ gitGraph
     commit "Fix bug B"
     commit "Release v1.0"
 ```
-<a href="https://eric.run.place/MermZen/#eJxlybsOQEAQBdBfubm1CEodBdGqt1kMJvEKSyTi3zUq2nMuHowjjzVjdury1S69mQCgnsdRHQyLSZ3a4QXDTydNg1as21dB8ttMT1R7h_Q3pQxiN8ER-oEh7wfAlSsY" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJxlybsOQEAQBdBfubm1CEodBdGqt1kMJvEKSyTi3zUq2nMuHowjjzVjdury1S69mQCgnsdRHQyLSZ3a4QXDTydNg1as21dB8ttMT1R7h_Q3pQxiN8ER-oEh7wfAlSsY" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 - **Showing File Changes**: Git graphs show commit structure, not what changed in each commit
 - **Detailed Code Review**: Use diff views for line-by-line code changes
@@ -88,7 +88,7 @@ flowchart TD
     G --> D
     F --> H[Deploy to Production]
 ```
-<a href="https://eric.run.place/MermZen/#eJxNjzFPwzAQhf_KyTNdGDuAUrspS1EFLMhkCPGjWLi2cexUKOl_J06C6G1P9937dD3r2Pr2hjVszT6MOzefdYj0It4sjVPI55izQAfj_Ak2VrRa3dGmL1HHFEDcnbxBxP1lPtnk_fCKdiAueRgp0CEZQ0_4TmhjdY09uoGE5M5GbVPuUtoeF0LMojnwKWz7kcDY1GmcqfA-uA7qz7z9N5dyj3AERUf7WtvqGsjOnSyUCmhbKgH1XjdfC7KbPMv35RQepIA37ieXHYJTqYna2YpdfgHcBmG7" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJxNjzFPwzAQhf_KyTNdGDuAUrspS1EFLMhkCPGjWLi2cexUKOl_J06C6G1P9937dD3r2Pr2hjVszT6MOzefdYj0It4sjVPI55izQAfj_Ak2VrRa3dGmL1HHFEDcnbxBxP1lPtnk_fCKdiAueRgp0CEZQ0_4TmhjdY09uoGE5M5GbVPuUtoeF0LMojnwKWz7kcDY1GmcqfA-uA7qz7z9N5dyj3AERUf7WtvqGsjOnSyUCmhbKgH1XjdfC7KbPMv35RQepIA37ieXHYJTqYna2YpdfgHcBmG7" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ### Decision Guide
 
@@ -105,7 +105,7 @@ Use `gitGraph` keyword:
 gitGraph
     title Git Graph Title
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFEACyqEgPhKtQBvOw-K" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFEACyqEgPhKtQBvOw-K" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Basic Commits and Branches
 
@@ -123,7 +123,7 @@ gitGraph
     branch feature-branch2
     commit "Complete feature 2"
 ```
-<a href="https://eric.run.place/MermZen/#eJyFjcsKwjAURH9luGtdNMvuVLD4D9mkITYX8yjxpgjiv7uohVJBlzNnHk-aqFU7stTSwNIVM3qdAEBYgsPR3NmiY8EK2RwjCzRdEgub8DE0bfDZGanF4bCQvphkPa6zv59ls2mdchyDE7fE0HwP8wN9HVbEO3vLVRANpx9f6t-X0kSvN3YUWj4" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyFjcsKwjAURH9luGtdNMvuVLD4D9mkITYX8yjxpgjiv7uohVJBlzNnHk-aqFU7stTSwNIVM3qdAEBYgsPR3NmiY8EK2RwjCzRdEgub8DE0bfDZGanF4bCQvphkPa6zv59ls2mdchyDE7fE0HwP8wN9HVbEO3vLVRANpx9f6t-X0kSvN3YUWj4" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Branch Merging
 
@@ -145,7 +145,7 @@ gitGraph
     commit
     merge feature-2
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXAqSsxLzlDwTS1KT1VwrUjMLchJhcgn5-fmZpZA2EkQVWmpiSWlRam6hpgqUNgZqcnZ-aUlCrmJmXlYDTAi2YBcsAPxOABVgZFSLQB0zFEG" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXAqSsxLzlDwTS1KT1VwrUjMLchJhcgn5-fmZpZA2EkQVWmpiSWlRam6hpgqUNgZqcnZ-aUlCrmJmXlYDTAi2YBcsAPxOABVgZFSLQB0zFEG" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Tags and Versions
 
@@ -166,7 +166,7 @@ gitGraph
     checkout main
     merge hotfix/security tag: "v1.1.1"
 ```
-<a href="https://eric.run.place/MermZen/#eJyFjrFuwzAMRH-F0Fw4dkZvRdB26hZk8sIotEVUogKJMhQU_fciMJIg7tD1eI_3vs1s-u2LsaY3E-tHwrMbBABAWT3BgVLmKPCJghMFEoW3iuHsaWnZGAIrDGbumrZpIZEnzDSY5XxMKNbBSKgl0QaLuhX3ejrBNSZRtqgc5cbeK-9cIZMtifUCc_FCCY_sWS_3qiP7FYtCQJYlCpQmehoGxalfTLum_bOyp6wwcqW8kndRR66bm8EK2yW-ivuH4cj1X6_Vzye1bjDm5xeEWYhS" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyFjrFuwzAMRH-F0Fw4dkZvRdB26hZk8sIotEVUogKJMhQU_fciMJIg7tD1eI_3vs1s-u2LsaY3E-tHwrMbBABAWT3BgVLmKPCJghMFEoW3iuHsaWnZGAIrDGbumrZpIZEnzDSY5XxMKNbBSKgl0QaLuhX3ejrBNSZRtqgc5cbeK-9cIZMtifUCc_FCCY_sWS_3qiP7FYtCQJYlCpQmehoGxalfTLum_bOyp6wwcqW8kndRR66bm8EK2yW-ivuH4cj1X6_Vzye1bjDm5xeEWYhS" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Full Example: Product Development Flow
 
@@ -198,7 +198,7 @@ gitGraph
     checkout main
     merge hotfix/performance tag: "v1.0.1"
 ```
-<a href="https://eric.run.place/MermZen/#eJyNkktPwzAQhP_Kymfog2OPqKKqhEQF9JbL1tkkS_2SvUlbEP8dpaWRkiDgujOeb7z2h2rU4u5GabVQJcsqYqgyBwAgLIZgE31ea4ElNWR8sOQEVizwYPzh4tPeWhbI1Cb6N9IC7FgYDb-jsHeZGtjuMbEGjLpiIS11pKtlF9HpCgrCdjo1vmQ3OLy2wdC5xFmFona6paBhOY1Qj2fPdg0-CNthoYr03tcCFq-YQYEcU7XzGPNB7PI6hyKipYOP-xF6iYLQcKq7RbRa8I6cpJF7myhCEhROwjr9v2IiEXZl-jHvW4OAJY2QL6TryHLqbL9ALcWS-u8CguUCMtXMJ7PJ7HZHgiPEK6U2GQo-UhffzxqsuC92F-ixBr-l8lLwcRooFj5adJoGLZ4ub09gPOZtnRSI8lHZZ8prTWDJ-ngCQ7j_eyNjdq_qPFPq8wvTwSe7" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyNkktPwzAQhP_Kymfog2OPqKKqhEQF9JbL1tkkS_2SvUlbEP8dpaWRkiDgujOeb7z2h2rU4u5GabVQJcsqYqgyBwAgLIZgE31ea4ElNWR8sOQEVizwYPzh4tPeWhbI1Cb6N9IC7FgYDb-jsHeZGtjuMbEGjLpiIS11pKtlF9HpCgrCdjo1vmQ3OLy2wdC5xFmFona6paBhOY1Qj2fPdg0-CNthoYr03tcCFq-YQYEcU7XzGPNB7PI6hyKipYOP-xF6iYLQcKq7RbRa8I6cpJF7myhCEhROwjr9v2IiEXZl-jHvW4OAJY2QL6TryHLqbL9ALcWS-u8CguUCMtXMJ7PJ7HZHgiPEK6U2GQo-UhffzxqsuC92F-ixBr-l8lLwcRooFj5adJoGLZ4ub09gPOZtnRSI8lHZZ8prTWDJ-ngCQ7j_eyNjdq_qPFPq8wvTwSe7" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ## Best Practices
 
@@ -220,7 +220,7 @@ gitGraph
     checkout main
     merge hotfix/security tag: "v1.1.1"
 ```
-<a href="https://eric.run.place/MermZen/#eJx9jk1LxEAQRP9KM2fdNR7npiCeBEG85dI7qSSNmQ9mekJE_O8SsgsaxWNXvyreh5mNvb0yzlgziD5mTmMbiIhUdALdoyg9Z3YqDoUeFvZpwka46L0oteYJHCQMfZ0umUcpPKA1G3nKHNxIPVhrxrEW5OuUYy-_plbE0l3X0QrRGaL0bcyNcG-xKnmWsKu7MWZYek0dK6hDQugQnKBc2h55wJ8mpDxYas3cHJrDzU59jNrLcixwNYu-761lsfRy_tFcp4DMJ5nWq5flH_NNZ7f-w6Rpjfn8ApzZj2Y" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJx9jk1LxEAQRP9KM2fdNR7npiCeBEG85dI7qSSNmQ9mekJE_O8SsgsaxWNXvyreh5mNvb0yzlgziD5mTmMbiIhUdALdoyg9Z3YqDoUeFvZpwka46L0oteYJHCQMfZ0umUcpPKA1G3nKHNxIPVhrxrEW5OuUYy-_plbE0l3X0QrRGaL0bcyNcG-xKnmWsKu7MWZYek0dK6hDQugQnKBc2h55wJ8mpDxYas3cHJrDzU59jNrLcixwNYu-761lsfRy_tFcp4DMJ5nWq5flH_NNZ7f-w6Rpjfn8ApzZj2Y" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 **Why**: Each branch adds visual complexity. Too many branches create a "spaghetti" diagram that's impossible to follow.
 
@@ -241,7 +241,7 @@ gitGraph
     merge feature/user-authentication tag: "v1.1.0"
     merge bugfix/login-redirect-issue-234
 ```
-<a href="https://eric.run.place/MermZen/#eJyFj7FuwkAMhl_FupkAoUzZ6FDEALxAFnNxLlZzPnTxRZFQ370pIQMSoh6t7_9--2Z6U2wWxprCONZ9xGtTCoyjrC3BkVBYXJ1a-IwotoETeuomxAbvWYGrAkpzEFbG9rEszYRcplBNqCnSKnUUM0zakChbVA7yQrWrKjjvRgra4Fhml23Ifoek4JHlSX9JruZhdaezSBVHsppx1yXKNh_bFxVfPMAMji3h-qbEU3T07gVQdH_SPl_my_VsmmL_nGZ-fgHecYJH" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyFj7FuwkAMhl_FupkAoUzZ6FDEALxAFnNxLlZzPnTxRZFQ370pIQMSoh6t7_9--2Z6U2wWxprCONZ9xGtTCoyjrC3BkVBYXJ1a-IwotoETeuomxAbvWYGrAkpzEFbG9rEszYRcplBNqCnSKnUUM0zakChbVA7yQrWrKjjvRgra4Fhml23Ifoek4JHlSX9JruZhdaezSBVHsppx1yXKNh_bFxVfPMAMji3h-qbEU3T07gVQdH_SPl_my_VsmmL_nGZ-fgHecYJH" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 | Convention | Example | Purpose |
 |------------|---------|---------|
@@ -271,7 +271,7 @@ gitGraph
     checkout main
     merge feature/new-module tag: "v1.1.0"
 ```
-<a href="https://eric.run.place/MermZen/#eJyNkMtOw0AMRX_FmjVpmy6zQ0igbqoKsczGeNzEMI9oxtOHEP9OqgjxCoLZeXx9dHRfzME06ytDpjGd6F3CoW8DjE9FHcMDdrDxQ0yKQeGeHWPmPCUoei8KYhtozS7FJyaFrJi0NVPiMWGgHvaMWhIvKSaucJCZ85txBde7DYgfHHsOiioxvIOoZ3qORcGjhOnLc-r4BxoUuwvvUC9Wi9U3jz7qXk5LSqJC6KpxmFG5lRNkpjKmziA5F_7TYgb8RaT-pZDAx8pHWxzPeGz5CNMS0Fq2_-7ig_pJor60YV7fAMTQpFw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyNkMtOw0AMRX_FmjVpmy6zQ0igbqoKsczGeNzEMI9oxtOHEP9OqgjxCoLZeXx9dHRfzME06ytDpjGd6F3CoW8DjE9FHcMDdrDxQ0yKQeGeHWPmPCUoei8KYhtozS7FJyaFrJi0NVPiMWGgHvaMWhIvKSaucJCZ85txBde7DYgfHHsOiioxvIOoZ3qORcGjhOnLc-r4BxoUuwvvUC9Wi9U3jz7qXk5LSqJC6KpxmFG5lRNkpjKmziA5F_7TYgb8RaT-pZDAx8pHWxzPeGz5CNMS0Fq2_-7ig_pJor60YV7fAMTQpFw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 Tags make it easy to:
 - Roll back to stable versions
@@ -299,7 +299,7 @@ gitGraph
     checkout main
     merge feature-b id: "Fast-forward merge"
 ```
-<a href="https://eric.run.place/MermZen/#eJyNjzEPgkAMhf9K00kTGWRk00EnFl1ZylHggnDmKDIY_7vIcQxKiJ2u7ev37j3xgVG4Q4URFlrOlu5l0sBQouXGcC1NDzHbYniKJeFCc-sEytS1FtBZBAnGpBtILTWqTNDtXQc5k3SWA1q4OrkdHPx474_XZeEsK1lVphOoB_9F23SFd4Te2GqFVY_B5wQ-6zidiJtRs_2BfPk70oc8QS6cUstgGjHO8N9fpD4EtRLkxvZkMydJEF9vg4uXug" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyNjzEPgkAMhf9K00kTGWRk00EnFl1ZylHggnDmKDIY_7vIcQxKiJ2u7ev37j3xgVG4Q4URFlrOlu5l0sBQouXGcC1NDzHbYniKJeFCc-sEytS1FtBZBAnGpBtILTWqTNDtXQc5k3SWA1q4OrkdHPx474_XZeEsK1lVphOoB_9F23SFd4Te2GqFVY_B5wQ-6zidiJtRs_2BfPk70oc8QS6cUstgGjHO8N9fpD4EtRLkxvZkMydJEF9vg4uXug" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 | Strategy | When to Use | Visual Characteristic |
 |----------|-------------|----------------------|
@@ -337,7 +337,7 @@ gitGraph
     merge f5
     merge f6
 ```
-<a href="https://eric.run.place/MermZen/#eJxtzzEOwjAMQNGrWJ5ZmrQduoJgZGDNEkJoI-K2ikwFQtyAK3A5TgJSASlRvH37Lb7hhI1YoMEGW8eboMdO9fAZduwtvJ4P2E42-CssBxq9vcDK6TZompUZiByDOzSgcMc6sML5sg-6Nx0ciwxcF6kSOSVSJXNKpqrMqTJVVU5Vqapzqv4p01lzGs4MpF0_r8iG1v6__paISkZVRlVFVeP9DY7Xfa8" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJxtzzEOwjAMQNGrWJ5ZmrQduoJgZGDNEkJoI-K2ikwFQtyAK3A5TgJSASlRvH37Lb7hhI1YoMEGW8eboMdO9fAZduwtvJ4P2E42-CssBxq9vcDK6TZompUZiByDOzSgcMc6sML5sg-6Nx0ciwxcF6kSOSVSJXNKpqrMqTJVVU5Vqapzqv4p01lzGs4MpF0_r8iG1v6__paISkZVRlVFVeP9DY7Xfa8" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ✅ **Instead**: Split into multiple diagrams or simplify the scope.
 
@@ -357,7 +357,7 @@ gitGraph
     merge feature
     commit
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJUwCCksySnFSFR3N7FHwzi4sz89IVnPNzczNLFHxTi4sT01OLIcqSwYKY7KSixLzkDIW01MSS0qJU_GqTM1KTs_NLSxRyEzPzIEK5qUXpqdh0K9UCAPVDO8Y" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJUwCCksySnFSFR3N7FHwzi4sz89IVnPNzczNLFHxTi4sT01OLIcqSwYKY7KSixLzkDIW01MSS0qJU_GqTM1KTs_NLSxRyEzPzIEK5qUXpqdh0K9UCAPVDO8Y" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ✅ **Instead**: Always add meaningful messages:
 
@@ -373,7 +373,7 @@ gitGraph
     merge feature/auth id: "Merge auth feature"
     commit id: "Prepare release"
 ```
-<a href="https://eric.run.place/MermZen/#eJx1kLFqAzEQRH9lUR0wpLwuuDApDO7SXLOWxqfFkk5Ie26MS_-Fv85fYnE-AoHLljNvZmCv5mK6zw9jTWcG0V3h7PtE7VQ0gJ6PO_2IetoGcKE9auUB9Y3YMUZREtdRb76TqHCgCp1yb1aIL-fIISM5JCutZIGOhZP1dALrVLDhSf1af8wBEUkpjIOkfxcUVX-rrYc9j5NS5BaZpYgy4M_YEt7Pxiws7urGoSBzARW0j9TGmNsLt0tsWw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJx1kLFqAzEQRH9lUR0wpLwuuDApDO7SXLOWxqfFkk5Ie26MS_-Fv85fYnE-AoHLljNvZmCv5mK6zw9jTWcG0V3h7PtE7VQ0gJ6PO_2IetoGcKE9auUB9Y3YMUZREtdRb76TqHCgCp1yb1aIL-fIISM5JCutZIGOhZP1dALrVLDhSf1af8wBEUkpjIOkfxcUVX-rrYc9j5NS5BaZpYgy4M_YEt7Pxiws7urGoSBzARW0j9TGmNsLt0tsWw" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ### Mistake 3: Not Showing Merge Conflict Resolution
 
@@ -397,7 +397,7 @@ gitGraph
     merge feature-y id: "⚠️ Resolved conflict in config.json"
     commit id: "Both features integrated"
 ```
-<a href="https://eric.run.place/MermZen/#eJyVUDtOxEAMvYrlmqWgTMciQYWEoGGlNMPEmRhmxqsZZyFCnIGeimNwHi7AFZhNlkVIkQB3fn4f24-4weroAC1W6FjPkll3dYRSyuoJrjq5hxOJrWercElZfK8sceJYCYEVuKmgxqXJtENqnOY3yUTbQUtG-0SLhxnVuTTcDgWLLbvD21yscYZ2OlnA9RZee1La0zqyd9IrBMNxNnaY8Tv2WSD8L3v1l-xAydH3xaDGbT0uSjOOvqQ_ecMu6v3l9ePtefrzhppxtfHzHH9dcym6vzkXgZJLRqmpEZ8-AZ9FpTQ" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyVUDtOxEAMvYrlmqWgTMciQYWEoGGlNMPEmRhmxqsZZyFCnIGeimNwHi7AFZhNlkVIkQB3fn4f24-4weroAC1W6FjPkll3dYRSyuoJrjq5hxOJrWercElZfK8sceJYCYEVuKmgxqXJtENqnOY3yUTbQUtG-0SLhxnVuTTcDgWLLbvD21yscYZ2OlnA9RZee1La0zqyd9IrBMNxNnaY8Tv2WSD8L3v1l-xAydH3xaDGbT0uSjOOvqQ_ecMu6v3l9ePtefrzhppxtfHzHH9dcym6vzkXgZJLRqmpEZ8-AZ9FpTQ" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ✅ **Best practice**: Document significant merge conflicts and their resolutions in the diagram to help future developers understand the integration challenges.
 
@@ -416,7 +416,7 @@ gitGraph
     checkout main
     merge feature/user-auth
 ```
-<a href="https://eric.run.place/MermZen/#eJxljLEOwjAMBX_F8gxCYuwGA6xsLF2M6zamTYJcByQQ_46qTMD67t698I7NdoWMDQ7qR6NbaBMAgKtPAgchLyawN0oc4Jxt7Kf8qArnGNWhxZPlq7CDJnWlSZ_kmlOLVbvUb19TmzKLral4-Insug4WBguT5MpfFQ7CYy4OkTTVKYoN8t_F9wdia0m1" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJxljLEOwjAMBX_F8gxCYuwGA6xsLF2M6zamTYJcByQQ_46qTMD67t698I7NdoWMDQ7qR6NbaBMAgKtPAgchLyawN0oc4Jxt7Kf8qArnGNWhxZPlq7CDJnWlSZ_kmlOLVbvUb19TmzKLral4-Insug4WBguT5MpfFQ7CYy4OkTTVKYoN8t_F9wdia0m1" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ### Git Flow Workflow
 
@@ -435,7 +435,7 @@ gitGraph
     checkout main
     merge develop tag: "v1.0.0"
 ```
-<a href="https://eric.run.place/MermZen/#eJxtjb0OwjAMBl_F8oxK6dgZUSGxs2QJwU2t5qeK3HZAvDtCaQYq1vvu7Bcu2DYHNNiiZemSngYVAACExRF0LHBxcYV7TGPv4ppHE71nAYXXwMLabUBhnh9JBzPAkxZycdol50w9BdnEXdaTljnR0UXLYRffvqwYpTMDmTHO8vvQU7L091jRvS4ou1sOom0LCpdTVVe1Qnx_AGMfYfI" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJxtjb0OwjAMBl_F8oxK6dgZUSGxs2QJwU2t5qeK3HZAvDtCaQYq1vvu7Bcu2DYHNNiiZemSngYVAACExRF0LHBxcYV7TGPv4ppHE71nAYXXwMLabUBhnh9JBzPAkxZycdol50w9BdnEXdaTljnR0UXLYRffvqwYpTMDmTHO8vvQU7L091jRvS4ou1sOom0LCpdTVVe1Qnx_AGMfYfI" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 ### Branch Naming Conventions
 
@@ -462,7 +462,7 @@ gitGraph
     merge feature id: "git merge"
     commit id: "git tag v1.0" type: HIGHLIGHT
 ```
-<a href="https://eric.run.place/MermZen/#eJyFzDELwjAQBeC_ctwsoo5ZHZKCkzhmiem1CZqkpNeCiP9dbKyIIk4H7973rjii2CzQosDWs8ymczoCALDnM8E2hZDidEyse9hTQ5mipVKyKQTP4GsB-uGfgcbyPmYTrYOGDA_5FymlmVhH9pQG_oPm2hcLxscSBcotzTNvdMpf7nOYTQvjernSCHzpSICqpNpVUh3wdgc-FWH4" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
+<a href="https://itseric.dev/MermZen/#eJyFzDELwjAQBeC_ctwsoo5ZHZKCkzhmiem1CZqkpNeCiP9dbKyIIk4H7973rjii2CzQosDWs8ymczoCALDnM8E2hZDidEyse9hTQ5mipVKyKQTP4GsB-uGfgcbyPmYTrYOGDA_5FymlmVhH9pQG_oPm2hcLxscSBcotzTNvdMpf7nOYTQvjernSCHzpSICqpNpVUh3wdgc-FWH4" target="_blank" rel="noopener" class="try-in-editor">Try in MermZen →</a>
 
 | Git Graph Syntax | Git Command | Description |
 |------------------|-------------|-------------|
@@ -506,4 +506,4 @@ After mastering Git graphs, you can continue learning other Mermaid diagram type
 
 ---
 
-To try the above code in MermZen, click [Open Editor](https://eric.run.place/MermZen/) and paste the code there.
+To try the above code in MermZen, click [Open Editor](https://itseric.dev/MermZen/) and paste the code there.

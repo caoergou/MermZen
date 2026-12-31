@@ -109,7 +109,7 @@ jobs:
         run: |
           chmod +x scripts/generate-sitemap.sh
           # 使用站点正式域名，与 index.html / blog 中的 canonical 一致
-          BASE_URL="https://eric.run.place/MermZen"
+          BASE_URL="https://itseric.dev/MermZen"
           ./scripts/generate-sitemap.sh "$BASE_URL"
 
       - name: Copy static content into dist

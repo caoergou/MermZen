@@ -42,7 +42,7 @@ pie title 标题
     "类别B" : 35
     "类别C" : 25
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslIqyExVKMksyUlVeLag_eWiGTF5CgoKCjFKzzfuftqx2jFGScFKwcQAVdQJLGpsiirqDBY1MlWqBQCaTyK6" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslIqyExVKMksyUlVeLag_eWiGTF5CgoKCjFKzzfuftqx2jFGScFKwcQAVdQJLGpsiirqDBY1MlWqBQCaTyK6" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 - `pie` — 声明饼图
 - `title 标题` — 可选，图表标题
@@ -59,9 +59,9 @@ pie title 本月开发时间分配
     "测试调试" : 15
     "文档撰写" : 10
 ```
-<a href="https://eric.run.place/MermZen/#eJwryExVKMksyUlVeDZnzbM5HU_3NDztn_hs-raX07c87Wh72drLpQAESi_nNDzb2AQUeTZvgpKClYKhKUT8aWfv89XrIbpA4sYw8Ql9KOJGUPFnW7tfrJ_6YkMzkEQ259m09mcLFz-btOFp20ywuAEAk11Gmw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJwryExVKMksyUlVeDZnzbM5HU_3NDztn_hs-raX07c87Wh72drLpQAESi_nNDzb2AQUeTZvgpKClYKhKUT8aWfv89XrIbpA4sYw8Ql9KOJGUPFnW7tfrJ_6YkMzkEQ259m09mcLFz-btOFp20ywuAEAk11Gmw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
-<a href="https://eric.run.place/MermZen/" target="_blank" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/" target="_blank" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 再来一个示例：网站流量来源
 
@@ -72,9 +72,9 @@ pie title 网站月度流量来源
     "社交媒体" : 18
     "外链引用" : 12
 ```
-<a href="https://eric.run.place/MermZen/#eJwryExVKMksyUlVeL534vPVM5_N6Xi6a9mzrY0v2_ufzV36bNcELgUgUHo2Yc7zLYue7pn6bHKfkoKVgokRRPz57C3P-pa-WLf_5fR1IHEjC6j4kn1Pdi15umrSk72TQeKGUPGnS6a9nLwPaM7zKSvA4kYA5aM-bw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJwryExVKMksyUlVeL534vPVM5_N6Xi6a9mzrY0v2_ufzV36bNcELgUgUHo2Yc7zLYue7pn6bHKfkoKVgokRRPz57C3P-pa-WLf_5fR1IHEjC6j4kn1Pdi15umrSk72TQeKGUPGnS6a9nLwPaM7zKSvA4kYA5aM-bw" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
-<a href="https://eric.run.place/MermZen/" target="_blank" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/" target="_blank" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 常用语法速查
 
@@ -90,4 +90,4 @@ pie title 网站月度流量来源
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://eric.run.place/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://itseric.dev/MermZen/)，然后将代码粘贴进去。

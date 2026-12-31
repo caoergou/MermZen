@@ -17,7 +17,7 @@ slug: journey
 
 Mermaid 使用 `journey` 关键字声明用户旅程图。
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJzLyi8tykut5FIAgpLMkpxUhSfXFhflFqZl5pXnpyZWpCiVoIyVpNSiLyc1LzS3EtmVoIyVoCjQVkFCVmJebm5alFhmaAI6hVoGJgYo-jYx1TW1hCo5hefm5-s4lAQWYDvQMhRACDUx1dQFBQAUmFaqBQA8SwKq" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJzLyi8tykut5FIAgpLMkpxUhSfXFhflFqZl5pXnpyZWpCiVoIyVpNSiLyc1LzS3EtmVoIyVoCjQVkFCVmJebm5alFhmaAI6hVoGJgYo-jYx1TW1hCo5hefm5-s4lAQWYDvQMhRACDUx1dQFBQAUmFaqBQA8SwKq" width="100%" height="600" frameborder="0"></iframe>
 
 ## 评分体系：为什么是 1-5 分？
 
@@ -74,7 +74,7 @@ journey
       确认收货 : 5: 用户
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJx1UctOwlAQ3fsV9xt8bPgdwwJjIBFcuCtikUeAQouAojwCFDC0LApYWvBnOnOHlb_glWJitd7VTc5jzpy5SFxfxaM3R0y8VCx1GWVcG2NuRdaM5yfYkPm4-OE-8sYTv7Uhl8UXhfQs6bW9Ihk9T8UScQaVKi_Pd80lGos9wBgqbW71wa2jWvb_LMLOIgf7Awnsd6gWvpzvHQEf_4L5YOutBzCteRsVy2MqKYJ0GiB9JyApQ61qIIG31kFNkznCjLxrymQ6IQkO25p3nrPCzpC3i39GCCeBdV00NdpmBHwSnsCaeXawAyh0QR76VdJmFFZA7xWyLWjP4VkKKWAn5bE4Qc30nCY-2OBW_h2P2pIsPTCejD6U6rxnkDEIW13cd5GmVYfepiFL-zrf9qf6Ey2_G78" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJx1UctOwlAQ3fsV9xt8bPgdwwJjIBFcuCtikUeAQouAojwCFDC0LApYWvBnOnOHlb_glWJitd7VTc5jzpy5SFxfxaM3R0y8VCx1GWVcG2NuRdaM5yfYkPm4-OE-8sYTv7Uhl8UXhfQs6bW9Ihk9T8UScQaVKi_Pd80lGos9wBgqbW71wa2jWvb_LMLOIgf7Awnsd6gWvpzvHQEf_4L5YOutBzCteRsVy2MqKYJ0GiB9JyApQ61qIIG31kFNkznCjLxrymQ6IQkO25p3nrPCzpC3i39GCCeBdV00NdpmBHwSnsCaeXawAyh0QR76VdJmFFZA7xWyLWjP4VkKKWAn5bE4Qc30nCY-2OBW_h2P2pIsPTCejD6U6rxnkDEIW13cd5GmVYfepiFL-zrf9qf6Ey2_G78" width="100%" height="600" frameborder="0"></iframe>
 
 ### 痛点解读
 
@@ -102,7 +102,7 @@ journey
       手动输入邮编 : 2: 用户
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJzLyi8tykut5FIAgpLMkpxUhSd7Zjztmfa0s_f9nllP52x4Orfh6cLVT9tmPtva-HxFN1hhcWpySWZ-ngJEAqIILKGg8LKh81n3yudzGp_s3qtgpWBspfB8yopnHdtRpJ_O73u6owmL9It9k5-2Ln2xftnz3W0QY4GKjNAUPevsftq1AqL0ZdO653umISsCAAJiaZM" width="100%" height="400" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJzLyi8tykut5FIAgpLMkpxUhSd7Zjztmfa0s_f9nllP52x4Orfh6cLVT9tmPtva-HxFN1hhcWpySWZ-ngJEAqIILKGg8LKh81n3yudzGp_s3qtgpWBspfB8yopnHdtRpJ_O73u6owmL9It9k5-2Ln2xftnz3W0QY4GKjNAUPevsftq1AqL0ZdO653umISsCAAJiaZM" width="100%" height="400" frameborder="0"></iframe>
 
 **问题**：总评分约 2.5 分，多个步骤需要手动操作。
 
@@ -117,7 +117,7 @@ journey
       邮编自动填充 : 5: 用户
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJzLyi8tykut5FIAgpLMkpxUhSd7ZjztmfZ0Qt_7PbOeztnwdG7Di_ZVT7tWPF24-mlrK1hhcWpySWZ-ngJIqG0mRBFYQkEBqnbdrCd7e5_O73u6o0nBSsHUSuH5lBXPOrZDFUGNbZzyrHnzi32Tn7YuBSoyQVP0smnd8z3TkO1GNgkAJvVfLA" width="100%" height="400" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJzLyi8tykut5FIAgpLMkpxUhSd7ZjztmfZ0Qt_7PbOeztnwdG7Di_ZVT7tWPF24-mlrK1hhcWpySWZ-ngJIqG0mRBFYQkEBqnbdrCd7e5_O73u6o0nBSsHUSuH5lBXPOrZDFUGNbZzyrHnzi32Tn7YuBSoyQVP0smnd8z3TkO1GNgkAJvVfLA" width="100%" height="400" frameborder="0"></iframe>
 
 **效果**：总评分提升至 4.7 分，步骤从 4 步减少到 3 步，用户完成率显著提升。
 
@@ -146,7 +146,7 @@ journey
       收货确认 : 5: 用户
 ```
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJx1kc1OwkAUhfc-xTyDPxtex7DAGEgUF-5AoSmgQsKgKGgpQaAQOqj9EZDwMnPvTFe-gpM2NQbq7CbfnHPvOXOSuzjLpi_3iDr5TP40TQR1oaUJOkbdx4eyGNe-v57wuowlAzvvYrlB5wWYESrO08f5TC5Lgm4B364k00CfhoAQLNXD-zxiJEUOUyRyjV-074Rp_-KjLSx6VFgeX46gWdxRx4P5xsQiQ-oFHS22bXSF01cRIt22Lbp1OdIlG6pICUsBWyCjkpX4yk9SMxqBg8R1pDPjizloH2J2HxtWe1B-VUBULLkeJniCOQXtEbpzeC4ovL-Fg0IFaxZSxlftncGqJtOW9kDafbht_V_TcqDUfN0MJjdxktAQ9QZUjaT2Kxa6Rekb8nOS9HfUk84omv1X_QOU2R_1" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJx1kc1OwkAUhfc-xTyDPxtex7DAGEgUF-5AoSmgQsKgKGgpQaAQOqj9EZDwMnPvTFe-gpM2NQbq7CbfnHPvOXOSuzjLpi_3iDr5TP40TQR1oaUJOkbdx4eyGNe-v57wuowlAzvvYrlB5wWYESrO08f5TC5Lgm4B364k00CfhoAQLNXD-zxiJEUOUyRyjV-074Rp_-KjLSx6VFgeX46gWdxRx4P5xsQiQ-oFHS22bXSF01cRIt22Lbp1OdIlG6pICUsBWyCjkpX4yk9SMxqBg8R1pDPjizloH2J2HxtWe1B-VUBULLkeJniCOQXtEbpzeC4ovL-Fg0IFaxZSxlftncGqJtOW9kDafbht_V_TcqDUfN0MJjdxktAQ9QZUjaT2Kxa6Rekb8nOS9HfUk84omv1X_QOU2R_1" width="100%" height="600" frameborder="0"></iframe>
 
 ### 关键洞察
 
@@ -189,4 +189,4 @@ journey
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://eric.run.place/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://itseric.dev/MermZen/)，然后将代码粘贴进去。

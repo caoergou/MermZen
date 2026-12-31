@@ -11,7 +11,7 @@ slug: gitgraph
 
 Git 图用于可视化版本控制系统的分支管理、提交历史和合并操作，适合软件开发团队协作、项目管理、版本控制教学等场景。Mermaid 使用 `gitGraph` 关键字声明 Git 图。
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFF4OnvfswXtLxfNUKoFAGesEeQ" width="100%" height="600" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFF4OnvfswXtLxfNUKoFAGesEeQ" width="100%" height="600" frameborder="0"></iframe>
 
 ## 声明图表
 
@@ -21,7 +21,7 @@ Git 图用于可视化版本控制系统的分支管理、提交历史和合并�
 gitGraph
     title Git 图标题
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFF4OnvfswXtLxfNUKoFAGesEeQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXDPLFF4OnvfswXtLxfNUKoFAGesEeQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 基本提交和分支
 
@@ -39,7 +39,7 @@ gitGraph
     branch "功能分支2"
     commit "完成功能 2"
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXg6f9ezOWsU3DNLFJ7O3geRSc7Pzc0sUYhRetox9-ny7mf9E57sWhKjhC7ZNf9F814FR5hEUlFiXnIGXOJpR9uzKesNMbWt63nWMQGqGVP6yf51T5f0KiSVpiNJZqQmZ-eXlijkJmbm4bHMCL9lRjFKSrUAuBNwXQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXg6f9ezOWsU3DNLFJ7O3geRSc7Pzc0sUYhRetox9-ny7mf9E57sWhKjhC7ZNf9F814FR5hEUlFiXnIGXOJpR9uzKesNMbWt63nWMQGqGVP6yf51T5f0KiSVpiNJZqQmZ-eXlijkJmbm4bHMCL9lRjFKSrUAuBNwXQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 分支合并
 
@@ -61,7 +61,7 @@ gitGraph
     commit
     merge feature-2
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXja0fZsyvqnEzqe7tz2fMmuJ_u6IbLJ-bm5mSUQdlJRYl5yhkJaamJJaVGqriGmChR2Rmpydn5piUJuYmYeVgOMSDYgN7UoPRWfA1AVGCnVAgDhnlab" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXja0fZsyvqnEzqe7tz2fMmuJ_u6IbLJ-bm5mSUQdlJRYl5yhkJaamJJaVGqriGmChR2Rmpydn5piUJuYmYeVgOMSDYgN7UoPRWfA1AVGCnVAgDhnlab" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 标签和版本
 
@@ -81,7 +81,7 @@ gitGraph
     checkout main
     merge hotfix/security tag: "v1.1.1"
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXje2fFszprn6xY-n9D2fMmuJ_u6IbLJ-bm5mSUKMUplhnoGegYKT_snPt3RHKMEkU0qSsxLzlBIS00sKS1K1U8sLclA0_Zs--6nXQterFvyYn3j0675L5r3wvTClTzZv-7pkt6n6zqftq54tqf_2ZZ5cCUZqcnZ-aUlCrmJmXkQodzUovRUFAsVShLTrSAONNQzQHNZRn5JWmaFfnFqcmlRZkklms3Ptyx_1rAUYjPEFQRtRjMQxXLDGCWlWgD525DX" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJU1BQUCjJLMlJVXje2fFszprn6xY-n9D2fMmuJ_u6IbLJ-bm5mSUKMUplhnoGegYKT_snPt3RHKMEkU0qSsxLzlBIS00sKS1K1U8sLclA0_Zs--6nXQterFvyYn3j0675L5r3wvTClTzZv-7pkt6n6zqftq54tqf_2ZZ5cCUZqcnZ-aUlCrmJmXkQodzUovRUFAsVShLTrSAONNQzQHNZRn5JWmaFfnFqcmlRZkklms3Ptyx_1rAUYjPEFQRtRjMQxXLDGCWlWgD525DX" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ## 完整示例：产品开发流程
 
@@ -113,7 +113,7 @@ gitGraph
     checkout main
     merge hotfix/performance tag: "v1.0.1"
 ```
-<a href="https://eric.run.place/MermZen/#eJyNUt9KwlAcfpXDua6sLn2B6AG6281xHbeR22QeI4hASe2PlUkpRqgtIiVoCWGRc_oy-50z3yJIhLZFdf195_v3O_t4FyfXl7CMk1jR2IZFsqpkIIQQ01iGIn_Ug6sijAtQq6MNjSE-LIp-FW4nc5Zs6rrGkIRn9oe4deC4Db0qnDUlHMGhOxJ2gXfeeKfEL5_BHS0oKYsYsorSlLC8RRMZU9GMyGNx44LXgNNucOiB0xEXg5j-nIK2NpE_bn0PoFJ5x8wzpJOFbMRwm-TUlEms7Yii7z4Fdp-3p9yu8M5bzJE3BvzcgdpL0KvAWVO4Jd-Ns8R1nx-_C7cbOPa8wP-T5ShjmqHkfpQMnInwnJk9nLXv42s7J1Duzym_-OnUUmh4ecSIkkQS3l1bWV1ZXU5RRuLNh9XgpeFPHXg4X4BhqcimYXBRK2wV-Q6qydLaXiJLrbRp6cSQafQ8X2eG07vA82aFLowe4ysc1WBQh0oZnlv8tcTHtT-3iNuGUq5JGB98AkJmW9Y" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyNUt9KwlAcfpXDua6sLn2B6AG6281xHbeR22QeI4hASe2PlUkpRqgtIiVoCWGRc_oy-50z3yJIhLZFdf195_v3O_t4FyfXl7CMk1jR2IZFsqpkIIQQ01iGIn_Ug6sijAtQq6MNjSE-LIp-FW4nc5Zs6rrGkIRn9oe4deC4Db0qnDUlHMGhOxJ2gXfeeKfEL5_BHS0oKYsYsorSlLC8RRMZU9GMyGNx44LXgNNucOiB0xEXg5j-nIK2NpE_bn0PoFJ5x8wzpJOFbMRwm-TUlEms7Yii7z4Fdp-3p9yu8M5bzJE3BvzcgdpL0KvAWVO4Jd-Ns8R1nx-_C7cbOPa8wP-T5ShjmqHkfpQMnInwnJk9nLXv42s7J1Duzym_-OnUUmh4ecSIkkQS3l1bWV1ZXU5RRuLNh9XgpeFPHXg4X4BhqcimYXBRK2wV-Q6qydLaXiJLrbRp6cSQafQ8X2eG07vA82aFLowe4ysc1WBQh0oZnlv8tcTHtT-3iNuGUq5JGB98AkJmW9Y" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 
 ## 为什么用 Git 图？
@@ -139,7 +139,7 @@ Git 图专门用于**可视化版本控制系统的分支策略和代码演进�
 4. **技术方案文档**：记录项目的分支管理策略
 5. **故障回溯分析**：展示问题修复的代码路径
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyVUMtOwkAU_ZXJrJWHS37A-AHuuhnq0E6kLanTRmJMNAaCUWhMADEEDQ9DN7YbjSFA_Bluh_6FNYjK6Ma7usl55pxgF-d2trCKc1hjfNcmJV0xUXKc8SJF0B3EnQeoVaNmKJ7aovUIXrgcV-G6vaKplmEwjhQc9yeiG0CtB-OrDxSv8LxNTFVHB9SlRaskaWB2Bt6NaIQwuIgrdTEPJFmBEu7YNE0crkta0fSj2usyGC3D88jvQ-92rf2m3E1h3or7L3FvgPb3vnCdqoeWwzdLGdTW6B-BUpMSKRvU5FJSss5i2okayTpDCCfJ85-wTc-1wCDM_Mn-NECcaLkk0s2mMqnMdp5yIo2mW7zAjtNHVHVsxstS1cVbAKM6BJdQ8aOZFz3f_6oqJ0uGGw2yCsan7-iM7d0" width="100%" height="500" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyVUMtOwkAU_ZXJrJWHS37A-AHuuhnq0E6kLanTRmJMNAaCUWhMADEEDQ9DN7YbjSFA_Bluh_6FNYjK6Ma7usl55pxgF-d2trCKc1hjfNcmJV0xUXKc8SJF0B3EnQeoVaNmKJ7aovUIXrgcV-G6vaKplmEwjhQc9yeiG0CtB-OrDxSv8LxNTFVHB9SlRaskaWB2Bt6NaIQwuIgrdTEPJFmBEu7YNE0crkta0fSj2usyGC3D88jvQ-92rf2m3E1h3or7L3FvgPb3vnCdqoeWwzdLGdTW6B-BUpMSKRvU5FJSss5i2okayTpDCCfJ85-wTc-1wCDM_Mn-NECcaLkk0s2mMqnMdp5yIo2mW7zAjtNHVHVsxstS1cVbAKM6BJdQ8aOZFz3f_6oqJ0uGGw2yCsan7-iM7d0" width="100%" height="500" frameborder="0"></iframe>
 
 ### 不适用场景
 
@@ -149,7 +149,7 @@ Git 图专门用于**可视化版本控制系统的分支策略和代码演进�
 - **单次提交说明**：单个 commit 的详细说明不需要 Git 图
 - **文件级变更**：需要展示具体文件修改时，应使用 diff 或代码审查工具
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJUwCCksySnFSF5-sanvZOfb5r_7OG5U_72p72b3q_p-PJjt6XDU1PJ3Q8n7JCwT2zROHp7H3v93RC9CXn5-YChWKUnnbMfbq8-1n_hCe7lsQooUk-2777adeCp13zXzTvVXDEkH6yf93TJb0KSaXpGFJP-yc-3dGsUGaoZxCjpFQLAAwTV0g" width="100%" height="300" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKzyxxL0osyIjJUwCCksySnFSF5-sanvZOfb5r_7OG5U_72p72b3q_p-PJjt6XDU1PJ3Q8n7JCwT2zROHp7H3v93RC9CXn5-YChWKUnnbMfbq8-1n_hCe7lsQooUk-2777adeCp13zXzTvVXDEkH6yf93TJb0KSaXpGFJP-yc-3dGsUGaoZxCjpFQLAAwTV0g" width="100%" height="300" frameborder="0"></iframe>
 
 > 💡 **提示**：上图展示了一个简单的线性历史，这种情况下使用 Git 图反而显得冗余，直接用文字描述"4 个提交"即可。
 
@@ -168,7 +168,7 @@ gitGraph
     checkout main
     merge feature/user-auth
 ```
-<a href="https://eric.run.place/MermZen/#ZY5NEoIwDIWv0ulaRyi0_FzAS3RT0hQYBZzauHG8u6mMK7LIZL6895K3fMlenSTIXo5zukb3mOwquNKc7igsadUFS20RfJ4LY8loxUR71JbqoIGJr8vdBduyzElYmcVltnQwcK9KNnZt01lqDCLvf_IhuhUmEdAlinihJ8azozQdwowPOUa5ggO0apmoquG_BlfnDuU_EiaE20ZJLG5ed7RgHPF4RH6-" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#ZY5NEoIwDIWv0ulaRyi0_FzAS3RT0hQYBZzauHG8u6mMK7LIZL6895K3fMlenSTIXo5zukb3mOwquNKc7igsadUFS20RfJ4LY8loxUR71JbqoIGJr8vdBduyzElYmcVltnQwcK9KNnZt01lqDCLvf_IhuhUmEdAlinihJ8azozQdwowPOUa5ggO0apmoquG_BlfnDuU_EiaE20ZJLG5ed7RgHPF4RH6-" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### Git Flow 工作流
 
@@ -187,7 +187,7 @@ gitGraph
     checkout main
     merge develop tag: "v1.0.0"
 ```
-<a href="https://eric.run.place/MermZen/#bY5NEoIwDEav0unawfJTEA4gl-imtCkwAmU6LS4c724QWShmkUXyvpc86EKr5EQVrWjb-9rJuRMTwfK9H4DUvSfXwd6JCFwDFyEzXImQ6yzeMGXHERlBEUhijb1UDQKpZgiDzHDzBhsnJ9URDQsMdj6GDcMAT3W8iliOCp6Yn7AB6YOD82DbfjooirxoVhHnq6I0IlyY0btCdaBuNvjvD0ZwLfz17vgo99HGfuLEy7bCs0scsYgJSp8v" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#bY5NEoIwDEav0unawfJTEA4gl-imtCkwAmU6LS4c724QWShmkUXyvpc86EKr5EQVrWjb-9rJuRMTwfK9H4DUvSfXwd6JCFwDFyEzXImQ6yzeMGXHERlBEUhijb1UDQKpZgiDzHDzBhsnJ9URDQsMdj6GDcMAT3W8iliOCp6Yn7AB6YOD82DbfjooirxoVhHnq6I0IlyY0btCdaBuNvjvD0ZwLfz17vgo99HGfuLEy7bCs0scsYgJSp8v" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 ### 分支命名规范
 
@@ -214,7 +214,7 @@ gitGraph
     merge feature id: "git merge"
     commit id: "git tag v1.0" type: HIGHLIGHT
 ```
-<a href="https://eric.run.place/MermZen/#hYxBCsIwEEWvMsxaxGprtRdoBZcus0nTaRs0bQmTgoh3NxorooiBCcOb__4FR8yWM1SYYaM5t3JoRQf-seYTgXAJrTbCpcnS_0mcVsLFRLHfy3rrebROQ171xmgGXWUg7lVPIDCcSys71UJNkp2lH0oITYpqSR17x3-kKfalGam7gAzZhqaaN_XBX95nMcsGxmi-EAh8HiiDYpcXez8HvN4A" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#hYxBCsIwEEWvMsxaxGprtRdoBZcus0nTaRs0bQmTgoh3NxorooiBCcOb__4FR8yWM1SYYaM5t3JoRQf-seYTgXAJrTbCpcnS_0mcVsLFRLHfy3rrebROQ171xmgGXWUg7lVPIDCcSys71UJNkp2lH0oITYpqSR17x3-kKfalGam7gAzZhqaaN_XBX95nMcsGxmi-EAh8HiiDYpcXez8HvN4A" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 | Git 图语法 | Git 命令 | 说明 |
 |------------|----------|------|
@@ -240,7 +240,7 @@ gitGraph
     checkout main
     merge hotfix/security tag: "v1.1.1"
 ```
-<a href="https://eric.run.place/MermZen/#fVBLbsMgEL2KxbpNwDY_XyCXYINhiFFjOyIQpap69w6OsqhV1QtkPc37fpE7Gdo34shAzjGfkr1OZmnwyzFfoDFFSEpN6YPsTOGjBlOUD9wUqTtbcTU-7906zzE3hmwUjS-jAQ-gx38pVI9I56sU2L4SgSFCRUDGJjAmu7ipCWBzSXAsN0jv17SGeIGdQz0ZajQfRgzVWlSVvFWItJ2sAfvqxjU6ayX5y8FN4D7WkpvZxmWn6aY1wSYqwkYet9baVzkuXhIzpDP8mbHJ9ox8cmcHdqC7UtOaQ3wcb-BKivlz3yc-qjNOgutyTX1dWmF4zkQtFeqQwjP4p8gz2M7nVyZmCPn-AQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#fVBLbsMgEL2KxbpNwDY_XyCXYINhiFFjOyIQpap69w6OsqhV1QtkPc37fpE7Gdo34shAzjGfkr1OZmnwyzFfoDFFSEpN6YPsTOGjBlOUD9wUqTtbcTU-7906zzE3hmwUjS-jAQ-gx38pVI9I56sU2L4SgSFCRUDGJjAmu7ipCWBzSXAsN0jv17SGeIGdQz0ZajQfRgzVWlSVvFWItJ2sAfvqxjU6ayX5y8FN4D7WkpvZxmWn6aY1wSYqwkYet9baVzkuXhIzpDP8mbHJ9ox8cmcHdqC7UtOaQ3wcb-BKivlz3yc-qjNOgutyTX1dWmF4zkQtFeqQwjP4p8gz2M7nVyZmCPn-AQ" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **提交信息规范**：
 - `feat:` 新功能
@@ -278,7 +278,7 @@ gitGraph
     merge feature-d
     commit "分支过多导致混乱 ❌"
 ```
-<a href="https://eric.run.place/MermZen/#fZHNboQgEIBfhXBuE0UR3Ft_kr4EFxhnVtNVGwO9NH33jppmt1WXAwkf8w0zzJf8lCf1IEGe5LmLb5P_aN0geMUuXlC4pLGwLtkact4DEpOi8C6Zet5LsmGNh7Hvuyic5KuKSpeqwmsONsqK3nfDnIqybNabnA_KlMDBixsmP0ArCH1MEz76TUatan7YZtSIpwNpW8aN9HwgwT3p5UBq7kmvvxK0CO9jikvzK-pxOuP_Lv_CsAdhD-5VkVX87VrNtRAYJnXOM9KBgEm-DKUh5iWa6wjk9w8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#fZHNboQgEIBfhXBuE0UR3Ft_kr4EFxhnVtNVGwO9NH33jppmt1WXAwkf8w0zzJf8lCf1IEGe5LmLb5P_aN0geMUuXlC4pLGwLtkact4DEpOi8C6Zet5LsmGNh7Hvuyic5KuKSpeqwmsONsqK3nfDnIqybNabnA_KlMDBixsmP0ArCH1MEz76TUatan7YZtSIpwNpW8aN9HwgwT3p5UBq7kmvvxK0CO9jikvzK-pxOuP_Lv_CsAdhD-5VkVX87VrNtRAYJnXOM9KBgEm-DKUh5iWa6wjk9w8" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **避免这些问题**：
 
@@ -309,4 +309,4 @@ gitGraph
 
 ---
 
-如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://eric.run.place/MermZen/)，然后将代码粘贴进去。
+如果您想在 MermZen 中尝试上述代码，可以点击 [在线编辑器](https://itseric.dev/MermZen/)，然后将代码粘贴进去。

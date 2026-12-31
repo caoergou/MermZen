@@ -11,7 +11,7 @@ slug: block
 
 块图给你的是对网格布局的直接、手动控制——当你需要精确定位、而流程图的自动布局给不了的时候有用。Mermaid 用 `block-beta` 声明块图，核心是 `columns` 网格、用 `space` 留空隙，以及嵌套的 `block:groupId:N ... end` 复合结构。
 
-<iframe src="https://eric.run.place/MermZen/embed.html#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUnnVMfD6r5dm0nU_nTo9RilWqBQCXhBdx" width="100%" height="300" frameborder="0"></iframe>
+<iframe src="https://itseric.dev/MermZen/embed.html#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUnnVMfD6r5dm0nU_nTo9RilWqBQCXhBdx" width="100%" height="300" frameborder="0"></iframe>
 
 ## 为什么用块图？
 
@@ -45,7 +45,7 @@ block-beta
     columns 1
     A["我的方块"]
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUnnVMfD6r5dm0nU_nTo9RilWqBQCXhBdx" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhHAdo2OUnnVMfD6r5dm0nU_nTo9RilWqBQCXhBdx" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `columns N` 设置固定列数，之后声明的方块会自动换行排列。注意：`title` 在这里**不是**有效语句——和架构图一样，写了会被静默接受但没有任何视觉效果，别浪费时间加它。
 
@@ -59,7 +59,7 @@ block-beta
     A --> B
     B --> C
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhnAdo2OUnk3b-XTudAXHGKVYBScE3wnEd0bwnWOUYmPyoNoUdHXtFJwgHCcwx1mpFgCTtid0" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhnAdo2OUnk3b-XTudAXHGKVYBScE3wnEd0bwnWOUYmPyoNoUdHXtFJwgHCcwx1mpFgCTtid0" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **只连接相邻的方块。** 这个例子连的是 A→B 和 B→C，每条边只跨一个方块。如果换成 `A --> C`（跳过 B），这条边会画成从 A 中心到 C 中心的直线——正好穿过 B 的文字。block-beta 不像架构图那样有锚点概念；一条边就是两个方块中心之间的直线，完全不知道中间有什么。
 
@@ -81,7 +81,7 @@ block-beta
     后端 --> DB1
     后端 --> Cache
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhnCfdvY-X71eobggMTlV4emEvuer10MkwCJWUFVgQ6xSkuKTc0qLS1KLYOJYDAQBFyfDaI0YpSc7dj-buuFZ77qnuybHKGnGKrg4GYHEn3aufzZnDVjEOTE5IxUk9nzP5KdrZ4DEIMak5qXE5KE4UVfXDsWBEDZY2MXJEEMMbLJSLQAsfmMc" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwhnCfdvY-X71eobggMTlV4emEvuer10MkwCJWUFVgQ6xSkuKTc0qLS1KLYOJYDAQBFyfDaI0YpSc7dj-buuFZ77qnuybHKGnGKrg4GYHEn3aufzZnDVjEOTE5IxUk9nzP5KdrZ4DEIMak5qXE5KE4UVfXDsWBEDZY2MXJEEMMbLJSLQAsfmMc" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 `block:groupId:N ... end` 创建一个横跨 `N` 列的命名容器，内部可以再声明自己的 `columns`。复合方块默认带浅色背景，看起来是一个独立分组。
 
@@ -108,7 +108,7 @@ block-beta
 
     hq --> branch
 ```
-<a href="https://eric.run.place/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwismDCIAVWGUUWhlB-GiKYEJB-aUlqUWG0TFKzxbseLq_-cX29c-nbHw6c0WMUiyy1uDyzJLkDJC6J7uWPOtd9GzOLgXHGKVYqIQRioRTjFIsQmuAM0jb0655T1vXPN_d8Xz1erC-1KIykMUaMUrPprU_2b3t2Zzep10LwTZrQnWn5qXAvFNckJicaoXmu6SixLzkDKJ8CHLg0462l80rcPnQMQDkzPBMXbdMhWd9S5-2Ln3etBPk0gBnY0z3Yzgwo1BBV9dOAeIkpVoA0q6hvA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
+<a href="https://itseric.dev/MermZen/#eJyrVipTsjLSUUpWslJKyslPztZNSi1JjMlTUFBQSM7PKc3NK1YwismDCIAVWGUUWhlB-GiKYEJB-aUlqUWG0TFKzxbseLq_-cX29c-nbHw6c0WMUiyy1uDyzJLkDJC6J7uWPOtd9GzOLgXHGKVYqIQRioRTjFIsQmuAM0jb0655T1vXPN_d8Xz1erC-1KIykMUaMUrPprU_2b3t2Zzep10LwTZrQnWn5qXAvFNckJicaoXmu6SixLzkDKJ8CHLg0462l80rcPnQMQDkzPBMXbdMhWd9S5-2Ln3etBPk0gBnY0z3Yzgwo1BBV9dOAeIkpVoA0q6hvA" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>
 
 **关键技巧：跨分组连线要连分组 ID，不要连内部节点。** `hq --> branch` 画出的是一条从一个复合块边界到另一个复合块边界的干净直线，不会穿过任一分组内部的任何东西。如果换成连接某个分组内部的具体节点到另一个分组内部的具体节点（比如 `Router1 --> Router2`），这条边会直接穿过整个布局，更容易穿过内部方块的文字——已实测确认。
 
@@ -142,4 +142,4 @@ block-beta
 
 ---
 
-要试运行上面的代码，点击[打开编辑器](https://eric.run.place/MermZen/)并粘贴代码。
+要试运行上面的代码，点击[打开编辑器](https://itseric.dev/MermZen/)并粘贴代码。

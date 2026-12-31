@@ -4,7 +4,7 @@ This file provides guidance to AI agents (Claude, Cursor, etc.) when working wit
 
 ## 项目概述
 
-纯客户端的 Mermaid 图表编辑器，支持实时预览。使用 Vite 7 + TypeScript 构建，通过 `.github/workflows/deploy.yml` 在推送到 `main` 分支时自动部署到 GitHub Pages（自定义域名：https://eric.run.place/MermZen/）。
+纯客户端的 Mermaid 图表编辑器，支持实时预览。使用 Vite 7 + TypeScript 构建，通过 `.github/workflows/deploy.yml` 在推送到 `main` 分支时自动部署到 GitHub Pages（自定义域名：https://itseric.dev/MermZen/）。
 
 ## 架构
 
@@ -117,9 +117,9 @@ mermzen/
 | `lang` | `zh` 或 `en` | 设置界面语言（中文/英文） |
 
 **使用示例：**
-- 跳过引导：`https://eric.run.place/MermZen/?skipTour=1`
-- 设置英文：`https://eric.run.place/MermZen/?lang=en`
-- 组合使用：`https://eric.run.place/MermZen/?skipTour=1&lang=en`
+- 跳过引导：`https://itseric.dev/MermZen/?skipTour=1`
+- 设置英文：`https://itseric.dev/MermZen/?lang=en`
+- 组合使用：`https://itseric.dev/MermZen/?skipTour=1&lang=en`
 
 **AI 代理测试建议：**
 在进行自动化测试时，建议使用 `skipTour=1` 参数跳过引导流程，避免多步骤交互。

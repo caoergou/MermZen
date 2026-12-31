@@ -14,7 +14,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const ROOT = path.join(__dirname, '..');
-const MERMZEN_BASE = 'https://eric.run.place/MermZen/';
+const MERMZEN_BASE = 'https://itseric.dev/MermZen/';
 
 interface FrontMeta { [key: string]: string }
 interface ParseResult { meta: FrontMeta; body: string }
@@ -33,7 +33,7 @@ function parseFrontmatter(content: string): ParseResult {
 }
 
 // 将 marked 生成的 HTML 里的 "try-in-editor" 链接前插入 iframe 预览
-// 匹配 <a href="https://eric.run.place/MermZen/#HASH" ... class="try-in-editor">
+// 匹配 <a href="https://itseric.dev/MermZen/#HASH" ... class="try-in-editor">
 function injectIframePreviews(html: string, lang: string): string {
   // embed.html 相对于 blog/zh/ 或 blog/en/ 的路径
   const embedPath = '../../embed.html';

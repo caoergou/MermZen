@@ -75,7 +75,7 @@ function fixBlogLinks(dir) {
 
                 if (originalEncoded !== newEncoded) {
                     const oldLink = link[0];
-                    const newLink = `<a href="https://eric.run.place/MermZen/#${newEncoded}" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>`;
+                    const newLink = `<a href="https://itseric.dev/MermZen/#${newEncoded}" target="_blank" rel="noopener" class="try-in-editor">在 MermZen 中试试 →</a>`;
 
                     updatedContent = updatedContent.replace(oldLink, newLink);
                     console.log(`  链接 ${index + 1}: 已更新`);
@@ -91,7 +91,7 @@ function fixBlogLinks(dir) {
             const firstCode = codeBlocks[0]; // 使用第一个代码块
             const encodedCode = encodeCode(firstCode);
             const oldIframe = match[0];
-            const newIframe = `<iframe src="https://eric.run.place/MermZen/embed.html#${encodedCode}" width="100%" height="600" frameborder="0"></iframe>`;
+            const newIframe = `<iframe src="https://itseric.dev/MermZen/embed.html#${encodedCode}" width="100%" height="600" frameborder="0"></iframe>`;
 
             updatedContent = updatedContent.replace(oldIframe, newIframe);
             console.log(`  Iframe 链接已更新`);
